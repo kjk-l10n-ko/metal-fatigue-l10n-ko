@@ -30,7 +30,7 @@
 | 부품 | Hammer | 망치손 | 19 |
 | 부품 | Homing | 유도탄 | 19 |
 | 부품 | Howitzer | 곡사포 | 19 |
-| 부품 | HTHupgrade | HTH 업글 | 19 |
+| 부품 | HTHupgrade | 근접 강화 | 19 |
 | 부품 | Jetboots | 제트부츠 | 19 |
 | 부품 | JetPack | 제트팩 | 19 |
 | 부품 | K-Shield | K-실드 | 19 |
