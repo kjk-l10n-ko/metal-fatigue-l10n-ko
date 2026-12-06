@@ -8,9 +8,9 @@
 
 ## 설치기 구성 (3종)
 
-* **한글 패치** (`MetalFatigue-Korean_*.exe`): 게임 텍스트 번역 + 한글 폰트·출력 패치 (백업: `kor_bak`)
-* **파츠 언락 패치** (`MetalFatigue-UnlockParts_*.exe`): 림텍·밀애그로·뉴로파·헤도스 전 부품 해금 (백업: `unlock_parts_bak`)
-* **한글 + 파츠 언락 통합 패치** (`MetalFatigue-Korean-UnlockParts_*.exe`): 위 둘을 한 번에 설치 (백업: `kor_unlock_bak`)
+* **한글 패치** (`MetalFatigue-Korean_*.exe`): 게임 텍스트 번역 + 한글 폰트·출력 패치
+* **파츠 언락 패치** (`MetalFatigue-UnlockParts_*.exe`): 림텍·밀애그로·뉴로파·헤도스 전 부품 해금
+* **한글 + 파츠 언락 통합 패치** (`MetalFatigue-Korean-UnlockParts_*.exe`): 위 둘을 한 번에 설치
 
 ## 설정 방법
 
