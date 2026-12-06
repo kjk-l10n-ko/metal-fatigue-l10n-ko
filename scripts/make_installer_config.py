@@ -10,7 +10,7 @@ import json
 import os
 import sys
 
-SKIP = {"font_layout.json", ".hybrid-manifest.json"}
+SKIP = {"font_layout.json", ".unlock_parts-manifest.json"}
 
 
 def main(cfg_path, patched, pristine):

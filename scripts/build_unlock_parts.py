@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hybrid tech mod builder for Metal Fatigue (state + requirements semantics).
+"""Unlock-parts mod builder (tech-tree part unlock) for Metal Fatigue (state + requirements semantics).
 
 For every level techtree/PrebuildTechTree file:
   * a class a corporation already has (value != 0) is left EXACTLY as-is
@@ -362,7 +362,7 @@ def do_build(src: Path, out: Path) -> int:
             "src_recs": [[[k, vv] for k, vv in m.sections[m.imp_entries.index(
                 next(e for e in m.imp_entries if e[0] == CORP_KEYS[c]))][2]] for c in CORPS],
         })
-    (out / ".hybrid-manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
+    (out / ".unlock_parts-manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
     print(f"files scanned: {len(files)}")
     print(f"files changed: {changed}")
     # first level where each alien becomes available, per campaign/map family
@@ -403,7 +403,7 @@ def iter_level_files(src: Path):
 
 
 def do_check(out: Path) -> int:
-    man = json.loads((out / ".hybrid-manifest.json").read_text())
+    man = json.loads((out / ".unlock_parts-manifest.json").read_text())
     bad = []
     names_lookup = {zono_hash(n): n for n in ALIEN}
     for e in man["files"]:

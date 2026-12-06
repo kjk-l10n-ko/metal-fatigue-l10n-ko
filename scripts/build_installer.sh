@@ -1,21 +1,33 @@
 #!/usr/bin/env bash
-# Build one installer exe (Nuitka, Windows py): the Korean patch or the hybrid tech mod.
-#   scripts/build.sh                      # first: writes build/stage and build/hybrid
-#   scripts/build_installer.sh [ko|hybrid]   (default ko)   -> dist/<name>.exe  |  dist/hybrid/<name>.exe
-# The two installers are independent (disjoint files, separate backup folders kor_bak / hybrid_bak).
+# Build one installer exe (Nuitka, Windows py).
+#   scripts/build.sh                                   # first: writes build/stage and build/unlock_parts
+#   scripts/build_installer.sh [ko|unlock_parts|both]  # default ko
+#     ko            installer/                dist/<name>.exe               backup kor_bak
+#     unlock_parts  installer/unlock_parts/   dist/unlock_parts/<name>.exe  backup unlock_parts_bak
+#     both          installer/both/           dist/both/<name>.exe          backup kor_unlock_bak
+# ko and unlock_parts touch disjoint files, so they can be installed together; `both` is the two in one exe.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 TOOLS="$ROOT/../../tools-l10n-ko/tools/build/installer"
 VARIANT="${1:-ko}"
 PRISTINE="${PRISTINE:-$ROOT/source/game}"
-case "$VARIANT" in
-  ko)     CFG="$ROOT/installer/config.template.json";        PATCHED="$ROOT/build/stage";  README="$ROOT/installer/README.md";        DIST="$ROOT/dist" ;;
-  hybrid) CFG="$ROOT/installer/hybrid/config.template.json"; PATCHED="$ROOT/build/hybrid"; README="$ROOT/installer/hybrid/README.md"; DIST="$ROOT/dist/hybrid" ;;
-  *) echo "usage: $0 [ko|hybrid]" >&2; exit 2 ;;
-esac
-[ -d "$PATCHED" ] || { echo "$PATCHED missing: run scripts/build.sh first" >&2; exit 1; }
 WORK="$ROOT/build/installer/$VARIANT"
+FONTS=""
+case "$VARIANT" in
+  ko)           CFG="$ROOT/installer/config.template.json";              PATCHED="$ROOT/build/stage";        README="$ROOT/installer/README.md";              DIST="$ROOT/dist";              FONTS="$ROOT/installer/fonts.json" ;;
+  unlock_parts) CFG="$ROOT/installer/unlock_parts/config.template.json"; PATCHED="$ROOT/build/unlock_parts"; README="$ROOT/installer/unlock_parts/README.md"; DIST="$ROOT/dist/unlock_parts" ;;
+  both)         CFG="$ROOT/installer/both/config.template.json";         PATCHED="$WORK/patched";            README="$ROOT/installer/both/README.md";         DIST="$ROOT/dist/both";         FONTS="$ROOT/installer/fonts.json" ;;
+  *) echo "usage: $0 [ko|unlock_parts|both]" >&2; exit 2 ;;
+esac
+for d in "$ROOT/build/stage" "$ROOT/build/unlock_parts"; do
+  [ -d "$d" ] || { echo "$d missing: run scripts/build.sh first" >&2; exit 1; }
+done
 rm -rf "$WORK"; mkdir -p "$WORK/payload" "$DIST"
+if [ "$VARIANT" = both ]; then   # the two disjoint trees side by side (build/ is never wiped)
+  mkdir -p "$PATCHED"
+  rsync -a --exclude font_layout.json "$ROOT/build/stage/" "$PATCHED/"
+  rsync -a --exclude .unlock_parts-manifest.json "$ROOT/build/unlock_parts/" "$PATCHED/"
+fi
 python3 "$ROOT/scripts/make_installer_config.py" "$CFG" "$PATCHED" "$PRISTINE"
 NAME="$(python3 "$TOOLS/exe_name.py" "$CFG" "$ROOT")"   # {exe_name}_{version}_{yymmdd}_{commit}[-dirty]
 # the name carries the commit: a regenerated file list must be committed first
@@ -26,8 +38,8 @@ rm -f "$DIST"/*.exe || { echo "cannot remove dist exe: close the running install
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(wslpath -w "$TOOLS/build.ps1")" \
   -Name "$NAME" -Payload "$(wslpath -w "$WORK/payload")" \
   -Config "$(wslpath -w "$WORK/payload/config.json")" -Out "$(wslpath -w "$DIST")"
-if [ -f "$(dirname "$CFG")/fonts.json" ]; then   # font licences + the generated "사용 폰트" section
-  python3 "$TOOLS/ship_fonts.py" --fonts "$(dirname "$CFG")/fonts.json" --repo "$ROOT" \
+if [ -n "$FONTS" ]; then   # font licences + the generated "사용 폰트" section
+  python3 "$TOOLS/ship_fonts.py" --fonts "$FONTS" --repo "$ROOT" \
     --readme "$README" --dist "$DIST" --out-readme "$WORK/README.merged.md"
 else
   cp "$README" "$WORK/README.merged.md"
