@@ -458,7 +458,7 @@ msgstr "총계"
 msgid "Kills"
 msgstr "격파 수"
 
-#. 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄); 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
+#. 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄); 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 15 (CP949 10 B)
 #: TBD/Menu.tbd:0xB244 TBD/Menu.tbd:0xB3B0 TBD/objinfo.tbd:0x1B86C
 msgid "Combot"
@@ -801,692 +801,723 @@ msgstr "불러오기"
 msgid "Delete Game"
 msgstr "게임 삭제"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x37F4
 msgid "AI Facility"
 msgstr "AI 시설"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x3B34
 msgid "Hanger"
 msgstr "격납고"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄); 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄); 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: MFatigue.exe:0xE0F08 TBD/objinfo.tbd:0x3E70 TBD/objinfo.tbd:0x41AA
 #: TBD/objinfo.tbd:0x44E4
 msgid "Alien"
 msgstr "외계"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x4B54 TBD/objinfo.tbd:0xD65A
 msgid "Tank"
 msgstr "탱크"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x51C4
 msgid "Archeology"
-msgstr "고고학 연구소"
+msgstr "고고학"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x5504
 msgid "Armorfist"
 msgstr "장갑 주먹"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x5842 TBD/objinfo.tbd:0x5B7C
 msgid "Armor"
 msgstr "장갑"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄); 인게임 우클릭 명령/툴팁 (게임 폰트, 고정 슬롯, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄); 인게임 우클릭 명령/툴팁 (게임 폰트, 고정 슬롯, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: MFatigue.exe:0xE1624 TBD/objinfo.tbd:0x61EC
 msgid "Attack"
 msgstr "공격"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x6528
 msgid "Axe"
 msgstr "도끼"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x6860
 msgid "BasicArm"
 msgstr "기본 팔"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x6B9E
 msgid "BasicLegs"
 msgstr "기본 다리"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x6EDC
 msgid "BasicTorso"
-msgstr "기본 몸통"
+msgstr "기본 몸체"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x721C
 msgid "BladeFist"
 msgstr "칼날 주먹"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x755A
 msgid "Blast Off"
 msgstr "발진"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x7BCE
 msgid "Blastpulse"
 msgstr "폭발 펄스"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x8244
 msgid "Carpetbomb"
-msgstr "융단 폭격 팔"
+msgstr "융단 폭격"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x8584
 msgid "Construct"
 msgstr "건설"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x88C2
 msgid "Training"
 msgstr "훈련소"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x8C00
 msgid "CryoFarm"
-msgstr "냉동 배양소"
+msgstr "저온 배양소"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x8F3E
 msgid "DefRelay"
 msgstr "방어 중계기"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x927C
 msgid "Defense"
 msgstr "방어"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x95B8
 msgid "DrillTruck"
-msgstr "시추 트럭"
+msgstr "드릴 트럭"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x9F64
 msgid "MissileLegs"
 msgstr "미사일 다리"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xA2A4
 msgid "MissileTorso"
-msgstr "미사일 몸통"
+msgstr "미사일 몸체"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xA91C TBD/objinfo.tbd:0xAF8C
 msgid "E M P"
-msgstr "EMP 몸통"
+msgstr "EMP"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xB2C6
 msgid "ElectroGrip"
-msgstr "전기 집게"
+msgstr "전격 집게"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xB606
 msgid "EnergyBank"
 msgstr "에너지 저장고"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xBC7C
 msgid "EnergyGun"
-msgstr "에너지 총"
+msgstr "에너지 건"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x19B52 TBD/objinfo.tbd:0xBFBA
 msgid "PwrShield"
-msgstr "동력 방패"
+msgstr "파워 실드"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xC62E
 msgid "Flak"
 msgstr "대공포"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xC968
 msgid "ForceField"
 msgstr "역장"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xCCA8
 msgid "AreaCloak"
-msgstr "광역 은폐"
+msgstr "은폐장"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xD31C
 msgid "Gattling"
-msgstr "개틀링 팔"
+msgstr "개틀링"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xE336
 msgid "HTHupgrade"
-msgstr "격투 강화 다리"
+msgstr "HTH 업글"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xE676
 msgid "Hammer"
-msgstr "망치손"
+msgstr "망치"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xE9B2
 msgid "Speed"
 msgstr "속도"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xECEC
 msgid "Strength"
 msgstr "근력"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xF360
 msgid "Homing"
-msgstr "유도 미사일 팔"
+msgstr "유도탄"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xF69C
 msgid "Bomber"
-msgstr "호버 폭격기"
+msgstr "폭격기"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x10044
 msgid "Jet"
-msgstr "호버 제트"
+msgstr "제트기"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x106B2
 msgid "HoverVeh"
 msgstr "호버 차량"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x10D26
 msgid "Howitzer"
-msgstr "곡사포 몸통"
+msgstr "곡사포"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x11064
 msgid "ReconPole"
 msgstr "정찰 기둥"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x116D8
 msgid "ReconSalvo"
-msgstr "정찰 기둥 일제사격"
+msgstr "정찰 사격"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x11D4E
 msgid "JetPack"
-msgstr "제트팩 몸통"
+msgstr "제트팩"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1208A
 msgid "Jetboots"
-msgstr "점프제트 다리"
+msgstr "제트부츠"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x123C8
 msgid "Katana"
 msgstr "카타나"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x12704
 msgid "LaserGun"
-msgstr "레이저 총"
+msgstr "레이저 건"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x12A42
 msgid "LaserSword"
 msgstr "레이저 검"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x130B8
 msgid "Lava"
 msgstr "용암"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x13A5E
 msgid "MissleArm"
 msgstr "미사일 팔"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x140D2
 msgid "Mconverter"
 msgstr "물질 변환기"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x14412
 msgid "MissileCar"
 msgstr "미사일 차량"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x14A88
 msgid "Artillery"
 msgstr "이동식 포병"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x150FC
 msgid "Wall"
 msgstr "벽"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x15436
 msgid "Cannon"
 msgstr "대포"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x15772
 msgid "LaserTurret"
 msgstr "레이저 포탑"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x15AB2
 msgid "Anti-Air"
-msgstr "대공 미사일 포탑"
+msgstr "대공 미사일"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x16126
 msgid "MultiClaw"
 msgstr "다중 발톱"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x16464
 msgid "Nemesis"
 msgstr "네메시스"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x16AD6
 msgid "NeutronBomb"
 msgstr "중성자 폭탄"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1714C
 msgid "OrbitalBomb"
 msgstr "궤도 폭탄"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1748C
 msgid "Outpost"
 msgstr "전초기지"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x17AFE
 msgid "PhaseCharge"
-msgstr "위상 충전 포탑"
+msgstr "위상 차지"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x18174
 msgid "PlasmaGun"
-msgstr "플라스마 총"
+msgstr "플라스마 건"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x184B2
 msgid "PointDef"
-msgstr "점 방어 체계"
+msgstr "포인트 방어"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x187F0
 msgid "DefDisc"
-msgstr "방어 원반"
+msgstr "방어 디스크"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x18E62
 msgid "Powerfist"
-msgstr "동력 주먹"
+msgstr "파워 주먹"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x191A0
 msgid "PowerGun"
-msgstr "동력 총"
+msgstr "파워 건"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x19814
 msgid "PwrPulse"
-msgstr "동력 펄스 다리"
+msgstr "파워 펄스"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x19E90
 msgid "Prison"
 msgstr "교도소"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1A1CC
 msgid "ProtoBlast"
-msgstr "프로토 블라스트"
+msgstr "시험형 대포"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1A842
 msgid "Platform"
 msgstr "플랫폼"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1AB80 TBD/objinfo.tbd:0x1AEBA TBD/objinfo.tbd:0x1B1F4
 msgid "Recon"
 msgstr "정찰"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1B52E
 msgid "Research"
-msgstr "연구"
+msgstr "연구소"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1BBA8
 msgid "Assembly"
 msgstr "조립실"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1BEE6
 msgid "Crew"
 msgstr "승무원"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1C220
 msgid "BotParts"
-msgstr "컴봇 부품"
+msgstr "봇 부품"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1C894
 msgid "Electroblade"
-msgstr "전기 칼날"
+msgstr "전격 칼날"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1CF0C
 msgid "SelfRepair"
-msgstr "자가 수리 몸통"
+msgstr "자가 수리"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1D24C
 msgid "K-Shield"
-msgstr "K 방패"
+msgstr "K-실드"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1D58A
 msgid "SniperBeam"
-msgstr "저격 레이저 팔"
+msgstr "저격 레이저"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1D8CA
 msgid "SolarPanel"
 msgstr "태양광 패널"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1DF40
 msgid "Sonar"
-msgstr "소나 다리"
+msgstr "소나"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1E27A
 msgid "Steady"
-msgstr "안정 다리"
+msgstr "안정"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1E5B6 TBD/objinfo.tbd:0x1F914
 msgid "Elevator"
 msgstr "승강기"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1EF60
 msgid "Tectonic"
 msgstr "지각 어뢰"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1F5D4
 msgid "TracerFire"
-msgstr "예광탄"
+msgstr "신호탄"
 
-#. 부품/유닛 이름 (24바이트 고정 필드, 한 줄)
-#. max_bytes: 34 (CP949 23 B)
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1FC52
 msgid "VehFactory"
 msgstr "차량 공장"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20BB0
 msgid "(AI) Sgt. Center"
 msgstr "(AI) 센터 상사"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20BC2
 msgid "(AI) Equalizer"
 msgstr "(AI) 이퀄라이저"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20BD2
 msgid "(AI) Harmony"
 msgstr "(AI) 하모니"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20BE0
 msgid "(AI) Col. Ravelin"
 msgstr "(AI) 래블린 대령"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20BF2
 msgid "(AI) IronClad"
 msgstr "(AI) 아이언클래드"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20C00
 msgid "(AI) Lord Vallum"
 msgstr "(AI) 발룸 경"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20C12
 msgid "(AI) Sgt. Storm"
 msgstr "(AI) 스톰 상사"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20C22
 msgid "(AI) Bulldog"
 msgstr "(AI) 불독"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20C30
 msgid "(AI) Lord Obsidio"
-msgstr "(AI) 오비디오 경"
+msgstr "(AI) 옵시디오 경"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20C42
 msgid "(AI) Cmd. Raven"
-msgstr "(AI) 레이븐 사령관"
+msgstr "(AI) 레이븐사령관"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20C52
 msgid "(AI) Vulture"
 msgstr "(AI) 벌처"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20C60
 msgid "(AI) Cloudwalker"
 msgstr "(AI) 클라우드워커"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20C72
 msgid "(AI) Sgt. Quarry"
 msgstr "(AI) 쿼리 상사"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20C84
 msgid "(AI) The Mole"
 msgstr "(AI) 몰"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20C92
 msgid "(AI) Lord Abyss"
 msgstr "(AI) 어비스 경"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20CA2
 msgid "(AI) Col. Clay"
 msgstr "(AI) 클레이 대령"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20CB2
 msgid "(AI) The Rock"
 msgstr "(AI) 락"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20CC0
 msgid "(AI) Lord Terra"
 msgstr "(AI) 테라 경"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20CD0
 msgid "(AI) Sgt. Raptor"
 msgstr "(AI) 랩터 상사"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20CE2
 msgid "(AI) Falcon"
 msgstr "(AI) 팰컨"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20CEE
 msgid "(AI) Lord Osprey"
 msgstr "(AI) 오스프리 경"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20D00
 msgid "(AI) Sgt. Dolt"
 msgstr "(AI) 돌트 상사"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20D10
 msgid "(AI) MadDog"
 msgstr "(AI) 매드독"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20D1C
 msgid "(AI) Lord Bedlam"
 msgstr "(AI) 베들럼 경"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20D2E
 msgid "(AI) Col. Spar"
 msgstr "(AI) 스파 대령"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20D3E
 msgid "(AI) Boxer"
 msgstr "(AI) 복서"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20D4A
 msgid "(AI) Lord Fracas"
 msgstr "(AI) 프라카스 경"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20D5C
 msgid "(AI) Sgt. Strider"
-msgstr "(AI) 스트라이더 상사"
+msgstr "(AI) 스트라이더"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20D6E
 msgid "(AI) Big Guns"
 msgstr "(AI) 대포 부대"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20D7C
 msgid "(AI) Lord Thule"
 msgstr "(AI) 툴레 경"
 
 #. AI 크루 이름 (한 줄)
+#. max_bytes: 25 (CP949 17 B)
 #: TBD/objinfo.tbd:0x20D8C TBD/objinfo.tbd:0x20D98 TBD/objinfo.tbd:0x20DA4
 msgid "(AI) Random"
 msgstr "(AI) 랜덤"
@@ -1847,16 +1878,17 @@ msgid "No Crews"
 msgstr "승무원이 없습니다."
 
 #. 크레딧 화면 텍스트 (자동 줄바꿈)
+#: TBD/Credits/MissionInfo.tbd:0x0000 TBD/Credits/gobjects.tbd:0x3650
+msgid "These are the credits"
+msgstr "제작진 명단입니다"
+
+#. 크레딧 화면 텍스트 (자동 줄바꿈)
 #: TBD/Credits/MissionInfo.tbd:0x0016 TBD/Credits/gobjects.tbd:0x3666
 msgid "Reading is fun!"
 msgstr "독서는 즐거운 법!"
 
-#. 크레딧 화면 텍스트 (자동 줄바꿈)
-#: TBD/Credits/gobjects.tbd:0x3650
-msgid "These are the credits"
-msgstr "제작진 명단입니다"
-
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_01)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_01); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_01)
+#: TBD/M2_01/MissionInfo.tbd:0x0000 TBD/M2_01/MultiInfo.tbd:0x0000
 #: TBD/M2_01/gobjects.tbd:0x0C88
 msgid ""
 "SEA OF SERENITY\n"
@@ -1868,6 +1900,20 @@ msgstr ""
 "지표 자원이 한정된 작은 전장.  메타줄 확보는 지하와 궤도에서 태양광 패널을 통해 집중해야 합니다.\n"
 "\n"
 "다리우스 IV에 위치한 유명한 전장. 전설적인 림텍의 이카루스 앤젤러스가 숙련된 이스턴 선 테러 조직의 돌격 핵심 부대를 섬멸한 곳이다."
+
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_02); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_02)
+#: TBD/M2_02/MissionInfo.tbd:0x0000 TBD/M2_02/MultiInfo.tbd:0x0000
+#: TBD/M2_02/gobjects.tbd:0x0E80
+msgid ""
+"NORTH BANK\n"
+"An alien construction Enhancer lies between the two players.\n"
+"\n"
+"Little is known about the Hedoth structure in this region.  The only inspections completed were done by a remote imaging satellite."
+msgstr ""
+"북쪽 강둑\n"
+"양 진영 사이에 외계 건설 강화 장치가 놓여 있습니다.\n"
+"\n"
+"이 지역의 헤도스 구조물에 대해 알려진 바는 거의 없습니다.  지금까지 완료된 조사는 원격 촬영 위성이 수행한 것이 전부입니다."
 
 #. 멀티플레이/스커미시 목표 (한 줄) (M2_02); 멀티플레이 목표/메시지 (M2_02); 멀티플레이/스커미시 목표 (한 줄)
 #. (M8_23); 멀티플레이 목표/메시지 (M8_23); 멀티플레이/스커미시 목표 (한 줄) (M8_28); 멀티플레이 목표/메시지
@@ -1910,20 +1956,8 @@ msgstr "강화 장치 점령"
 msgid "Hedoth Enhancer Captured By Opponent - MISSION FAILED"
 msgstr "헤도스 강화 장치 피탈 - 임무 실패"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_02)
-#: TBD/M2_02/gobjects.tbd:0x0E80
-msgid ""
-"NORTH BANK\n"
-"An alien construction Enhancer lies between the two players.\n"
-"\n"
-"Little is known about the Hedoth structure in this region.  The only inspections completed were done by a remote imaging satellite."
-msgstr ""
-"북쪽 강둑\n"
-"양 진영 사이에 외계 건설 강화 장치가 놓여 있습니다.\n"
-"\n"
-"이 지역의 헤도스 구조물에 대해 알려진 바는 거의 없습니다.  지금까지 완료된 조사는 원격 촬영 위성이 수행한 것이 전부입니다."
-
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_03)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_03); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_03)
+#: TBD/M2_03/MissionInfo.tbd:0x0000 TBD/M2_03/MultiInfo.tbd:0x0000
 #: TBD/M2_03/gobjects.tbd:0x0CFC
 msgid ""
 "CITY OF THE GODS\n"
@@ -1936,7 +1970,8 @@ msgstr ""
 "\n"
 "헤도스 프라임 북서쪽 구역에 있는 헤도스 도시로, 여기서 림텍의 젊은 리어든 상병이 브릭 콥이 이끄는 두 개의 노련한 밀애그로 군대를 상대로 병력을 이끌어 승리했다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_04)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_04); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_04)
+#: TBD/M2_04/MissionInfo.tbd:0x0000 TBD/M2_04/MultiInfo.tbd:0x0000
 #: TBD/M2_04/gobjects.tbd:0x0DC8
 msgid ""
 "GATES OF STEEL\n"
@@ -1949,7 +1984,8 @@ msgstr ""
 "\n"
 "바사 콥이 이끄는 밀애그로 사단이 유리한 위치를 점하고 림텍 병력의 파도를 22시간 내리 막아내다가 증원군이 도착했던 헤도스 II의 전장."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_05)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_05); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_05)
+#: TBD/M2_05/MissionInfo.tbd:0x0000 TBD/M2_05/MultiInfo.tbd:0x0000
 #: TBD/M2_05/gobjects.tbd:0x1090
 msgid ""
 "LEE'S CHASM\n"
@@ -1962,7 +1998,8 @@ msgstr ""
 "\n"
 "2125년 리 사령관이 열세인 사회주의군에 패한 유명한 전장.  리가 이끄는 림텍군은 말라붙은 하천 바닥 한가운데를 지나다 대규모 포격을 받았다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_06)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_06); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_06)
+#: TBD/M2_06/MissionInfo.tbd:0x0000 TBD/M2_06/MultiInfo.tbd:0x0000
 #: TBD/M2_06/gobjects.tbd:0x0D20
 msgid ""
 "VOYEUR'S PASS \n"
@@ -1975,7 +2012,8 @@ msgstr ""
 "\n"
 "이스턴 선 동맹이 전쟁 훈련을 위해 쓰던 옛 시험장으로, 지금은 뉴로파가 지휘관 후보를 훈련하고 평가하는 데 사용한다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_07)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_07); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_07)
+#: TBD/M2_07/MissionInfo.tbd:0x0000 TBD/M2_07/MultiInfo.tbd:0x0000
 #: TBD/M2_07/gobjects.tbd:0x0CDC
 msgid ""
 "THE GREAT BARRIER\n"
@@ -1988,7 +2026,8 @@ msgstr ""
 "\n"
 "리겔 VII의 외딴 지역으로, 헤도스 전쟁 이전에 림텍 조사대가 거대한 헤도스 구조물을 발견한 곳이다. 조사대는 최소한의 조사만 마치고 구조물을 버리고 헤도스 II의 컴봇 임무로 복귀해야 했다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M3_08)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M3_08); 멀티플레이 맵 브리핑(자동 줄바꿈) (M3_08)
+#: TBD/M3_08/MissionInfo.tbd:0x0000 TBD/M3_08/MultiInfo.tbd:0x0000
 #: TBD/M3_08/gobjects.tbd:0x1604
 msgid ""
 "FRUITLESS PLAINS\n"
@@ -2001,7 +2040,8 @@ msgstr ""
 "\n"
 "헤도스 전투가 시작되기 전 코포네이션끼리 영토 분쟁을 가리기 위해 만든 전장이다. 각 코포네이션은 최고의 승무원이나 승무원단을 서로 겨루게 했고, 이긴 코포네이션이 패자로부터 더 이상의 이의 없이 그 땅을 차지했다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M3_09)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M3_09); 멀티플레이 맵 브리핑(자동 줄바꿈) (M3_09)
+#: TBD/M3_09/MissionInfo.tbd:0x0000 TBD/M3_09/MultiInfo.tbd:0x0000
 #: TBD/M3_09/gobjects.tbd:0x115C
 msgid ""
 "MOORE'S TOMB\n"
@@ -2014,7 +2054,8 @@ msgstr ""
 "\n"
 "헤도스 전투 이전, 이 분화구를 조사하던 림텍 측량팀이 필사의 구조 요청을 보낸 뒤 사라졌다.  현장에서는 시신도 장비도 수습되지 않았으며, 그들의 행방은 여전히 수수께끼로 남아 있다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_10)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_10); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_10)
+#: TBD/M4_10/MissionInfo.tbd:0x0000 TBD/M4_10/MultiInfo.tbd:0x0000
 #: TBD/M4_10/gobjects.tbd:0x1A4C
 msgid ""
 "VIRGINIA VALLEY\n"
@@ -2027,7 +2068,8 @@ msgstr ""
 "\n"
 "헤도스 전투 초기에 림텍이 세운 첫 기지 중 하나가 있던 곳이다.  \"뉴프로비던스 학살\" 이후 림텍의 주 훈련 시설이 되었다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_11)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_11); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_11)
+#: TBD/M4_11/MissionInfo.tbd:0x0000 TBD/M4_11/MultiInfo.tbd:0x0000
 #: TBD/M4_11/gobjects.tbd:0x1760
 msgid ""
 "FLINN'S RIDGE\n"
@@ -2040,7 +2082,8 @@ msgstr ""
 "\n"
 "밀애그로 신병에게 가장 두려운 임무는 플린 능선이다.  플린 능선의 일 평균 기온은 110도에서 150도 사이이다.  밀애그로는 두 개의 가장 큰 교역로 사이에 끼어 있는 뛰어난 위치 덕에 전쟁 전 이 지역에 통신 기지를 세웠다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_12)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_12); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_12)
+#: TBD/M4_12/MissionInfo.tbd:0x0000 TBD/M4_12/MultiInfo.tbd:0x0000
 #: TBD/M4_12/gobjects.tbd:0x1ABC
 msgid ""
 "TANNHAUSER GATE\n"
@@ -2053,13 +2096,8 @@ msgstr ""
 "\n"
 "밀애그로 타격대가 강하선의 항법 컴퓨터 오작동으로 이 지역에 완전히 우연히 당도했다. 이들은 행성 반대편에서 공격받던 밀애그로 기지를 지원하러 가는 중이었다. 결국 계획된 목적지에 도착했을 때는 이미 너무 늦었다. 뉴로파가 기지를 점령했고 포로는 남기지 않았다. 새로 도착한 타격대도 예외가 아니었다."
 
-#. 멀티플레이/스커미시 목표 (한 줄) (M4_13); 멀티플레이 목표/메시지 (M4_13)
-#: TBD/M4_13/MissionInfo.tbd:0x0182 TBD/M4_13/MultiInfo.tbd:0x0182
-#: TBD/M4_13/gobjects.tbd:0x203E
-msgid "Capture and Hold the Defense Enhancer for 15 minutes."
-msgstr "방어 강화 장치를 점령하고 15분간 유지"
-
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_13)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_13); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_13)
+#: TBD/M4_13/MissionInfo.tbd:0x0000 TBD/M4_13/MultiInfo.tbd:0x0000
 #: TBD/M4_13/gobjects.tbd:0x1EBC
 msgid ""
 "AIDAN'S GULCH\n"
@@ -2072,7 +2110,14 @@ msgstr ""
 "\n"
 "림텍의 에이던 장군은 이 지역에서 뉴로파 군을 상대로 부대를 승리로 이끌었으며, 이 전투는 전쟁에서 가장 짧은 전투로 기록되었다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_14)
+#. 멀티플레이/스커미시 목표 (한 줄) (M4_13); 멀티플레이 목표/메시지 (M4_13)
+#: TBD/M4_13/MissionInfo.tbd:0x0182 TBD/M4_13/MultiInfo.tbd:0x0182
+#: TBD/M4_13/gobjects.tbd:0x203E
+msgid "Capture and Hold the Defense Enhancer for 15 minutes."
+msgstr "방어 강화 장치를 점령하고 15분간 유지"
+
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_14); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_14)
+#: TBD/M4_14/MissionInfo.tbd:0x0000 TBD/M4_14/MultiInfo.tbd:0x0000
 #: TBD/M4_14/gobjects.tbd:0x1750
 msgid ""
 "THE BANKS OF MIDAS\n"
@@ -2085,7 +2130,8 @@ msgstr ""
 "\n"
 "최근 전투가 끝난 뒤 이 외계 도시에 어둠이 깔리기 시작할 때, 구조물들이 주황색 연기로 가득한 노을 너머로 황금빛으로 빛났다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_15)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_15); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_15)
+#: TBD/M4_15/MissionInfo.tbd:0x0000 TBD/M4_15/MultiInfo.tbd:0x0000
 #: TBD/M4_15/gobjects.tbd:0x1BD8
 msgid ""
 "DUNES OF AMBER\n"
@@ -2098,7 +2144,8 @@ msgstr ""
 "\n"
 "림텍이 이 황량한 곳에서 준비한 전투는 아마도 벌어지지 않은 가장 큰 전투였을 것이다.  림텍은 밀애그로가 이 지역에서 비밀 무기를 개발 중이며 이를 20개 이상의 컴봇 사단이 지키고 있다는 정보를 가로챘다.  림텍은 최고 장군 셋과 함께 컴봇 사단 서른두 개를 파견했지만, 텅 빈 사막만 발견했다.  진짜 전투는 헤도스 프라임의 똑같이 외딴 지역에서 벌어지고 있었고, 림텍군은 수적으로 크게 열세였으나 리어든 상병의 대담한 지휘로 승리했다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_16)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_16); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_16)
+#: TBD/M4_16/MissionInfo.tbd:0x0000 TBD/M4_16/MultiInfo.tbd:0x0000
 #: TBD/M4_16/gobjects.tbd:0x179C
 msgid ""
 "VALE OF HEROES\n"
@@ -2111,7 +2158,8 @@ msgstr ""
 "\n"
 "뉴로파와 밀애그로 사이의 두 번째 전투였던 이 전장에서, 뉴로파의 아움 프라우스토는 완강히 밀애그로의 컴봇과 탱크 떼를 헤치고 부대를 이끌었다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M5_17)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M5_17); 멀티플레이 맵 브리핑(자동 줄바꿈) (M5_17)
+#: TBD/M5_17/MissionInfo.tbd:0x0000 TBD/M5_17/MultiInfo.tbd:0x0000
 #: TBD/M5_17/gobjects.tbd:0x1EC4
 msgid ""
 "BANKS OF SALVADOR\n"
@@ -2124,7 +2172,8 @@ msgstr ""
 "\n"
 "뉴로파에 참패한 후 고뇌와 혼란에 빠진 친 사령관으로부터 뒤아멜 소령은 지휘권을 인계받았다.  뒤아멜 소령은 남은 림텍 병력을 모아 도시 반대편으로 후퇴했고, 증원군이 도착하자 방심하던 적을 몰아냈다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M5_18)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M5_18); 멀티플레이 맵 브리핑(자동 줄바꿈) (M5_18)
+#: TBD/M5_18/MissionInfo.tbd:0x0000 TBD/M5_18/MultiInfo.tbd:0x0000
 #: TBD/M5_18/gobjects.tbd:0x1C08
 msgid ""
 "CORRIDORS OF WRATH\n"
@@ -2137,13 +2186,8 @@ msgstr ""
 "\n"
 "뉴로파 팀이 이 도시 중심의 거대한 균열로 파견되었을 때, 그들은 복잡한 밸브와 배관, 깊은 수직 갱의 체계를 발견했다. 헤도스 프라임의 이 지역이 인공 행성 핵의 주 배기 체계 역할을 하는 것으로 여겨진다."
 
-#. 멀티플레이 목표/메시지 (M6_19)
-#: TBD/M6_19/MultiInfo.tbd:0x0002
-msgid "TBD"
-msgstr "미정"
-
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M6_19)
-#: TBD/M6_19/gobjects.tbd:0x2080
+#: TBD/M6_19/MissionInfo.tbd:0x0000 TBD/M6_19/gobjects.tbd:0x2080
 msgid ""
 "VALLEY OF THE DAMNED\n"
 "Battlefield set atop a high plateau with numerous ridges separating each side.  Surface and underground resources are adequate for a short time, so solar energy should receive a lot of attention for a lengthy battle.  Great map for Allies - Player 1 and 2 vs. Player 3 and 4 vs. Player 5 and 6.\n"
@@ -2155,7 +2199,13 @@ msgstr ""
 "\n"
 "탈리그라 2의 외딴 지역에 있는 이 사막은 굶어 죽은 400여 명의 밀애그로 병력이 묻힌 묘지다.  보아하니 작전 전체의 기록이 실수로 파괴되어, 보급선에는 이곳을 3개월마다 재보급해야 한다는 사실이 전혀 전달되지 않았던 모양이다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M6_20)
+#. 멀티플레이 목표/메시지 (M6_19)
+#: TBD/M6_19/MultiInfo.tbd:0x0002
+msgid "TBD"
+msgstr "미정"
+
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M6_20); 멀티플레이 맵 브리핑(자동 줄바꿈) (M6_20)
+#: TBD/M6_20/MissionInfo.tbd:0x0000 TBD/M6_20/MultiInfo.tbd:0x0000
 #: TBD/M6_20/gobjects.tbd:0x207C
 msgid ""
 "THE EMERALD VALLEY\n"
@@ -2168,7 +2218,8 @@ msgstr ""
 "\n"
 "원래 림텍의 여행 계열사가 휴양지로 계획했던 이 지역은 헤도스 전투가 시작된 직후 전장이 되었다. 림텍의 \"붉은 개\" 람 장군은 밀애그로 진격이 끝날 때 밀애그로 사령관에게 목이 잘려 최초의 림텍 \"고위 간부\" 전사자가 되었다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M6_21)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M6_21); 멀티플레이 맵 브리핑(자동 줄바꿈) (M6_21)
+#: TBD/M6_21/MissionInfo.tbd:0x0000 TBD/M6_21/MultiInfo.tbd:0x0000
 #: TBD/M6_21/gobjects.tbd:0x1EB4
 msgid ""
 "WALLS OF DIVISION\n"
@@ -2181,7 +2232,8 @@ msgstr ""
 "\n"
 "동쪽 성벽을 3일 내내 지키며 밀애그로의 공격 물결을 막아낸 끝에, 림텍의 놀런 사령관은 밀애그로 포로들이 자비를 베풀지도 모른다고 어리석게 여겨 항복했다. 그들은 자비를 베풀지 않았다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_22)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_22); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_22)
+#: TBD/M8_22/MissionInfo.tbd:0x0000 TBD/M8_22/MultiInfo.tbd:0x0000
 #: TBD/M8_22/gobjects.tbd:0x2E24
 msgid ""
 "FORTRESS OF RUIN\n"
@@ -2194,7 +2246,8 @@ msgstr ""
 "\n"
 "헤도스 III 전투 중 림텍, 밀애그로, 뉴로파 사이에 벌어진 세 차례의 대규모 삼자전으로 이름을 얻은 외계 도시다.  \"에이던의 광란\"이라 불린 첫 전투는 림텍과 뉴로파 군이 마침내 밀애그로 증원군에 압도될 때까지 10일간 이어졌다.  두 번째 전투는 림텍이 구역을 되찾으며 끝났으나, 5일 뒤 세 번째 전투가 터져 뉴로파가 승리를 거두었다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_23)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_23); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_23)
+#: TBD/M8_23/MissionInfo.tbd:0x0000 TBD/M8_23/MultiInfo.tbd:0x0000
 #: TBD/M8_23/gobjects.tbd:0x2B60
 msgid ""
 "PLAINS OF DECEMBER\n"
@@ -2207,7 +2260,8 @@ msgstr ""
 "\n"
 "림텍의 광물 탐사대가 이 행성에서 헤도스 구조물을 발견했을 때, 그들은 즉시 기지사령부에 통보했다. 안타깝게도 뉴로파의 보급선이 그 신호를 가로챘고, 자신들의 병력에도 이를 알렸다. 두 군대는 거의 동시에 도착해 거대하고 혼란스러운 전투를 벌였고, 양측 모두 큰 타격을 입었다. 밀애그로의 스카이호크가 잔당을 정리하러 급습했을 때, 그들이 마주한 저항은 거의 없었다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_24)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_24); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_24)
+#: TBD/M8_24/MissionInfo.tbd:0x0000 TBD/M8_24/MultiInfo.tbd:0x0000
 #: TBD/M8_24/gobjects.tbd:0x2AF8
 msgid ""
 "ENIGMAS OF IRON\n"
@@ -2220,7 +2274,8 @@ msgstr ""
 "\n"
 "림텍의 윈쿱 장군이 공격 명령을 내렸을 때, 그는 자신의 부대를 향해 사격하고 있다는 사실을 전혀 알지 못했다. \"기이하게 굽이치는 외계 구조물은 누구라도 혼란스럽게 만들었다\"고 그의 변호사는 의회에서 주장했다. 윈쿱 장군은 의회에서 유죄 판결을 받고 명예 면직되었다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_25)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_25); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_25)
+#: TBD/M8_25/MissionInfo.tbd:0x0000 TBD/M8_25/MultiInfo.tbd:0x0000
 #: TBD/M8_25/gobjects.tbd:0x29C0
 msgid ""
 "RIVERS RUN DRY \n"
@@ -2233,7 +2288,8 @@ msgstr ""
 "\n"
 "전쟁의 최대 지상 전투 중 하나가 이 사막에서 벌어졌다. 이곳은 림텍과 뉴로파 군이 압도적인 밀애그로 군에 맞서 싸우기 위해 일시적으로 동맹을 맺은 첫 사례이기도 했다. 그러나 밀애그로 군은 너무 많고 집요해서 동맹으로도 역부족이었다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_26)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_26); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_26)
+#: TBD/M8_26/MissionInfo.tbd:0x0000 TBD/M8_26/MultiInfo.tbd:0x0000
 #: TBD/M8_26/gobjects.tbd:0x3D08
 msgid ""
 "THE PRIZE\n"
@@ -2246,7 +2302,8 @@ msgstr ""
 "\n"
 "헤도스 프라임의 열대 지역으로, 림텍의 볼크 대령이 지휘하던 원격 정찰 부대가 고장 난 외계 로봇을 발견했던 곳이다.  어리석게도 볼크 대령은 외계 탱크의 전력을 과소평가하고 부대에 그 지역을 확보하라고 명했다.  볼크 대령과 부대는 그 후로 소식이 끊겼다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_27)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_27); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_27)
+#: TBD/M8_27/MissionInfo.tbd:0x0000 TBD/M8_27/MultiInfo.tbd:0x0000
 #: TBD/M8_27/gobjects.tbd:0x2B68
 msgid ""
 "LAND OF WIND AND GHOSTS\n"
@@ -2259,7 +2316,8 @@ msgstr ""
 "\n"
 "뉴로파 헤도스 기술 대부분이 연구 개발된, 얼음 위성 네이 III의 외딴 뉴로파 천문대."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_28)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_28); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_28)
+#: TBD/M8_28/MissionInfo.tbd:0x0000 TBD/M8_28/MultiInfo.tbd:0x0000
 #: TBD/M8_28/gobjects.tbd:0x2EEC
 msgid ""
 "FIELDS OF SOLITUDE\n"
@@ -2272,7 +2330,8 @@ msgstr ""
 "\n"
 "뉴로파의 탕기 경은 이 지역에 불시착한 전우를 찾는 수색대를 이끌다 이 헤도스 구조물을 발견했다.  수색대는 발견에 너무 들떠서 정작 자신들이 그곳에 온 진짜 이유를 거의 잊을 뻔했다.  그들은 1킬로미터나 이어진 추락 지점을 알아채기 전까지 쓰러진 전우 옆을 여섯 번이나 지나쳤다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_29)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_29); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_29)
+#: TBD/M8_29/MissionInfo.tbd:0x0000 TBD/M8_29/MultiInfo.tbd:0x0000
 #: TBD/M8_29/gobjects.tbd:0x2BFC
 msgid ""
 "VOICE OF THE ANCIENTS\n"
@@ -2285,7 +2344,8 @@ msgstr ""
 "\n"
 "이오니아 5의 사막 위성에서 발견된 수수께끼의 외계 도시로, 발견 직후 이곳에서 대규모 전투가 벌어졌다."
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_30)
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_30); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_30)
+#: TBD/M8_30/MissionInfo.tbd:0x0000 TBD/M8_30/MultiInfo.tbd:0x0000
 #: TBD/M8_30/gobjects.tbd:0x27C8
 msgid ""
 "ACRES OF PEACE\n"
@@ -2297,6 +2357,21 @@ msgstr ""
 "거대한 외계 피라미드 구조물을 둘러싼 드래곤스 티스가 펼쳐진 넓은 전장이다.  용암과 소행성이 매우 풍부하다.\n"
 "\n"
 "헤도스 전투에서 가장 참혹했던 싸움이 바로 이 전장에서 벌어졌다.  콘래드 장군이 이끄는 림텍의 정예 \"카타나 사단\"을 포함해 각 코포네이션에서 25개 사단 이상이 전멸했다."
+
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_01)
+#: TBD/X_01/MissionInfo.tbd:0x0000 TBD/X_01/gobjects.tbd:0x1E90
+msgid ""
+"The first nexus subject is Diego Angelus.  He was the eldest of the three sons of Rimtech's legendary Icarus Angelus. Driven by his strong personal ambition, devotion to Rimtech, and sense of family honor, Diego had quickly advanced through the ranks.  \n"
+"\n"
+"Following the Mil-Agro attack and the disappearance of Jonus and Stefan, the CorpoNation Alliance began to unravel.  Rimtech became concerned about other CorpoNations encroaching on its territories.  The Chief Tactical Officer, CTO Hansen, ordered all Rimtech forces to combat alert and distributed new orders to field commanders.\n"
+"\n"
+"Diego's tasks were rather simple.  He was tightbeamed to a different sector of Hedoth Prime to erect a base that contained a combot Parts Factory and Assembly Bay.  Once operational, Diego needed to construct two combots to guard the base."
+msgstr ""
+"첫 번째 넥서스 대상자는 디에고 앤젤러스다.  그는 림텍의 전설 이카루스 앤젤러스가 둔 세 아들 가운데 맏이였다.  강한 개인적 야망과 림텍에 대한 충성, 가문의 명예감에 이끌린 디에고는 계급에서 계급으로 빠르게 승진했다.  \n"
+"\n"
+"밀애그로의 공격과 조너스, 스테판의 실종으로 코포네이션 동맹은 삐걱이기 시작했다.  림텍은 다른 코포네이션이 자국 영역을 침범할까 걱정하게 됐다.  최고 전술 책임자인 CTO 한센은 림텍 전군에 전투 태세를 명하고 야전 지휘관들에게 새 명령을 내렸다.\n"
+"\n"
+"디에고의 임무는 꽤 단순했다.  그는 헤도스 프라임의 다른 구역으로 타이트빔 송신을 받고 가서 부품 공장과 조립실을 갖춘 기지를 세워야 했다.  기지가 작동하면 디에고는 기지를 지킬 컴봇 두 대를 생산해야 했다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_01)
 #: TBD/X_01/MissionInfo.tbd:0x0340 TBD/X_01/gobjects.tbd:0x21D0
@@ -2333,7 +2408,7 @@ msgstr ""
 "\n"
 "배경\n"
 "* 호버트럭은 메타줄을 채굴하고 구조물을 건설하는 데 쓰인다.\n"
-"* 컴봇은 부품 공장에서 생산한 부품으로 조립실에서 제작된다.  컴봇 승무원은 냉동 배양소에서 징발한다."
+"* 컴봇은 부품 공장에서 생산한 부품으로 조립실에서 제작된다.  컴봇 승무원은 저온 배양소에서 징발한다."
 
 #. 미션 개인 일지(로그, 여러 줄) (X_01)
 #: TBD/X_01/MissionInfo.tbd:0x0596 TBD/X_01/gobjects.tbd:0x2426
@@ -2389,7 +2464,7 @@ msgstr "좋습니다! 이제 컴봇을 생산할 수 있도록 조립실을 건�
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
 #: TBD/X_01/MissionInfo.tbd:0x09E6 TBD/X_01/gobjects.tbd:0x2876
 msgid "If Manpower is low, you'll need to build a Cryofarm"
-msgstr "인력이 부족하면 냉동 배양소를 건설해야 합니다."
+msgstr "인력이 부족하면 저온 배양소를 건설해야 합니다."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
 #: TBD/X_01/MissionInfo.tbd:0x0A1A TBD/X_01/gobjects.tbd:0x28AA
@@ -2412,7 +2487,7 @@ msgstr "디에고 생존"
 #: TBD/X_01/MissionInfo.tbd:0x0A40 TBD/X_01/gobjects.tbd:0x28D0
 msgid ""
 "Select the Parts Factory and queue 2 Basic Torsos, 2 Basic Legs, and 4 Arms"
-msgstr "부품 공장을 선택하고 기본 몸통 2개, 기본 다리 2개, 팔 4개를 대기열에 넣으십시오."
+msgstr "부품 공장을 선택하고 기본 몸체 2개, 기본 다리 2개, 팔 4개를 대기열에 넣으십시오."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
 #: TBD/X_01/MissionInfo.tbd:0x0A8C TBD/X_01/gobjects.tbd:0x291C
@@ -2433,7 +2508,7 @@ msgstr "키패드 7, 9, 0, 2와 +, - 키로 카메라를 조작하십시오"
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
 #: TBD/X_01/MissionInfo.tbd:0x0B4E TBD/X_01/gobjects.tbd:0x29DE
 msgid "Additional Combot Crews can be acquired from Cryofarms"
-msgstr "냉동 배양소에서 컴봇 승무원을 추가로 확보할 수 있습니다."
+msgstr "저온 배양소에서 컴봇 승무원을 추가로 확보할 수 있습니다."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
 #: TBD/X_01/MissionInfo.tbd:0x0B86 TBD/X_01/gobjects.tbd:0x2A16
@@ -2462,20 +2537,16 @@ msgstr "디에고"
 msgid "Leo Cob"
 msgstr "레오 콥"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_01)
-#: TBD/X_01/gobjects.tbd:0x1E90
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_02)
+#: TBD/X_02/MissionInfo.tbd:0x0000 TBD/X_02/gobjects.tbd:0x2998
 msgid ""
-"The first nexus subject is Diego Angelus.  He was the eldest of the three sons of Rimtech's legendary Icarus Angelus. Driven by his strong personal ambition, devotion to Rimtech, and sense of family honor, Diego had quickly advanced through the ranks.  \n"
+"Responding to reports of further Mil-Agro raids, Diego was sent to establish the defenses of a Rimtech archaeology station.  Its remoteness from suitable landing sites made extending the defense grid to it a challenge.\n"
 "\n"
-"Following the Mil-Agro attack and the disappearance of Jonus and Stefan, the CorpoNation Alliance began to unravel.  Rimtech became concerned about other CorpoNations encroaching on its territories.  The Chief Tactical Officer, CTO Hansen, ordered all Rimtech forces to combat alert and distributed new orders to field commanders.\n"
-"\n"
-"Diego's tasks were rather simple.  He was tightbeamed to a different sector of Hedoth Prime to erect a base that contained a combot Parts Factory and Assembly Bay.  Once operational, Diego needed to construct two combots to guard the base."
+"In Diego's favor was that he had been given the opportunity to upgrade the neural implants of his staff, and that he had been assigned one of Rimtech's top pilots, Issadora Toltec, as his new second in command."
 msgstr ""
-"첫 번째 넥서스 대상자는 디에고 앤젤러스다.  그는 림텍의 전설 이카루스 앤젤러스가 둔 세 아들 가운데 맏이였다.  강한 개인적 야망과 림텍에 대한 충성, 가문의 명예감에 이끌린 디에고는 계급에서 계급으로 빠르게 승진했다.  \n"
+"밀애그로의 추가 습격 보고에 대응해 디에고는 림텍 고고학 연구소의 방어를 구축하러 파견됐다.  적합한 착륙 지점에서 멀리 떨어져 있어 방어망을 확장하는 일은 난제였다.\n"
 "\n"
-"밀애그로의 공격과 조너스, 스테판의 실종으로 코포네이션 동맹은 삐걱이기 시작했다.  림텍은 다른 코포네이션이 자국 영역을 침범할까 걱정하게 됐다.  최고 전술 책임자인 CTO 한센은 림텍 전군에 전투 태세를 명하고 야전 지휘관들에게 새 명령을 내렸다.\n"
-"\n"
-"디에고의 임무는 꽤 단순했다.  그는 헤도스 프라임의 다른 구역으로 타이트빔 송신을 받고 가서 부품 공장과 조립실을 갖춘 기지를 세워야 했다.  기지가 작동하면 디에고는 기지를 지킬 컴봇 두 대를 생산해야 했다."
+"디에고에게 유리한 점은 부하들의 신경 임플란트를 업그레이드할 기회를 얻었다는 것과, 림텍 최고의 조종사 중 한 명인 이사도라 톨텍이 새 부관으로 배속됐다는 것이었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_02)
 #: TBD/X_02/MissionInfo.tbd:0x01B2 TBD/X_02/gobjects.tbd:0x2B4A
@@ -2528,11 +2599,11 @@ msgstr ""
 "* 구조물 업그레이드는 구조물의 건설 속도와 방어력을 높이고 인력 요구량을 줄인다.\n"
 "* 교전지로 이동하는 동안 사령관은 위성 지도에서 유닛을 사전 건설할 수 있다.  물질 변환기가 착륙하면 이 유닛들이 즉시 타이트빔으로 지정 위치에 투입된다.\n"
 "* 일부 구조물은 방어장을 방출해 다른 구조물에 방패를 제공한다.  방어 중계기는 방어 고리가 교차하면 방어장의 범위를 넓힌다.\n"
-"* 시추 트럭은 지하 굴착에 쓰인다.\n"
+"* 드릴 트럭은 지하 굴착에 쓰인다.\n"
 "\n"
 "기술 발전\n"
-"* 에너지 방패 팔\n"
-"* 시추 트럭\n"
+"* 에너지 실드 팔\n"
+"* 드릴 트럭\n"
 "* 승강기\n"
 "* 데이터 중계기"
 
@@ -2638,16 +2709,22 @@ msgstr "전멸했습니다"
 msgid "Lord Zyan"
 msgstr "지얀 경"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_02)
-#: TBD/X_02/gobjects.tbd:0x2998
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_03)
+#: TBD/X_03/MissionInfo.tbd:0x0000 TBD/X_03/gobjects.tbd:0x32CC
 msgid ""
-"Responding to reports of further Mil-Agro raids, Diego was sent to establish the defenses of a Rimtech archaeology station.  Its remoteness from suitable landing sites made extending the defense grid to it a challenge.\n"
+"The fragile coalition of the CorpoNations was nurtured through years of considerable effort by Rimtech.  In spite of repeated attempts to negotiate a settlement, the Alliance was disintegrating.  Neuropa's possession of superior Hedoth technology was an advantage that CTO Hansen decided to neutralize.\n"
+"Since Hedoth biotech rapidly degenerates when damaged, researching combot technology would have to be accomplished in the battlefield.\n"
 "\n"
-"In Diego's favor was that he had been given the opportunity to upgrade the neural implants of his staff, and that he had been assigned one of Rimtech's top pilots, Issadora Toltec, as his new second in command."
+"To achieve Hansen's goals, Diego was sent to Rimtech owned region of the fauna world, Hedoth III.  If he encountered hostile Neuropa forces, Diego was ordered to destroy the enemy presence and research at least two of their combot parts.\n"
+"\n"
+"Also, a high speed data probe would be passing near the sector 52 minutes after Diego's scheduled arrival.  If he could complete his research in that time, the probe would relay the data sooner than would otherwise be possible.  A significant bonus would be rewarded for meeting the deadline."
 msgstr ""
-"밀애그로의 추가 습격 보고에 대응해 디에고는 림텍 고고학 연구소의 방어를 구축하러 파견됐다.  적합한 착륙 지점에서 멀리 떨어져 있어 방어망을 확장하는 일은 난제였다.\n"
+"코포네이션들의 불안정한 연합은 림텍이 오랜 세월 상당한 노력을 기울여 일궈낸 것이었다.  합의를 위한 협상이 거듭 시도됐지만, 동맹은 해체되고 있었다.  뉴로파가 가진 우수한 헤도스 기술은 CTO 한센이 무력화하기로 한 이점이었다.\n"
+"헤도스 생명공학 기술은 손상되면 빠르게 붕괴하므로, 컴봇 기술 연구는 전장에서 이뤄져야 했다.\n"
 "\n"
-"디에고에게 유리한 점은 부하들의 신경 임플란트를 업그레이드할 기회를 얻었다는 것과, 림텍 최고의 조종사 중 한 명인 이사도라 톨텍이 새 부관으로 배속됐다는 것이었다."
+"한센의 목표를 달성하기 위해 디에고는 생물의 행성 헤도스 III의 림텍 영역으로 파견됐다.  적대적인 뉴로파군과 마주치면, 디에고는 적의 주둔을 파괴하고 적 컴봇 부품 가운데 적어도 두 가지를 연구하라는 명을 받았다.\n"
+"\n"
+"또한 디에고의 예정 도착 시각으로부터 52분 뒤에 고속 데이터 탐사정이 그 구역 근처를 지나갈 예정이었다.  그때까지 연구를 마친다면 탐사정이 가능했을 때보다 더 빨리 데이터를 중계할 수 있었다.  기한을 지키면 상당한 보너스가 주어질 예정이었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_03)
 #: TBD/X_03/MissionInfo.tbd:0x03D0 TBD/X_03/gobjects.tbd:0x369C
@@ -2702,7 +2779,7 @@ msgstr ""
 "기술 발전\n"
 "* 장갑 주먹\n"
 "* 정찰 다리\n"
-"* 불규칙 미사일 몸통\n"
+"* 불규칙 미사일 몸체\n"
 "* 이동식 포병\n"
 "* 이동식 벽 기관포 포탑\n"
 "* 이동식 벽 레이저 포탑\n"
@@ -2771,22 +2848,16 @@ msgstr "패배했습니다"
 msgid "Brother Roland"
 msgstr "롤란드 형제"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_03)
-#: TBD/X_03/gobjects.tbd:0x32CC
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_04)
+#: TBD/X_04/MissionInfo.tbd:0x0000 TBD/X_04/gobjects.tbd:0x8E60
 msgid ""
-"The fragile coalition of the CorpoNations was nurtured through years of considerable effort by Rimtech.  In spite of repeated attempts to negotiate a settlement, the Alliance was disintegrating.  Neuropa's possession of superior Hedoth technology was an advantage that CTO Hansen decided to neutralize.\n"
-"Since Hedoth biotech rapidly degenerates when damaged, researching combot technology would have to be accomplished in the battlefield.\n"
+"In a war fought over possession of Hedoth technology, Hedoth ruins and artifacts were constantly sought.  As we know, Hedoth II was an artificial planet containing many Hedoth structures, and Gamma Sector was particularly rich with these Enhancers.  All three CorpoNations vied for this sector, but total domination was elusive.\n"
 "\n"
-"To achieve Hansen's goals, Diego was sent to Rimtech owned region of the fauna world, Hedoth III.  If he encountered hostile Neuropa forces, Diego was ordered to destroy the enemy presence and research at least two of their combot parts.\n"
-"\n"
-"Also, a high speed data probe would be passing near the sector 52 minutes after Diego's scheduled arrival.  If he could complete his research in that time, the probe would relay the data sooner than would otherwise be possible.  A significant bonus would be rewarded for meeting the deadline."
+"Rimtech put many survey teams into Gamma Sector, one of which discovered a functioning Hedoth structure.  But before it could be studied, Mil-Agro established a new base nearby, and expelled the survey team.  Due to his prior experience, Diego was assigned to secure the Hedoth structure and eliminate the enemy presence."
 msgstr ""
-"코포네이션들의 불안정한 연합은 림텍이 오랜 세월 상당한 노력을 기울여 일궈낸 것이었다.  합의를 위한 협상이 거듭 시도됐지만, 동맹은 해체되고 있었다.  뉴로파가 가진 우수한 헤도스 기술은 CTO 한센이 무력화하기로 한 이점이었다.\n"
-"헤도스 생명공학 기술은 손상되면 빠르게 붕괴하므로, 컴봇 기술 연구는 전장에서 이뤄져야 했다.\n"
+"헤도스 기술의 소유권을 두고 벌어진 전쟁에서 헤도스 유적과 유물은 늘 탐색의 대상이었다. 알려진 대로 헤도스 II는 많은 헤도스 구조물을 품은 인공 행성이었고, 감마 구역에는 이런 강화 장치가 특히 풍부했다. 세 코포네이션 모두 이 구역을 두고 다투었지만, 완전한 지배는 쉽게 이뤄지지 않았다.\n"
 "\n"
-"한센의 목표를 달성하기 위해 디에고는 생물의 행성 헤도스 III의 림텍 영역으로 파견됐다.  적대적인 뉴로파군과 마주치면, 디에고는 적의 주둔을 파괴하고 적 컴봇 부품 가운데 적어도 두 가지를 연구하라는 명을 받았다.\n"
-"\n"
-"또한 디에고의 예정 도착 시각으로부터 52분 뒤에 고속 데이터 탐사정이 그 구역 근처를 지나갈 예정이었다.  그때까지 연구를 마친다면 탐사정이 가능했을 때보다 더 빨리 데이터를 중계할 수 있었다.  기한을 지키면 상당한 보너스가 주어질 예정이었다."
+"림텍은 감마 구역에 여러 조사팀을 투입했고, 그중 하나가 작동 중인 헤도스 구조물을 발견했다. 그러나 연구가 시작되기도 전에 밀애그로가 근처에 새 기지를 세우고 조사팀을 축출했다. 디에고는 이전 경험을 인정받아 헤도스 구조물을 확보하고 적의 존재를 소탕하는 임무를 맡았다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_04)
 #: TBD/X_04/MissionInfo.tbd:0x028E TBD/X_04/gobjects.tbd:0x90EE
@@ -2833,7 +2904,7 @@ msgstr ""
 "\n"
 "배경\n"
 "* 호버 제트는 지표층과 궤도층 사이를 비행할 수 있다.\n"
-"* 시추 트럭은 헤도스 구조물을 점령할 수 있다\n"
+"* 드릴 트럭은 헤도스 구조물을 점령할 수 있다\n"
 "\n"
 "기술 발전\n"
 "* 격납고\n"
@@ -2934,16 +3005,16 @@ msgstr "에이스 콥"
 msgid "Zoral Ro"
 msgstr "조랄 로"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_04)
-#: TBD/X_04/gobjects.tbd:0x8E60
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_05)
+#: TBD/X_05/MissionInfo.tbd:0x0000 TBD/X_05/gobjects.tbd:0x2B60
 msgid ""
-"In a war fought over possession of Hedoth technology, Hedoth ruins and artifacts were constantly sought.  As we know, Hedoth II was an artificial planet containing many Hedoth structures, and Gamma Sector was particularly rich with these Enhancers.  All three CorpoNations vied for this sector, but total domination was elusive.\n"
+"Rimtech had suffered a series of humiliating losses at the hands of its enemies.  Diego threw himself into each new mission, driven by a growing sense of self-importance and a need to restore honor to the family name.  Interestingly, his relationship with Issadora Toltec had moved from a professional level to a personal one, and would ultimately prove costly.\n"
 "\n"
-"Rimtech put many survey teams into Gamma Sector, one of which discovered a functioning Hedoth structure.  But before it could be studied, Mil-Agro established a new base nearby, and expelled the survey team.  Due to his prior experience, Diego was assigned to secure the Hedoth structure and eliminate the enemy presence."
+"When Neuropa inserted a commando team into a Rimtech storage park, a rapid response was required.  CTO Hansen authorized the expense of tightbeaming Diego to the scene.  His mission: eliminate the intruders before they could launch their Matter Converter and escape."
 msgstr ""
-"헤도스 기술의 소유권을 두고 벌어진 전쟁에서 헤도스 유적과 유물은 늘 탐색의 대상이었다. 알려진 대로 헤도스 II는 많은 헤도스 구조물을 품은 인공 행성이었고, 감마 구역에는 이런 강화 장치가 특히 풍부했다. 세 코포네이션 모두 이 구역을 두고 다투었지만, 완전한 지배는 쉽게 이뤄지지 않았다.\n"
+"림텍은 적들의 손에 일련의 굴욕적인 패배를 당했다.  디에고는 커져가는 자만심과 가문의 명예를 되찾아야 한다는 강박에 사로잡혀 새 임무마다 몸을 던졌다.  흥미롭게도 이사도라 톨텍과의 관계는 업무적 단계를 넘어 사적인 단계로 발전했고, 결국 큰 대가를 치르게 된다.\n"
 "\n"
-"림텍은 감마 구역에 여러 조사팀을 투입했고, 그중 하나가 작동 중인 헤도스 구조물을 발견했다. 그러나 연구가 시작되기도 전에 밀애그로가 근처에 새 기지를 세우고 조사팀을 축출했다. 디에고는 이전 경험을 인정받아 헤도스 구조물을 확보하고 적의 존재를 소탕하는 임무를 맡았다."
+"뉴로파가 특공대를 림텍 저장 단지에 침투시키자 즉각 대응이 필요했다.  CTO 한센은 디에고를 현장으로 타이트빔 전송하는 비용을 승인했다.  임무는 침입자들이 물질 변환기를 발진시키고 도주하기 전에 섬멸하는 것이었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_05)
 #: TBD/X_05/MissionInfo.tbd:0x0278 TBD/X_05/gobjects.tbd:0x2DD8
@@ -3043,16 +3114,16 @@ msgstr "적 물질 변환기 발진 저지"
 msgid "Lord Cherzog"
 msgstr "체르조그 경"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_05)
-#: TBD/X_05/gobjects.tbd:0x2B60
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_06)
+#: TBD/X_06/MissionInfo.tbd:0x0000 TBD/X_06/gobjects.tbd:0x599C
 msgid ""
-"Rimtech had suffered a series of humiliating losses at the hands of its enemies.  Diego threw himself into each new mission, driven by a growing sense of self-importance and a need to restore honor to the family name.  Interestingly, his relationship with Issadora Toltec had moved from a professional level to a personal one, and would ultimately prove costly.\n"
+"The New Providence massacre was a serious blow to Rimtech, but had a unexpected outcome.  Instead of demoralizing Rimtech, it galvanized opposition to Mil-Agro, both in Rimtech and even Neuropa.  Rimtech's forces were imbued with a new sense of purpose, ferocity, and a need for vengeance.  \"For New Providence!\" became Rimtech's battle cry.\n"
 "\n"
-"When Neuropa inserted a commando team into a Rimtech storage park, a rapid response was required.  CTO Hansen authorized the expense of tightbeaming Diego to the scene.  His mission: eliminate the intruders before they could launch their Matter Converter and escape."
+"When satellite imaging revealed an Attack Enhancer near Ty's Gulch, a Mil-Agro sector, Rimtech struck decisively.  Determined to gain an advantage, CTO Hansen sent Diego to capture the Enhancer before Mil-Agro could reach it.  Rescue ships would be sent to evacuate his staff upon mission completion."
 msgstr ""
-"림텍은 적들의 손에 일련의 굴욕적인 패배를 당했다.  디에고는 커져가는 자만심과 가문의 명예를 되찾아야 한다는 강박에 사로잡혀 새 임무마다 몸을 던졌다.  흥미롭게도 이사도라 톨텍과의 관계는 업무적 단계를 넘어 사적인 단계로 발전했고, 결국 큰 대가를 치르게 된다.\n"
+"뉴프로비던스 학살은 림텍에 심각한 타격이었지만, 예상치 못한 결과를 낳았다.  림텍은 사기를 잃기는커녕 림텍 안에서, 심지어 뉴로파에서까지 밀애그로에 대한 반발이 거세졌다.  림텍군은 새로운 목적의식과 맹렬함, 복수심으로 무장했다.  \"뉴프로비던스를 위하여!\"가 림텍의 함성이 되었다.\n"
 "\n"
-"뉴로파가 특공대를 림텍 저장 단지에 침투시키자 즉각 대응이 필요했다.  CTO 한센은 디에고를 현장으로 타이트빔 전송하는 비용을 승인했다.  임무는 침입자들이 물질 변환기를 발진시키고 도주하기 전에 섬멸하는 것이었다."
+"위성 영상으로 밀애그로 구역인 타이 협곡 부근에서 공격 강화 장치가 드러나자 림텍은 단호하게 공격에 나섰다.  우세를 확보하기로 결심한 CTO 한센은 밀애그로가 그 장치에 다다르기 전에 나포하도록 디에고를 보냈다.  임무를 마치면 구조선이 그의 부하들을 후송할 예정이었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_06)
 #: TBD/X_06/MissionInfo.tbd:0x0286 TBD/X_06/gobjects.tbd:0x5C22
@@ -3102,15 +3173,15 @@ msgid ""
 msgstr ""
 "\n"
 "배경\n"
-"* 시추 트럭으로 외계 강화 장치를 \"침공\"할 수 있다.  시추 트럭이 침공을 마치면 그 구조물의 강화 효과가 침공한 진영에 적용된다.\n"
+"* 드릴 트럭으로 외계 강화 장치를 \"침공\"할 수 있다.  드릴 트럭이 침공을 마치면 그 구조물의 강화 효과가 침공한 진영에 적용된다.\n"
 "* 점프제트 다리는 컴봇에 지형을 넘어 날아 지표층과 궤도층 사이를 오갈 능력을 준다.\n"
-"* 격투 강화 다리는 전투에서 쓰는 모든 격투 무기의 피해를 높인다.\n"
+"* HTH 업글 다리는 전투에서 쓰는 모든 격투 무기의 피해를 높인다.\n"
 "* 네메시스 차량은 전장에서 적 컴봇을 일시적으로 무력화하는 데 쓰인다.\n"
 "* AI 시설은 구조물 지휘에 필요한 총 인력을 줄인다.\n"
 "\n"
 "기술 발전\n"
 "* 점프제트 다리\n"
-"* 격투 강화 다리\n"
+"* HTH 업글 다리\n"
 "* 네메시스\n"
 "* 호버 폭격기\n"
 "* AI 시설"
@@ -3197,16 +3268,16 @@ msgstr "강화 장치 점령"
 msgid "General Fang"
 msgstr "팡 장군"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_06)
-#: TBD/X_06/gobjects.tbd:0x599C
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_07)
+#: TBD/X_07/MissionInfo.tbd:0x0000 TBD/X_07/gobjects.tbd:0x52B8
 msgid ""
-"The New Providence massacre was a serious blow to Rimtech, but had a unexpected outcome.  Instead of demoralizing Rimtech, it galvanized opposition to Mil-Agro, both in Rimtech and even Neuropa.  Rimtech's forces were imbued with a new sense of purpose, ferocity, and a need for vengeance.  \"For New Providence!\" became Rimtech's battle cry.\n"
+"Rimtech's CommDiv received distress signals from missing members of Diego's squad, who had escaped in a damaged shuttle to a sector of Hedoth III controlled by Neuropa.  Diego sought permission to launch a rescue but CTO Hansen refused.  Resources were scarce, and only one operation was planned for that region: to destroy the newly developed Neuropa railguns that threatened an inbound Rimtech convoy.\n"
 "\n"
-"When satellite imaging revealed an Attack Enhancer near Ty's Gulch, a Mil-Agro sector, Rimtech struck decisively.  Determined to gain an advantage, CTO Hansen sent Diego to capture the Enhancer before Mil-Agro could reach it.  Rescue ships would be sent to evacuate his staff upon mission completion."
+"Diego usurped this mission from another squad by pulling rank on it's commander. Reports indicated the escapees could be found north of the only suitable landing site. He was determined to rescue them, but needed to destroy the railguns as well."
 msgstr ""
-"뉴프로비던스 학살은 림텍에 심각한 타격이었지만, 예상치 못한 결과를 낳았다.  림텍은 사기를 잃기는커녕 림텍 안에서, 심지어 뉴로파에서까지 밀애그로에 대한 반발이 거세졌다.  림텍군은 새로운 목적의식과 맹렬함, 복수심으로 무장했다.  \"뉴프로비던스를 위하여!\"가 림텍의 함성이 되었다.\n"
+"림텍 통신부는 디에고의 분대에서 실종된 대원들의 조난 신호를 받았다. 그들은 손상된 셔틀을 타고 뉴로파가 점령한 헤도스 III의 한 구역으로 탈출한 상태였다.  디에고는 구출 작전 허가를 요청했지만 CTO 한센이 거부했다.  자원이 부족했고 그 지역에는 딱 한 가지 작전만 계획되어 있었다. 림텍 수송대를 위협하는 신형 뉴로파 레일건을 파괴하는 일이었다.\n"
 "\n"
-"위성 영상으로 밀애그로 구역인 타이 협곡 부근에서 공격 강화 장치가 드러나자 림텍은 단호하게 공격에 나섰다.  우세를 확보하기로 결심한 CTO 한센은 밀애그로가 그 장치에 다다르기 전에 나포하도록 디에고를 보냈다.  임무를 마치면 구조선이 그의 부하들을 후송할 예정이었다."
+"디에고는 해당 분대의 지휘관에게 계급을 내세워 그 작전을 가로챘다. 보고에 따르면 탈출자들은 유일한 적합 착륙 지점 북쪽에서 발견될 수 있었다. 그는 반드시 그들을 구하겠다고 결심했으나 레일건도 함께 파괴해야 했다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_07)
 #: TBD/X_07/MissionInfo.tbd:0x028E TBD/X_07/gobjects.tbd:0x5546
@@ -3256,13 +3327,13 @@ msgstr ""
 "\n"
 "배경\n"
 "* 레일건은 먼 거리로 발사체를 쏜다.\n"
-"* 점 방어 체계는 방어체로 레일건 공격을 막아낸다.\n"
+"* 포인트 방어 체계는 방어체로 레일건 공격을 막아낸다.\n"
 "\n"
 "기술 발전\n"
-"* EMP 몸통\n"
-"* 장갑 몸통\n"
-"* 점 방어 체계\n"
-"* 레일건 위상 충전 포탑\n"
+"* EMP 몸체\n"
+"* 장갑 몸체\n"
+"* 포인트 방어 체계\n"
+"* 레일건 위상 차지 포탑\n"
 "* 레일건 정찰 기둥 일제사격"
 
 #. 미션 개인 일지(로그, 여러 줄) (X_07)
@@ -3347,16 +3418,16 @@ msgstr "림텍 탈출자 생존"
 msgid "Bishop Rau"
 msgstr "라우 주교"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_07)
-#: TBD/X_07/gobjects.tbd:0x52B8
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_08)
+#: TBD/X_08/MissionInfo.tbd:0x0000 TBD/X_08/gobjects.tbd:0x5AAC
 msgid ""
-"Rimtech's CommDiv received distress signals from missing members of Diego's squad, who had escaped in a damaged shuttle to a sector of Hedoth III controlled by Neuropa.  Diego sought permission to launch a rescue but CTO Hansen refused.  Resources were scarce, and only one operation was planned for that region: to destroy the newly developed Neuropa railguns that threatened an inbound Rimtech convoy.\n"
+"Alarmed by Diego's activities and reports of his increasingly erratic behavior, CTO Hansen ordered Diego's squad to provide security for a Rimtech Board meeting at Sperry Ridge.  Hansen planned to use this opportunity to evaluate Diego's mental state.\n"
 "\n"
-"Diego usurped this mission from another squad by pulling rank on it's commander. Reports indicated the escapees could be found north of the only suitable landing site. He was determined to rescue them, but needed to destroy the railguns as well."
+"Diego, driven beyond his breaking point by grief, ignored Hansen's orders.  IntelDiv had reports that indicated Akiri's Assassins were among the Mil-Agro forces in a nearby sector.  Although this sector held no strategic value in the war, Diego was determined to gain vengeance."
 msgstr ""
-"림텍 통신부는 디에고의 분대에서 실종된 대원들의 조난 신호를 받았다. 그들은 손상된 셔틀을 타고 뉴로파가 점령한 헤도스 III의 한 구역으로 탈출한 상태였다.  디에고는 구출 작전 허가를 요청했지만 CTO 한센이 거부했다.  자원이 부족했고 그 지역에는 딱 한 가지 작전만 계획되어 있었다. 림텍 수송대를 위협하는 신형 뉴로파 레일건을 파괴하는 일이었다.\n"
+"디에고의 행적과 날로 변해가는 그의 행동에 대한 보고에 경계심을 품은 한센 CTO는 디에고의 부대에게 스페리 능선에서 열리는 림텍 이사회의 경비를 맡겼다.  한센은 이 기회를 디에고의 정신 상태를 평가하는 데 쓰려 했다.\n"
 "\n"
-"디에고는 해당 분대의 지휘관에게 계급을 내세워 그 작전을 가로챘다. 보고에 따르면 탈출자들은 유일한 적합 착륙 지점 북쪽에서 발견될 수 있었다. 그는 반드시 그들을 구하겠다고 결심했으나 레일건도 함께 파괴해야 했다."
+"슬픔에 한계를 넘어선 디에고는 한센의 명령을 무시했다.  정보부는 인근 구역의 밀애그로군에 아키리의 암살단이 있다는 보고를 갖고 있었다.  이 구역이 전쟁에서 아무런 전략적 가치도 없었지만, 디에고는 복수를 결심했다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_08)
 #: TBD/X_08/MissionInfo.tbd:0x0216 TBD/X_08/gobjects.tbd:0x5CC2
@@ -3456,16 +3527,16 @@ msgstr "벌 콥"
 msgid "Brother Niko"
 msgstr "니코 형제"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_08)
-#: TBD/X_08/gobjects.tbd:0x5AAC
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_09)
+#: TBD/X_09/MissionInfo.tbd:0x0000 TBD/X_09/gobjects.tbd:0x6010
 msgid ""
-"Alarmed by Diego's activities and reports of his increasingly erratic behavior, CTO Hansen ordered Diego's squad to provide security for a Rimtech Board meeting at Sperry Ridge.  Hansen planned to use this opportunity to evaluate Diego's mental state.\n"
+"Diego had reached a Rimtech shuttle hub when the news arrived. A Mil-Agro force had launched a sneak attack on the Board meeting at Sperry Ridge.  The first strike casualties included numerous members of the Rimtech Board, including CTO Hansen.  \n"
 "\n"
-"Diego, driven beyond his breaking point by grief, ignored Hansen's orders.  IntelDiv had reports that indicated Akiri's Assassins were among the Mil-Agro forces in a nearby sector.  Although this sector held no strategic value in the war, Diego was determined to gain vengeance."
+"The shuttle hub had power for a single tightbeam transit and Diego was the ranking officer. He would be tightbeamed, alone, into Sperry Ridge.  His mission: to take command of the base and eliminate the enemy."
 msgstr ""
-"디에고의 행적과 날로 변해가는 그의 행동에 대한 보고에 경계심을 품은 한센 CTO는 디에고의 부대에게 스페리 능선에서 열리는 림텍 이사회의 경비를 맡겼다.  한센은 이 기회를 디에고의 정신 상태를 평가하는 데 쓰려 했다.\n"
+"소식이 전해졌을 때 디에고는 림텍 셔틀허브에 도착해 있었다. 밀애그로 군이 스페리 능선에서 열린 이사회에 기습을 가한 것이다. 첫 공격으로 림텍 이사회의 여러 구성원이 사망했으며, CTO 한센도 그 안에 있었다.  \n"
 "\n"
-"슬픔에 한계를 넘어선 디에고는 한센의 명령을 무시했다.  정보부는 인근 구역의 밀애그로군에 아키리의 암살단이 있다는 보고를 갖고 있었다.  이 구역이 전쟁에서 아무런 전략적 가치도 없었지만, 디에고는 복수를 결심했다."
+"셔틀허브의 전력은 타이트빔 1회 전송에만 쓸 수 있었고, 최선임 장교는 디에고였다. 그는 혼자서 타이트빔으로 스페리 능선에 전송될 예정이었다. 그의 임무는 기지의 지휘권을 장악하고 적을 소멸시키는 것이었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_09)
 #: TBD/X_09/MissionInfo.tbd:0x01CC TBD/X_09/gobjects.tbd:0x61DC
@@ -3559,16 +3630,22 @@ msgstr "밀애그로 군 파괴"
 msgid "C.S. Cob"
 msgstr "C.S. 콥"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_09)
-#: TBD/X_09/gobjects.tbd:0x6010
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_10)
+#: TBD/X_10/MissionInfo.tbd:0x0000 TBD/X_10/gobjects.tbd:0x76D0
 msgid ""
-"Diego had reached a Rimtech shuttle hub when the news arrived. A Mil-Agro force had launched a sneak attack on the Board meeting at Sperry Ridge.  The first strike casualties included numerous members of the Rimtech Board, including CTO Hansen.  \n"
-"\n"
-"The shuttle hub had power for a single tightbeam transit and Diego was the ranking officer. He would be tightbeamed, alone, into Sperry Ridge.  His mission: to take command of the base and eliminate the enemy."
+"In contrast to its unsuccessful operations on other Hedoth planets, Rimtech "
+"had almost completely conquered Hedoth Prime.  Only one sector of that world"
+" remained under Mil-Agro control, and Rimtech wanted exclusive control.  In "
+"a move perceived by the Board as an act of supreme bravery, but actually "
+"motivated by intelligence reports that Akiri's Assassins were in that "
+"region, Diego personally assumed command of the Rimtech forces there.  "
+"Undisputed mastery of Hedoth Prime was strategically sound, but eliminating "
+"Akiri's Assassins was all that mattered to Diego."
 msgstr ""
-"소식이 전해졌을 때 디에고는 림텍 셔틀허브에 도착해 있었다. 밀애그로 군이 스페리 능선에서 열린 이사회에 기습을 가한 것이다. 첫 공격으로 림텍 이사회의 여러 구성원이 사망했으며, CTO 한센도 그 안에 있었다.  \n"
-"\n"
-"셔틀허브의 전력은 타이트빔 1회 전송에만 쓸 수 있었고, 최선임 장교는 디에고였다. 그는 혼자서 타이트빔으로 스페리 능선에 전송될 예정이었다. 그의 임무는 기지의 지휘권을 장악하고 적을 소멸시키는 것이었다."
+"다른 헤도스 행성에서의 실패와 달리, 림텍은 헤도스 프라임을 거의 완전히 정복했다. 그 행성에서 밀애그로 통제 아래 남은 구역은 단 한 "
+"곳뿐이었고, 림텍은 그곳의 독점적 장악을 원했다. 이사회는 이를 최고의 용맹으로 여겼지만, 실제 동기는 그 지역에 아키리의 암살단이 "
+"있다는 첩보였다. 디에고는 직접 그곳의 림텍 부대 지휘를 맡았다. 헤도스 프라임의 확고한 장악은 전략적으로 옳았지만, 디에고에게 중요한 "
+"것은 아키리의 암살단을 없애는 일뿐이었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_10)
 #: TBD/X_10/MissionInfo.tbd:0x0238 TBD/X_10/gobjects.tbd:0x7908
@@ -3651,22 +3728,20 @@ msgstr "밀애그로 세력 소멸"
 msgid "Akiri"
 msgstr "아키리"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_10)
-#: TBD/X_10/gobjects.tbd:0x76D0
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_01)
+#: TBD/Y_01/MissionInfo.tbd:0x0000 TBD/Y_01/gobjects.tbd:0x101C
 msgid ""
-"In contrast to its unsuccessful operations on other Hedoth planets, Rimtech "
-"had almost completely conquered Hedoth Prime.  Only one sector of that world"
-" remained under Mil-Agro control, and Rimtech wanted exclusive control.  In "
-"a move perceived by the Board as an act of supreme bravery, but actually "
-"motivated by intelligence reports that Akiri's Assassins were in that "
-"region, Diego personally assumed command of the Rimtech forces there.  "
-"Undisputed mastery of Hedoth Prime was strategically sound, but eliminating "
-"Akiri's Assassins was all that mattered to Diego."
+"The second nexus subject is Stefan Angelus,   the youngest of the three Angelus brothers.   At Rimtech he had been Diego's protege, and was fiercely loyal to the family.  \n"
+"\n"
+"Stefan's \"rescue\" by the Mil-Agro Skyhawks was not the blessing he initially thought.  Mil-Agro's reputation as the most brutal CorpoNation was well deserved.  Mil-Agro's business began with penal colonies and forced labor exo-farms, but grew to encompass deep space mining and other hazardous industries.  Criminals, undesirables, and the poor, populated Mil-Agro's ranks.  All were secretly fitted with neural implants, forcing their obedience to Mil-Agro and its founders, the Cob family.\n"
+"\n"
+"The CorpoNations were not yet in a declared state of war, but this was irrelevant to Mil-Agro.  Stefan was sent to Hedoth III, where rival Neuropa had begun an excavation project.  His mission: to launch a sneak attack and destroy the enemy base."
 msgstr ""
-"다른 헤도스 행성에서의 실패와 달리, 림텍은 헤도스 프라임을 거의 완전히 정복했다. 그 행성에서 밀애그로 통제 아래 남은 구역은 단 한 "
-"곳뿐이었고, 림텍은 그곳의 독점적 장악을 원했다. 이사회는 이를 최고의 용맹으로 여겼지만, 실제 동기는 그 지역에 아키리의 암살단이 "
-"있다는 첩보였다. 디에고는 직접 그곳의 림텍 부대 지휘를 맡았다. 헤도스 프라임의 확고한 장악은 전략적으로 옳았지만, 디에고에게 중요한 "
-"것은 아키리의 암살단을 없애는 일뿐이었다."
+"두 번째 넥서스 대상자는 스테판 앤젤러스로, 앤젤러스 형제 셋 가운데 막내다.   림텍에서 그는 디에고의 제자였고 가문에 맹렬히 충성했다.  \n"
+"\n"
+"밀애그로 스카이호크에 의한 스테판의 \"구출\"은 그가 처음 생각한 축복이 아니었다.  가장 잔혹한 코포네이션이라는 밀애그로의 평판은 마땅했다.  밀애그로의 사업은 형무소 식민지와 강제 노동 외곽 농장에서 시작됐으나 우주 심부 채굴과 다른 위험한 산업으로까지 확장됐다.  범죄자, 비호감자, 빈민들이 밀애그로의 대열을 채웠다.  이들은 모두 비밀리에 신경 임플란트를 이식받아 밀애그로와 그 창립자 콥 가문에 복종하도록 강제됐다.  \n"
+"\n"
+"코포네이션들은 아직 선전포고를 하지 않은 상태였지만, 밀애그로에겐 그런 것이 문제가 아니었다.  스테판은 라이벌 뉴로파가 발굴 사업을 시작한 헤도스 III로 파견됐다.  그의 임무는 기습을 가해 적 기지를 파괴하는 것이었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_01)
 #: TBD/Y_01/MissionInfo.tbd:0x0396 TBD/Y_01/gobjects.tbd:0x13B2
@@ -3703,7 +3778,7 @@ msgstr ""
 "\n"
 "배경\n"
 "* 호버트럭은 메타줄을 채굴하고 구조물을 건설하는 데 쓰인다.\n"
-"* 컴봇은 부품 공장에서 생산한 부품으로 조립실에서 제작된다.  컴봇 승무원은 냉동 배양소에서 징발한다."
+"* 컴봇은 부품 공장에서 생산한 부품으로 조립실에서 제작된다.  컴봇 승무원은 저온 배양소에서 징발한다."
 
 #. 미션 개인 일지(로그, 여러 줄) (Y_01)
 #: TBD/Y_01/MissionInfo.tbd:0x0568 TBD/Y_01/gobjects.tbd:0x1584
@@ -3790,20 +3865,16 @@ msgstr "스테판"
 msgid "Lord Ghem"
 msgstr "겜 경"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_01)
-#: TBD/Y_01/gobjects.tbd:0x101C
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_02)
+#: TBD/Y_02/MissionInfo.tbd:0x0000 TBD/Y_02/gobjects.tbd:0x26A8
 msgid ""
-"The second nexus subject is Stefan Angelus,   the youngest of the three Angelus brothers.   At Rimtech he had been Diego's protege, and was fiercely loyal to the family.  \n"
+"The Cob family sought to press its advantage before all-out war commenced and several Rimtech bases were selected for immediate attack.  The Mil-Agro forces were instructed to crush the enemy.\n"
 "\n"
-"Stefan's \"rescue\" by the Mil-Agro Skyhawks was not the blessing he initially thought.  Mil-Agro's reputation as the most brutal CorpoNation was well deserved.  Mil-Agro's business began with penal colonies and forced labor exo-farms, but grew to encompass deep space mining and other hazardous industries.  Criminals, undesirables, and the poor, populated Mil-Agro's ranks.  All were secretly fitted with neural implants, forcing their obedience to Mil-Agro and its founders, the Cob family.\n"
-"\n"
-"The CorpoNations were not yet in a declared state of war, but this was irrelevant to Mil-Agro.  Stefan was sent to Hedoth III, where rival Neuropa had begun an excavation project.  His mission: to launch a sneak attack and destroy the enemy base."
+"Brik Cob was determined to test Stefan.  Stefan was sent on a particularly difficult mission to Cor'nanda Canyon on Hedoth Prime, and he was assigned a roster of raw \"recruits\".  One of these recruits, a youth named Akiri Sasahara, would eventually become a central figure in the lives of Brik Cob, Stefan, and Diego."
 msgstr ""
-"두 번째 넥서스 대상자는 스테판 앤젤러스로, 앤젤러스 형제 셋 가운데 막내다.   림텍에서 그는 디에고의 제자였고 가문에 맹렬히 충성했다.  \n"
+"콥 가문은 전면전이 시작되기 전에 우세를 굳히려 했고, 림텍 기지 여러 곳이 즉시 공격 대상으로 선정됐다.  밀애그로군은 적을 짓밟으라는 명을 받았다.\n"
 "\n"
-"밀애그로 스카이호크에 의한 스테판의 \"구출\"은 그가 처음 생각한 축복이 아니었다.  가장 잔혹한 코포네이션이라는 밀애그로의 평판은 마땅했다.  밀애그로의 사업은 형무소 식민지와 강제 노동 외곽 농장에서 시작됐으나 우주 심부 채굴과 다른 위험한 산업으로까지 확장됐다.  범죄자, 비호감자, 빈민들이 밀애그로의 대열을 채웠다.  이들은 모두 비밀리에 신경 임플란트를 이식받아 밀애그로와 그 창립자 콥 가문에 복종하도록 강제됐다.  \n"
-"\n"
-"코포네이션들은 아직 선전포고를 하지 않은 상태였지만, 밀애그로에겐 그런 것이 문제가 아니었다.  스테판은 라이벌 뉴로파가 발굴 사업을 시작한 헤도스 III로 파견됐다.  그의 임무는 기습을 가해 적 기지를 파괴하는 것이었다."
+"브릭 콥은 스테판을 시험하기로 마음먹었다.  스테판은 헤도스 프라임의 코난다 협곡으로 특히 어려운 임무에 파견됐고, 풋내기 \"신병\"들로 구성된 명단을 배정받았다.  그중 아키리 사사하라라는 젊은이는 훗날 브릭 콥, 스테판, 디에고의 삶에서 핵심 인물이 되었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_02)
 #: TBD/Y_02/MissionInfo.tbd:0x0202 TBD/Y_02/gobjects.tbd:0x28AA
@@ -3859,12 +3930,12 @@ msgstr ""
 "* 구조물 업그레이드는 구조물의 건설 속도와 방어력을 높이고 인력 요구량을 줄인다.\n"
 "* 교전지로 이동하는 동안 사령관은 위성 지도에서 유닛을 사전 건설할 수 있다.  물질 변환기가 착륙하면 이 유닛들이 즉시 타이트빔으로 지정 위치에 투입된다.\n"
 "* 일부 구조물은 보전 역장을 방출해 다른 구조물에 방패를 제공한다.  이로써 방어 고리가 생긴다.  방어 중계기는 방어 고리가 교차하면 그 범위를 넓힌다.\n"
-"* 시추 트럭은 지하 굴착에 쓰인다.\n"
+"* 드릴 트럭은 지하 굴착에 쓰인다.\n"
 "* 정찰 기둥은 지표와 지하의 지형을 동시에 드러낸다.\n"
 "\n"
 "기술 발전\n"
-"* 동력 총 다리\n"
-"* 시추 트럭\n"
+"* 파워 건 다리\n"
+"* 드릴 트럭\n"
 "* 승강기\n"
 "* 데이터 중계기\n"
 "* 정찰 기둥"
@@ -3949,16 +4020,16 @@ msgstr "전멸했습니다."
 msgid "Crpl. Dan"
 msgstr "댄 상병"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_02)
-#: TBD/Y_02/gobjects.tbd:0x26A8
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_03)
+#: TBD/Y_03/MissionInfo.tbd:0x0000 TBD/Y_03/gobjects.tbd:0x3434
 msgid ""
-"The Cob family sought to press its advantage before all-out war commenced and several Rimtech bases were selected for immediate attack.  The Mil-Agro forces were instructed to crush the enemy.\n"
+"To date Mil-Agro had been fortunate that its blatant acts of aggression had not resulted in open declarations of war.  Rimtech continued to sue for peace, and Neuropa appeared outwardly indecisive.  The Cobs feigned interest in a negotiated settlement while secretly pressing forward with their attacks.\n"
 "\n"
-"Brik Cob was determined to test Stefan.  Stefan was sent on a particularly difficult mission to Cor'nanda Canyon on Hedoth Prime, and he was assigned a roster of raw \"recruits\".  One of these recruits, a youth named Akiri Sasahara, would eventually become a central figure in the lives of Brik Cob, Stefan, and Diego."
+"The Cob family patriarch, Zeke Cob, personally briefed Stefan on his next mission.  Neuropa had gained advanced Hedoth technology, and Cob was determined to keep them from getting more.  Stefan was to destroy two Neuropan archeology stations.  He was not to waste time on orbiting forces, but to concentrate on eliminating the target installations.  Intrigued by Stefan's previous performance, Zeke offered extra upgrades if the enemy could be defeated in less than 100 minutes."
 msgstr ""
-"콥 가문은 전면전이 시작되기 전에 우세를 굳히려 했고, 림텍 기지 여러 곳이 즉시 공격 대상으로 선정됐다.  밀애그로군은 적을 짓밟으라는 명을 받았다.\n"
+"지금까지 밀애그로는 노골적인 침략에도 정식 선전포고를 초래하지 않은 것이 다행이었다.  림텍은 계속 평화를 구걸했고, 뉴로파는 겉으로는 우유부단하게 보였다.  콥 가문은 협상에 관심 있는 척하면서도 은밀히 공격을 계속 밀어붙였다.\n"
 "\n"
-"브릭 콥은 스테판을 시험하기로 마음먹었다.  스테판은 헤도스 프라임의 코난다 협곡으로 특히 어려운 임무에 파견됐고, 풋내기 \"신병\"들로 구성된 명단을 배정받았다.  그중 아키리 사사하라라는 젊은이는 훗날 브릭 콥, 스테판, 디에고의 삶에서 핵심 인물이 되었다."
+"콥 가문의 가장인 지크 콥이 스테판에게 다음 임무를 직접 브리핑했다.  뉴로파가 앞선 헤도스 기술을 입수했으므로 콥은 그들이 더 얻지 못하게 하려 했다.  스테판은 뉴로파의 고고학 연구소 두 곳을 파괴해야 했다.  궤도 부대에 시간을 낭비하지 말고 목표 시설을 없애는 데 집중해야 했다.  스테판의 지난 성과에 흥미를 느낀 지크는 100분 안에 적을 격파하면 추가 업그레이드를 주겠다고 제안했다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_03)
 #: TBD/Y_03/MissionInfo.tbd:0x0312 TBD/Y_03/gobjects.tbd:0x3746
@@ -4012,8 +4083,8 @@ msgstr ""
 "\n"
 "기술 발전\n"
 "* 개틀링 팔\n"
-"* 동력 방패 다리\n"
-"* 정찰 몸통\n"
+"* 파워 실드 다리\n"
+"* 정찰 몸체\n"
 "* 이동식 포병\n"
 "* 이동식 벽 기관포 포탑\n"
 "* 이동식 벽 레이저 포탑\n"
@@ -4062,16 +4133,16 @@ msgstr "지표 고고학 연구소 파괴"
 msgid "Lord Haut"
 msgstr "오트 경"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_03)
-#: TBD/Y_03/gobjects.tbd:0x3434
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_04)
+#: TBD/Y_04/MissionInfo.tbd:0x0000 TBD/Y_04/gobjects.tbd:0x4604
 msgid ""
-"To date Mil-Agro had been fortunate that its blatant acts of aggression had not resulted in open declarations of war.  Rimtech continued to sue for peace, and Neuropa appeared outwardly indecisive.  The Cobs feigned interest in a negotiated settlement while secretly pressing forward with their attacks.\n"
+"Inevitably, both Rimtech and Neuropa declared war upon one another and upon Mil-Agro.  Even Mil-Agro's considerable advantage in unit numbers threatened to be insufficient with all three CorpoNations in open conflict.  The Cobs gambled that Rimtech and Neuropa distrusted each other too much to join forces against them.  As long as the war was three-way, Mil-Agro might prevail.\n"
 "\n"
-"The Cob family patriarch, Zeke Cob, personally briefed Stefan on his next mission.  Neuropa had gained advanced Hedoth technology, and Cob was determined to keep them from getting more.  Stefan was to destroy two Neuropan archeology stations.  He was not to waste time on orbiting forces, but to concentrate on eliminating the target installations.  Intrigued by Stefan's previous performance, Zeke offered extra upgrades if the enemy could be defeated in less than 100 minutes."
+"Gamma Sector of Hedoth II, rich in Hedoth artifacts, remained one of the primary battlegrounds of the war.  When Mil-Agro reconnaissance located a previously undiscovered Hedoth structure, Stefan was dispatched to investigate and secure control of it."
 msgstr ""
-"지금까지 밀애그로는 노골적인 침략에도 정식 선전포고를 초래하지 않은 것이 다행이었다.  림텍은 계속 평화를 구걸했고, 뉴로파는 겉으로는 우유부단하게 보였다.  콥 가문은 협상에 관심 있는 척하면서도 은밀히 공격을 계속 밀어붙였다.\n"
+"필연적으로 림텍과 뉴로파는 서로에게, 그리고 밀애그로에게 선전포고했다. 세 코포네이션이 모두 공개적으로 충돌하는 이상, 병력 수에서 밀애그로가 누리던 상당한 우위조차 충분하지 않을 위험이 있었다. 콥 가문은 림텍과 뉴로파가 서로를 너무 불신해 연합해 자기들을 치지는 않으리라 건 승부를 걸었다. 전쟁이 삼자 구도인 한 밀애그로는 이길 수도 있었다.\n"
 "\n"
-"콥 가문의 가장인 지크 콥이 스테판에게 다음 임무를 직접 브리핑했다.  뉴로파가 앞선 헤도스 기술을 입수했으므로 콥은 그들이 더 얻지 못하게 하려 했다.  스테판은 뉴로파의 고고학 연구소 두 곳을 파괴해야 했다.  궤도 부대에 시간을 낭비하지 말고 목표 시설을 없애는 데 집중해야 했다.  스테판의 지난 성과에 흥미를 느낀 지크는 100분 안에 적을 격파하면 추가 업그레이드를 주겠다고 제안했다."
+"헤도스 유물이 풍부한 헤도스 II의 감마 구역은 여전히 전쟁의 주요 격전지 중 하나였다. 밀애그로 정찰대가 그때까지 발견되지 않은 헤도스 구조물을 찾아내자, 스테판이 조사하고 그 통제권을 확보하도록 파견되었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_04)
 #: TBD/Y_04/MissionInfo.tbd:0x027C TBD/Y_04/gobjects.tbd:0x4880
@@ -4085,7 +4156,7 @@ msgstr ""
 "\n"
 "목표\n"
 "* 적군 섬멸\n"
-"* 시추 트럭으로 외계 구조물 점령\n"
+"* 드릴 트럭으로 외계 구조물 점령\n"
 "* 스테판과 아키리 생존"
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_04)
@@ -4119,13 +4190,13 @@ msgid ""
 msgstr ""
 "\n"
 "배경\n"
-"* 시추 트럭은 헤도스 구조물을 점령할 수 있다.\n"
+"* 드릴 트럭은 헤도스 구조물을 점령할 수 있다.\n"
 "* 호버 제트는 지표층과 궤도층 사이를 비행할 수 있다.\n"
 "\n"
 "기술 발전\n"
 "* 망치손\n"
 "* 고강도 다리\n"
-"* 대공포 몸통\n"
+"* 대공포 몸체\n"
 "* 격납고\n"
 "* 호버 제트\n"
 "* 이동식 벽 대공 미사일 포탑"
@@ -4172,16 +4243,18 @@ msgstr "호가스 중위"
 msgid "Xotichil"
 msgstr "소티칠"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_04)
-#: TBD/Y_04/gobjects.tbd:0x4604
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_05)
+#: TBD/Y_05/MissionInfo.tbd:0x0000 TBD/Y_05/gobjects.tbd:0x44D8
 msgid ""
-"Inevitably, both Rimtech and Neuropa declared war upon one another and upon Mil-Agro.  Even Mil-Agro's considerable advantage in unit numbers threatened to be insufficient with all three CorpoNations in open conflict.  The Cobs gambled that Rimtech and Neuropa distrusted each other too much to join forces against them.  As long as the war was three-way, Mil-Agro might prevail.\n"
+"When Mil-Agro's forces in Cor'nanda Canyon were routed by Rimtech, a combot crew led by Brik Cob was lost in the area.  \n"
+"Victory was impossible, and Mil-Agro's only option was evacuation.  However, the Cob family would not allow evacuation to commence until Brik was found.\n"
 "\n"
-"Gamma Sector of Hedoth II, rich in Hedoth artifacts, remained one of the primary battlegrounds of the war.  When Mil-Agro reconnaissance located a previously undiscovered Hedoth structure, Stefan was dispatched to investigate and secure control of it."
+"Stefan was familiar with the area from a prior mission so he was tightbeamed in.  His mission was to locate Brik's crew and get them back to the landing zone as quickly as possible. Once there Brik was to enter the Matter Converter and blast off the planet."
 msgstr ""
-"필연적으로 림텍과 뉴로파는 서로에게, 그리고 밀애그로에게 선전포고했다. 세 코포네이션이 모두 공개적으로 충돌하는 이상, 병력 수에서 밀애그로가 누리던 상당한 우위조차 충분하지 않을 위험이 있었다. 콥 가문은 림텍과 뉴로파가 서로를 너무 불신해 연합해 자기들을 치지는 않으리라 건 승부를 걸었다. 전쟁이 삼자 구도인 한 밀애그로는 이길 수도 있었다.\n"
+"림텍이 코난다 협곡에서 밀애그로 군을 격파했을 때, 브릭 콥이 이끄는 컴봇 승무원이 그 지역에서 행방을 감췄다. \n"
+"승리는 불가능했고 밀애그로가 택할 수 있는 길은 철수뿐이었다. 그러나 콥 가문은 브릭을 찾기 전에는 철수를 시작하도록 내버려 두지 않았다.\n"
 "\n"
-"헤도스 유물이 풍부한 헤도스 II의 감마 구역은 여전히 전쟁의 주요 격전지 중 하나였다. 밀애그로 정찰대가 그때까지 발견되지 않은 헤도스 구조물을 찾아내자, 스테판이 조사하고 그 통제권을 확보하도록 파견되었다."
+"스테판은 이전 임무로 그 지역에 익숙했기에 타이트빔으로 투입되었다. 그의 임무는 브릭의 승무원을 찾아 가능한 한 빨리 상륙 구역으로 데려오는 것이었다. 그곳에 도착하면 브릭은 물질 변환기에 들어가 행성 밖으로 발진해야 했다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_05)
 #: TBD/Y_05/MissionInfo.tbd:0x0218 TBD/Y_05/gobjects.tbd:0x46F0
@@ -4274,18 +4347,16 @@ msgstr "콥 승무원 생존"
 msgid "Lt. Lindsey"
 msgstr "린지 중위"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_05)
-#: TBD/Y_05/gobjects.tbd:0x44D8
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_06)
+#: TBD/Y_06/MissionInfo.tbd:0x0000 TBD/Y_06/gobjects.tbd:0xA398
 msgid ""
-"When Mil-Agro's forces in Cor'nanda Canyon were routed by Rimtech, a combot crew led by Brik Cob was lost in the area.  \n"
-"Victory was impossible, and Mil-Agro's only option was evacuation.  However, the Cob family would not allow evacuation to commence until Brik was found.\n"
-"\n"
-"Stefan was familiar with the area from a prior mission so he was tightbeamed in.  His mission was to locate Brik's crew and get them back to the landing zone as quickly as possible. Once there Brik was to enter the Matter Converter and blast off the planet."
+"Against the objections and advice of Brik Cob and senior Mil-Agro advisors, "
+"patriarch Zekiel Cob ordered a series of commando raids to demoralize the "
+"opposition. While Akiri was sent to defend Ty's Gulch, Stefan was "
+"tightbeamed to a Rimtech combot crew training area at New Providence."
 msgstr ""
-"림텍이 코난다 협곡에서 밀애그로 군을 격파했을 때, 브릭 콥이 이끄는 컴봇 승무원이 그 지역에서 행방을 감췄다. \n"
-"승리는 불가능했고 밀애그로가 택할 수 있는 길은 철수뿐이었다. 그러나 콥 가문은 브릭을 찾기 전에는 철수를 시작하도록 내버려 두지 않았다.\n"
-"\n"
-"스테판은 이전 임무로 그 지역에 익숙했기에 타이트빔으로 투입되었다. 그의 임무는 브릭의 승무원을 찾아 가능한 한 빨리 상륙 구역으로 데려오는 것이었다. 그곳에 도착하면 브릭은 물질 변환기에 들어가 행성 밖으로 발진해야 했다."
+"브릭 콥과 밀애그로 고위 참모들의 반대와 조언을 무시한 채, 가장 지키엘 콥은 적의 사기를 꺾기 위해 일련의 특공대 습격을 명령했다. "
+"아키리는 타이 협곡을 방어하도록 파견되었고, 스테판은 타이트빔으로 뉴프로비던스의 림텍 컴봇 승무원 훈련 구역에 전송되었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_06)
 #: TBD/Y_06/MissionInfo.tbd:0x011E TBD/Y_06/gobjects.tbd:0xA4B6
@@ -4330,11 +4401,11 @@ msgid ""
 msgstr ""
 "\n"
 "배경\n"
-"* 제트팩 몸통은 지형을 넘어 날아 지표층과 궤도층 사이를 오갈 수 있는 컴봇을 만든다.\n"
+"* 제트팩 몸체는 지형을 넘어 날아 지표층과 궤도층 사이를 오갈 수 있는 컴봇을 만든다.\n"
 "* 안정 다리는 전투 중 적 부품을 절단해낼 확률을 높인다.\n"
 "\n"
 "기술 발전\n"
-"* 제트팩 몸통\n"
+"* 제트팩 몸체\n"
 "* 안정 다리\n"
 "* 융단 폭격 팔\n"
 "* 네메시스\n"
@@ -4417,16 +4488,20 @@ msgstr "오버시어: 5분 후 탈출합니다"
 msgid "Capt. Timmy"
 msgstr "티미 대위"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_06)
-#: TBD/Y_06/gobjects.tbd:0xA398
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_07)
+#: TBD/Y_07/MissionInfo.tbd:0x0000 TBD/Y_07/gobjects.tbd:0x3C8C
 msgid ""
-"Against the objections and advice of Brik Cob and senior Mil-Agro advisors, "
-"patriarch Zekiel Cob ordered a series of commando raids to demoralize the "
-"opposition. While Akiri was sent to defend Ty's Gulch, Stefan was "
-"tightbeamed to a Rimtech combot crew training area at New Providence."
+"A captured Rimtech data bank provided Mil-Agro with the location of a "
+"massive collection of Hedoth Technology.  Fearing Rimtech might gain a "
+"technological lead as great or greater than Neuropa had at the war's outset,"
+" Mil-Agro acted immediately.  Stefan was ordered to capture the Hedoth "
+"structures and to eliminate the Rimtech presence.  Akiri was reassigned to "
+"Stefan's command, unaware that he had become the target of Diego Angelus' "
+"wrath."
 msgstr ""
-"브릭 콥과 밀애그로 고위 참모들의 반대와 조언을 무시한 채, 가장 지키엘 콥은 적의 사기를 꺾기 위해 일련의 특공대 습격을 명령했다. "
-"아키리는 타이 협곡을 방어하도록 파견되었고, 스테판은 타이트빔으로 뉴프로비던스의 림텍 컴봇 승무원 훈련 구역에 전송되었다."
+"노획한 림텍 데이터 뱅크를 통해 밀애그로는 막대한 양의 헤도스 기술이 모인 장소를 알게 되었다.  림텍이 전쟁 초 뉴로파가 가졌던 것과 "
+"같거나 그보다 큰 기술적 우위를 차지할까 두려워한 밀애그로는 즉시 움직였다.  스테판은 헤도스 구조물을 점령하고 림텍 세력을 제거하라는 "
+"명령을 받았다.  아키리는 디에고 앤젤러스의 분노의 표적이 되었다는 사실을 모른 채 스테판의 지휘 아래로 재배치되었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_07)
 #: TBD/Y_07/MissionInfo.tbd:0x01BC TBD/Y_07/gobjects.tbd:0x3E48
@@ -4477,11 +4552,11 @@ msgstr ""
 "* AI 시설은 구조물 지휘에 필요한 총 인력을 줄인다.\n"
 "* 레일건은 먼 거리로 발사체를 쏜다.\n"
 "* 정찰 기둥 일제사격은 재충전이 빠르며 지형을 드러내는 영상 기둥 다섯 개를 지표 어디로든 발사한다.\n"
-"* 점 방어 체계는 방어체로 레일건 공격을 막아낸다.\n"
+"* 포인트 방어 체계는 방어체로 레일건 공격을 막아낸다.\n"
 "\n"
 "기술 발전\n"
-"* 점 방어 체계\n"
-"* 레일건 위상 충전 포탑\n"
+"* 포인트 방어 체계\n"
+"* 레일건 위상 차지 포탑\n"
 "* 레일건 정찰 기둥 일제사격"
 
 #. 미션 개인 일지(로그, 여러 줄) (Y_07)
@@ -4538,20 +4613,18 @@ msgstr "방어 강화 장치 점령"
 msgid "Naismith"
 msgstr "네이스미스"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_07)
-#: TBD/Y_07/gobjects.tbd:0x3C8C
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_08)
+#: TBD/Y_08/MissionInfo.tbd:0x0000 TBD/Y_08/gobjects.tbd:0x49E8
 msgid ""
-"A captured Rimtech data bank provided Mil-Agro with the location of a "
-"massive collection of Hedoth Technology.  Fearing Rimtech might gain a "
-"technological lead as great or greater than Neuropa had at the war's outset,"
-" Mil-Agro acted immediately.  Stefan was ordered to capture the Hedoth "
-"structures and to eliminate the Rimtech presence.  Akiri was reassigned to "
-"Stefan's command, unaware that he had become the target of Diego Angelus' "
-"wrath."
+"Mil-Agro's enemies had counter-attacked at Ice Sanctuary, and Stefan was "
+"ordered to retake the sector.  In addition to vanquishing the enemy forces, "
+"Stefan was ordered to field-test orbital weapons technology provided by a "
+"Neuropan spy.  With Mil-Agro's once considerable resources depleted, a large"
+" bonus was offered for any captured enemy combot parts."
 msgstr ""
-"노획한 림텍 데이터 뱅크를 통해 밀애그로는 막대한 양의 헤도스 기술이 모인 장소를 알게 되었다.  림텍이 전쟁 초 뉴로파가 가졌던 것과 "
-"같거나 그보다 큰 기술적 우위를 차지할까 두려워한 밀애그로는 즉시 움직였다.  스테판은 헤도스 구조물을 점령하고 림텍 세력을 제거하라는 "
-"명령을 받았다.  아키리는 디에고 앤젤러스의 분노의 표적이 되었다는 사실을 모른 채 스테판의 지휘 아래로 재배치되었다."
+"밀애그로의 적들은 아이스 생추어리에서 반격을 가했고, 스테판은 그 구역을 탈환하라는 명령을 받았다. 적군 섬멸과 더불어 스테판은 뉴로파인"
+" 첩보원이 제공한 궤도 무기 기술을 실전 시험하라는 명령도 받았다. 밀애그로의 한때 막대했던 자원이 바닥난 상황이라, 노획한 적 컴봇 "
+"부품에 대해 큰 보상금이 걸렸다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_08)
 #: TBD/Y_08/MissionInfo.tbd:0x0164 TBD/Y_08/gobjects.tbd:0x4B4C
@@ -4618,18 +4691,20 @@ msgstr "온켈 대위"
 msgid "Brother M"
 msgstr "M 형제"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_08)
-#: TBD/Y_08/gobjects.tbd:0x49E8
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_09)
+#: TBD/Y_09/MissionInfo.tbd:0x0000 TBD/Y_09/gobjects.tbd:0x7370
 msgid ""
-"Mil-Agro's enemies had counter-attacked at Ice Sanctuary, and Stefan was "
-"ordered to retake the sector.  In addition to vanquishing the enemy forces, "
-"Stefan was ordered to field-test orbital weapons technology provided by a "
-"Neuropan spy.  With Mil-Agro's once considerable resources depleted, a large"
-" bonus was offered for any captured enemy combot parts."
+"When Zekiel Cob had sentenced Brik to death, he had unwittingly sown the seeds of their clan's downfall.  Knowing he was about to be arrested, Brik had instructed his Overseer to deactivate the mind-controlling implants in Stefan and his staff.  \n"
+"\n"
+"What Brik did not expect was that Stefan would attempt to save him.  Brik was scheduled to be publicly executed at 12:00 hours, local time, at the Mil-Agro Field H.Q. Stefan's goal was to free Brik from the prison, and spirit him back to their arrival point.  \n"
+"\n"
+"He would have to defeat forces loyal to the Cob family and break open the prison compound.  Reports placed Neuropa forces in the sector as well, and engaging them might delay Stefan from freeing Brik in time."
 msgstr ""
-"밀애그로의 적들은 아이스 생추어리에서 반격을 가했고, 스테판은 그 구역을 탈환하라는 명령을 받았다. 적군 섬멸과 더불어 스테판은 뉴로파인"
-" 첩보원이 제공한 궤도 무기 기술을 실전 시험하라는 명령도 받았다. 밀애그로의 한때 막대했던 자원이 바닥난 상황이라, 노획한 적 컴봇 "
-"부품에 대해 큰 보상금이 걸렸다."
+"지키엘 콥이 브릭에게 사형을 선고했을 때, 그는 자신도 모르게 가문 몰락의 씨앗을 뿌리고 있었다. 곧 체포될 것을 알았던 브릭은 오버시어에게 스테판과 그의 참모들의 정신 제어 임플란트를 비활성화하라고 지시했다. \n"
+"\n"
+"브릭이 예상하지 못한 것은 스테판이 그를 구하려 나설 것이라는 점이었다. 브릭은 현지 시간 12시에 밀애그로 야전 사령부에서 공개 처형될 예정이었다. 스테판의 목표는 교도소에서 브릭을 풀어내어 그들이 도착한 지점으로 데려오는 것이었다. \n"
+"\n"
+"그는 콥 가문에 충성하는 병력과 맞서 싸워 교도소를 부수고 열어야 했다. 이 구역에는 뉴로파 군도 있다는 보고가 있었으니 교전을 벌이면 브릭을 제때 구출하지 못할 수도 있었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_09)
 #: TBD/Y_09/MissionInfo.tbd:0x02D4 TBD/Y_09/gobjects.tbd:0x7644
@@ -4673,10 +4748,10 @@ msgid ""
 msgstr ""
 "\n"
 "배경\n"
-"* 곡사포 몸통은 무척 무겁지만 고폭탄을 먼 거리까지 발사할 수 있다\n"
+"* 곡사포 몸체는 무척 무겁지만 고폭탄을 먼 거리까지 발사할 수 있다\n"
 "\n"
 "기술 발전\n"
-"* 곡사포 몸통\n"
+"* 곡사포 몸체\n"
 "* 레일건 EMP 레일건 포탑\n"
 "* 레일건 궤도 폭탄 레일건 포탑"
 
@@ -4768,20 +4843,24 @@ msgstr "지크 콥"
 msgid "Lord Vorg"
 msgstr "보르그 경"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_09)
-#: TBD/Y_09/gobjects.tbd:0x7370
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_10)
+#: TBD/Y_10/MissionInfo.tbd:0x0000 TBD/Y_10/gobjects.tbd:0x59CC
 msgid ""
-"When Zekiel Cob had sentenced Brik to death, he had unwittingly sown the seeds of their clan's downfall.  Knowing he was about to be arrested, Brik had instructed his Overseer to deactivate the mind-controlling implants in Stefan and his staff.  \n"
+"With their conditioning broken, the subjects of Mil-Agro were now free, but had nowhere to go.  The war had transformed pacifistic Rimtech into a CorpoNation as brutal as Mil-Agro, and supplication to the Neuropa regime appealed to no one.  \n"
 "\n"
-"What Brik did not expect was that Stefan would attempt to save him.  Brik was scheduled to be publicly executed at 12:00 hours, local time, at the Mil-Agro Field H.Q. Stefan's goal was to free Brik from the prison, and spirit him back to their arrival point.  \n"
+"Stefan's first act was to promise the one-time slaves of Mil-Agro a chance at a new life if they would all stand together.  He offered a truce to both Rimtech and Neuropa, but both flatly refused it. The other corponations perceived an opportunity to finally eliminate the weakened Mil-Agro, so the state of war would continue.\n"
 "\n"
-"He would have to defeat forces loyal to the Cob family and break open the prison compound.  Reports placed Neuropa forces in the sector as well, and engaging them might delay Stefan from freeing Brik in time."
+"Stefan realized that the only path to peace was through a demonstration of strength.  Rimtech and Neuropa would have to be shown that Mil-Agro assets were not theirs for the taking.  Mil-Agro's presence was strongest on Hedoth II.  If Stefan could lead his ragtag group to victory there, it would provide the requisite demonstration.\n"
+"\n"
+"If not, Mil-Agro would truly be dead."
 msgstr ""
-"지키엘 콥이 브릭에게 사형을 선고했을 때, 그는 자신도 모르게 가문 몰락의 씨앗을 뿌리고 있었다. 곧 체포될 것을 알았던 브릭은 오버시어에게 스테판과 그의 참모들의 정신 제어 임플란트를 비활성화하라고 지시했다. \n"
+"세뇌가 풀린 밀애그로의 대상자들은 이제 자유로웠지만 갈 곳이 없었다. 전쟁은 평화주의자였던 림텍을 밀애그로만큼 잔혹한 코포네이션으로 바꿔 놓았고, 뉴로파 정권에 굴복한다는 것도 아무도 반기지 않았다. \n"
 "\n"
-"브릭이 예상하지 못한 것은 스테판이 그를 구하려 나설 것이라는 점이었다. 브릭은 현지 시간 12시에 밀애그로 야전 사령부에서 공개 처형될 예정이었다. 스테판의 목표는 교도소에서 브릭을 풀어내어 그들이 도착한 지점으로 데려오는 것이었다. \n"
+"스테판이 처음 한 일은 한때 밀애그로의 노예였던 이들에게 함께 일어선다면 새 삶을 살 기회가 있다고 약속하는 것이었다. 그는 림텍과 뉴로파 양쪽에 휴전을 제안했으나 둘 다 단호히 거부했다. 여타 코포네이션들은 약화된 밀애그로를 마침내 없앨 기회를 엿보았기에 전쟁 상태는 계속되었다.\n"
 "\n"
-"그는 콥 가문에 충성하는 병력과 맞서 싸워 교도소를 부수고 열어야 했다. 이 구역에는 뉴로파 군도 있다는 보고가 있었으니 교전을 벌이면 브릭을 제때 구출하지 못할 수도 있었다."
+"스테판은 평화로 가는 길은 힘을 과시하는 것뿐임을 깨달았다. 밀애그로의 재산은 아무나 가져갈 것이 아니라는 것을 림텍과 뉴로파에 보여 줘야 했다. 밀애그로의 세력은 헤도스 II에서 가장 강했다. 스테판이 오합지졸 무리를 이끌고 그곳에서 승리를 거둔다면 필요한 과시가 이루어질 터였다.\n"
+"\n"
+"그렇지 못한다면 밀애그로는 진정으로 끝장날 것이다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_10)
 #: TBD/Y_10/MissionInfo.tbd:0x03B8 TBD/Y_10/gobjects.tbd:0x5D84
@@ -4860,24 +4939,24 @@ msgstr "보르 장군"
 msgid "Brother Jobe"
 msgstr "조브 형제"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_10)
-#: TBD/Y_10/gobjects.tbd:0x59CC
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_01)
+#: TBD/Z_01/MissionInfo.tbd:0x0000 TBD/Z_01/gobjects.tbd:0x27DC
 msgid ""
-"With their conditioning broken, the subjects of Mil-Agro were now free, but had nowhere to go.  The war had transformed pacifistic Rimtech into a CorpoNation as brutal as Mil-Agro, and supplication to the Neuropa regime appealed to no one.  \n"
+"The third nexus subject is Jonus Angelus.  The middle of the three Angelus brothers, his ambition rivaled Diego's, but his primary loyalty was to himself.  By taking the Hedoth arm to Neuropa, Jonus had helped trigger the CorpoNation war.\n"
+" \n"
+"Neuropa differed from the other CorpoNations by engaging in profit to advance a belief system.  Worshiping alien technology was the core tenet of Neuropa.\n"
 "\n"
-"Stefan's first act was to promise the one-time slaves of Mil-Agro a chance at a new life if they would all stand together.  He offered a truce to both Rimtech and Neuropa, but both flatly refused it. The other corponations perceived an opportunity to finally eliminate the weakened Mil-Agro, so the state of war would continue.\n"
+"Jonus' arrival in possession of a new type of Hedoth arm provided a propaganda coup that brought many new converts to the Neuropan faith. Moreover, tactically the arm gave them a technological advantage with which to overcome nonbelievers.\n"
 "\n"
-"Stefan realized that the only path to peace was through a demonstration of strength.  Rimtech and Neuropa would have to be shown that Mil-Agro assets were not theirs for the taking.  Mil-Agro's presence was strongest on Hedoth II.  If Stefan could lead his ragtag group to victory there, it would provide the requisite demonstration.\n"
-"\n"
-"If not, Mil-Agro would truly be dead."
+"While the Neuropa Theocracy considered what to do with Jonus, he was assigned to combot duty.  His first mission: investigate a nearby Hedoth structure.  He was to avoid combat with the other CorpoNations, as Neuropa wished to avoid the appearance of being at war."
 msgstr ""
-"세뇌가 풀린 밀애그로의 대상자들은 이제 자유로웠지만 갈 곳이 없었다. 전쟁은 평화주의자였던 림텍을 밀애그로만큼 잔혹한 코포네이션으로 바꿔 놓았고, 뉴로파 정권에 굴복한다는 것도 아무도 반기지 않았다. \n"
+"세 번째 넥서스 대상자는 조너스 앤젤러스다.  앤젤러스 형제 셋 가운데 둘째인 그는 야망이 디에고에 버금갔지만, 일차적 충성의 대상은 자기 자신이었다.  헤도스 팔을 뉴로파로 가져감으로써 조너스는 코포네이션 전쟁의 방아쇠를 당기는 데 일조했다.\n"
+" \n"
+"뉴로파는 이익을 추구하며 신념 체계를 전파한다는 점에서 다른 코포네이션과 달랐다.  외계 기술 숭배가 뉴로파의 핵심 교리였다.\n"
 "\n"
-"스테판이 처음 한 일은 한때 밀애그로의 노예였던 이들에게 함께 일어선다면 새 삶을 살 기회가 있다고 약속하는 것이었다. 그는 림텍과 뉴로파 양쪽에 휴전을 제안했으나 둘 다 단호히 거부했다. 여타 코포네이션들은 약화된 밀애그로를 마침내 없앨 기회를 엿보았기에 전쟁 상태는 계속되었다.\n"
+"새로운 유형의 헤도스 팔을 지닌 채 조너스가 도착한 것은 뉴로파의 신앙으로 많은 새 신도를 끌어들인 선전적 대성과였다.  게다가 전술적으로 그 팔은 불신자들을 꺾을 기술 우위를 안겨줬다.\n"
 "\n"
-"스테판은 평화로 가는 길은 힘을 과시하는 것뿐임을 깨달았다. 밀애그로의 재산은 아무나 가져갈 것이 아니라는 것을 림텍과 뉴로파에 보여 줘야 했다. 밀애그로의 세력은 헤도스 II에서 가장 강했다. 스테판이 오합지졸 무리를 이끌고 그곳에서 승리를 거둔다면 필요한 과시가 이루어질 터였다.\n"
-"\n"
-"그렇지 못한다면 밀애그로는 진정으로 끝장날 것이다."
+"뉴로파 신정정부가 조너스의 거취를 고민하는 동안, 그는 컴봇 임무에 배치됐다.  첫 임무는 인근의 헤도스 구조물을 조사하는 것이었다.  뉴로파는 전쟁 중이라는 인상을 피하고 싶었기에, 그는 다른 코포네이션과의 교전을 피해야 했다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Z_01)
 #: TBD/Z_01/MissionInfo.tbd:0x038E TBD/Z_01/gobjects.tbd:0x2B6A
@@ -4979,24 +5058,16 @@ msgstr "조너스"
 msgid "Admiral Lee"
 msgstr "리 제독"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_01)
-#: TBD/Z_01/gobjects.tbd:0x27DC
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_02)
+#: TBD/Z_02/MissionInfo.tbd:0x0000 TBD/Z_02/gobjects.tbd:0x3A34
 msgid ""
-"The third nexus subject is Jonus Angelus.  The middle of the three Angelus brothers, his ambition rivaled Diego's, but his primary loyalty was to himself.  By taking the Hedoth arm to Neuropa, Jonus had helped trigger the CorpoNation war.\n"
-" \n"
-"Neuropa differed from the other CorpoNations by engaging in profit to advance a belief system.  Worshiping alien technology was the core tenet of Neuropa.\n"
+"Although war remained undeclared, it was an unacknowledged reality.  Neuropa had quietly suffered Mil-Agro raids in the past, but no longer.  To Neuropa, the Cob family of Mil-Agro were infidels, using Hedoth technology in blasphemous ways.  Righteous retribution was required.\n"
 "\n"
-"Jonus' arrival in possession of a new type of Hedoth arm provided a propaganda coup that brought many new converts to the Neuropan faith. Moreover, tactically the arm gave them a technological advantage with which to overcome nonbelievers.\n"
-"\n"
-"While the Neuropa Theocracy considered what to do with Jonus, he was assigned to combot duty.  His first mission: investigate a nearby Hedoth structure.  He was to avoid combat with the other CorpoNations, as Neuropa wished to avoid the appearance of being at war."
+"Jonus was sent to Aadham's Refuge, a sector on the artificial planet of Hedoth II and instructed to cleanse the surface and underground of Mil-Agro heretics.  He was, however, to ignore the enemy base in orbit.  The Theocracy wanted survivors to spread news of Neuropa's victory and strike fear in the hearts of the Cobs."
 msgstr ""
-"세 번째 넥서스 대상자는 조너스 앤젤러스다.  앤젤러스 형제 셋 가운데 둘째인 그는 야망이 디에고에 버금갔지만, 일차적 충성의 대상은 자기 자신이었다.  헤도스 팔을 뉴로파로 가져감으로써 조너스는 코포네이션 전쟁의 방아쇠를 당기는 데 일조했다.\n"
-" \n"
-"뉴로파는 이익을 추구하며 신념 체계를 전파한다는 점에서 다른 코포네이션과 달랐다.  외계 기술 숭배가 뉴로파의 핵심 교리였다.\n"
+"전쟁은 아직 선포되지 않았지만, 그것은 인정되지 않은 현실이었다.  뉴로파는 과거 밀애그로의 습격을 조용히 견뎌 왔으나 더는 그러지 않으려 했다.  뉴로파에게 밀애그로의 콥 가문은 헤도스 기술을 신성모독적인 방식으로 쓰는 이교도였다.  정의의 응징이 필요했다.\n"
 "\n"
-"새로운 유형의 헤도스 팔을 지닌 채 조너스가 도착한 것은 뉴로파의 신앙으로 많은 새 신도를 끌어들인 선전적 대성과였다.  게다가 전술적으로 그 팔은 불신자들을 꺾을 기술 우위를 안겨줬다.\n"
-"\n"
-"뉴로파 신정정부가 조너스의 거취를 고민하는 동안, 그는 컴봇 임무에 배치됐다.  첫 임무는 인근의 헤도스 구조물을 조사하는 것이었다.  뉴로파는 전쟁 중이라는 인상을 피하고 싶었기에, 그는 다른 코포네이션과의 교전을 피해야 했다."
+"조너스는 인공 행성 헤도스 II의 한 구역인 아드함의 피난처로 파견되어, 지상과 지하에서 밀애그로 이단을 정화하라는 명령을 받았다.  다만 궤도에 있는 적 기지는 무시하라는 지시도 받았다.  신정정부는 생존자들이 뉴로파의 승리를 퍼뜨리고 콥 가문의 심장에 두려움을 심기를 바랐다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Z_02)
 #: TBD/Z_02/MissionInfo.tbd:0x025C TBD/Z_02/gobjects.tbd:0x3C90
@@ -5057,12 +5128,12 @@ msgstr ""
 "* 구조물 업그레이드는 구조물의 건설 속도와 방어력을 높이고 인력 요구량을 줄인다.\n"
 "* 교전지로 이동하는 동안 사령관은 위성 지도에서 유닛을 사전 건설할 수 있다.  물질 변환기가 착륙하면 이 유닛들이 즉시 타이트빔으로 지정 위치에 투입된다.\n"
 "* 일부 구조물은 보전 역장을 방출해 다른 구조물에 방패를 제공한다.  이로써 방어 고리가 생긴다.  방어 중계기는 방어 고리가 교차하면 그 범위를 넓힌다.\n"
-"* 시추 트럭은 지하 굴착에 쓰인다.\n"
-"* 시추 트럭은 헤도스 구조물을 점령할 수 있다\n"
+"* 드릴 트럭은 지하 굴착에 쓰인다.\n"
+"* 드릴 트럭은 헤도스 구조물을 점령할 수 있다\n"
 "\n"
 "기술 발전\n"
-"* 전기 집게 팔\n"
-"* 시추 트럭\n"
+"* 전격 집게 팔\n"
+"* 드릴 트럭\n"
 "* 승강기\n"
 "* 방어 중계기\n"
 "* 영상 기둥"
@@ -5126,16 +5197,20 @@ msgstr "헤도스 공격 강화 장치 점령"
 msgid "Dougals Cob"
 msgstr "더글러스 콥"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_02)
-#: TBD/Z_02/gobjects.tbd:0x3A34
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_03)
+#: TBD/Z_03/MissionInfo.tbd:0x0000 TBD/Z_03/gobjects.tbd:0x3B60
 msgid ""
-"Although war remained undeclared, it was an unacknowledged reality.  Neuropa had quietly suffered Mil-Agro raids in the past, but no longer.  To Neuropa, the Cob family of Mil-Agro were infidels, using Hedoth technology in blasphemous ways.  Righteous retribution was required.\n"
+"Neuropa venerated more than Hedoth technology, they considered any sites containing Hedoth relics as holy ground, upon which only the faithful may tread.  Thus, whenever a rival Corponation took possession of a Hedoth site, the Theocracy would contemplate a means to drive them out.\n"
 "\n"
-"Jonus was sent to Aadham's Refuge, a sector on the artificial planet of Hedoth II and instructed to cleanse the surface and underground of Mil-Agro heretics.  He was, however, to ignore the enemy base in orbit.  The Theocracy wanted survivors to spread news of Neuropa's victory and strike fear in the hearts of the Cobs."
+"When a Rimtech archaeology post was established to study Hedoth artifacts in Taylor's Valley of Hedoth Prime, Jonus was sent to destroy the blasphemous structure.  If possible, he was to demolish the associated Research and A.I. facility as well.  Much to Jonus's displeasure, Magister Komrov would be accompanying him as his second in command.\n"
+"\n"
+"Upon completion of the mission objectives, Jonus and Komrov were to  launch a Matter Converter."
 msgstr ""
-"전쟁은 아직 선포되지 않았지만, 그것은 인정되지 않은 현실이었다.  뉴로파는 과거 밀애그로의 습격을 조용히 견뎌 왔으나 더는 그러지 않으려 했다.  뉴로파에게 밀애그로의 콥 가문은 헤도스 기술을 신성모독적인 방식으로 쓰는 이교도였다.  정의의 응징이 필요했다.\n"
+"뉴로파는 헤도스 기술을 그 무엇보다 숭배했으며, 헤도스 유물이 있는 곳이면 어디든 신자만이 밟을 수 있는 성지로 여겼다. 그래서 라이벌 코포네이션이 헤도스 유적지를 차지할 때마다 신정정부는 그들을 몰아낼 방법을 궁리했다.\n"
 "\n"
-"조너스는 인공 행성 헤도스 II의 한 구역인 아드함의 피난처로 파견되어, 지상과 지하에서 밀애그로 이단을 정화하라는 명령을 받았다.  다만 궤도에 있는 적 기지는 무시하라는 지시도 받았다.  신정정부는 생존자들이 뉴로파의 승리를 퍼뜨리고 콥 가문의 심장에 두려움을 심기를 바랐다."
+"림텍이 헤도스 프라임의 테일러 계곡에 헤도스 유물을 연구할 고고학 연구소를 세우자, 조너스는 그 신성모독적인 구조물을 파괴하라는 명령을 받았다. 가능하다면 부속 연구 시설과 AI 시설도 함께 무너뜨리라는 것이었다. 조너스의 못마땅함과는 달리, 콤로프 마기스터가 부사령관 자격으로 그와 동행하게 되었다.\n"
+"\n"
+"임무 목표를 완료한 후 조너스와 콤로프는 물질 변환기를 발사할 예정이었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Z_03)
 #: TBD/Z_03/MissionInfo.tbd:0x02DA TBD/Z_03/gobjects.tbd:0x3E3A
@@ -5191,12 +5266,12 @@ msgstr ""
 "배경\n"
 "* 전초기지는 타이트빔 전송 지점으로, 특히 궤도와 지표 사이를 오갈 때 유용하다.  그러나 헤도스 지각의 독특한 광물 구성은 인간의 이해를 넘어서므로 지하로는 전송할 수 없다.  반대편 층에 짝이 되는 전송기가 없으면 전초기지가 유닛을 궤도나 지표로 \"발진\"시킬 수 있다.\n"
 "* 조립실에 반입한 노획 부품은 연구 시설에서 연구할 수 있다.\n"
-"* 위장 몸통은 주변 유닛을 은폐한다.  적의 정찰 기술 근처에서는 위장 효과가 꺼진다.\n"
+"* 위장 몸체는 주변 유닛을 은폐한다.  적의 정찰 기술 근처에서는 위장 효과가 꺼진다.\n"
 "\n"
 "기술 발전\n"
 "* 장갑 다리\n"
-"* 위장 몸통\n"
-"* 정찰 몸통\n"
+"* 위장 몸체\n"
+"* 정찰 몸체\n"
 "* 이동식 포병\n"
 "* 이동식 벽 기관포 포탑\n"
 "* 이동식 벽 레이저 포탑\n"
@@ -5286,20 +5361,16 @@ msgstr "AI 시설 파괴"
 msgid "Sgt. Thomas"
 msgstr "토머스 상사"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_03)
-#: TBD/Z_03/gobjects.tbd:0x3B60
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_04)
+#: TBD/Z_04/MissionInfo.tbd:0x0000 TBD/Z_04/gobjects.tbd:0x8C98
 msgid ""
-"Neuropa venerated more than Hedoth technology, they considered any sites containing Hedoth relics as holy ground, upon which only the faithful may tread.  Thus, whenever a rival Corponation took possession of a Hedoth site, the Theocracy would contemplate a means to drive them out.\n"
-"\n"
-"When a Rimtech archaeology post was established to study Hedoth artifacts in Taylor's Valley of Hedoth Prime, Jonus was sent to destroy the blasphemous structure.  If possible, he was to demolish the associated Research and A.I. facility as well.  Much to Jonus's displeasure, Magister Komrov would be accompanying him as his second in command.\n"
-"\n"
-"Upon completion of the mission objectives, Jonus and Komrov were to  launch a Matter Converter."
+"In The Neuropan Testament of the Illumination, the Prophet Jerodyn foretold of the time when the righteous would cleanse the holy worlds of heretics.  The jihad would result in the ascension of the faithful, and the fall of the unbelievers, and signal the return of the Hedoth.\n"
+" \n"
+"The first action of this jihad was in hotly contested Gamma Sector of Hedoth II, in which Rimtech and Mil-Agro forces were already actively engaged.  Jonus and Komrov were to capture a Hedoth structure there, then send the research materials back to Neuropa by having a junior crew blast off with it.  Jonus and Komrov, would maintain a rear-guard action."
 msgstr ""
-"뉴로파는 헤도스 기술을 그 무엇보다 숭배했으며, 헤도스 유물이 있는 곳이면 어디든 신자만이 밟을 수 있는 성지로 여겼다. 그래서 라이벌 코포네이션이 헤도스 유적지를 차지할 때마다 신정정부는 그들을 몰아낼 방법을 궁리했다.\n"
-"\n"
-"림텍이 헤도스 프라임의 테일러 계곡에 헤도스 유물을 연구할 고고학 연구소를 세우자, 조너스는 그 신성모독적인 구조물을 파괴하라는 명령을 받았다. 가능하다면 부속 연구 시설과 AI 시설도 함께 무너뜨리라는 것이었다. 조너스의 못마땅함과는 달리, 콤로프 마기스터가 부사령관 자격으로 그와 동행하게 되었다.\n"
-"\n"
-"임무 목표를 완료한 후 조너스와 콤로프는 물질 변환기를 발사할 예정이었다."
+"뉴로파의 깨달음 성서에서 예언자 제로딘은 의로운 자들이 이단으로부터 성스러운 세계를 정화할 때를 예언했다. 이 성전은 신도들의 승천과 불신자들의 몰락을 이끌고, 헤도스의 귀환을 알릴 것이었다.\n"
+" \n"
+"이 성전의 첫 행동은 헤도스 II의 격렬한 쟁탈전이 벌어진 감마 구역에서 시작되었다. 그곳에는 이미 림텍과 밀애그로 부대가 교전 중이었다. 조너스와 콤로프는 그곳의 헤도스 구조물을 점령한 뒤, 소규모 승무원이 연구 자료를 싣고 발진하도록 해 뉴로파로 보낼 예정이었다. 조너스와 콤로프는 후위 작전을 맡아 방어를 유지할 것이었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Z_04)
 #: TBD/Z_04/MissionInfo.tbd:0x027E TBD/Z_04/gobjects.tbd:0x8F16
@@ -5348,7 +5419,7 @@ msgstr ""
 "\n"
 "기술 발전\n"
 "* 유도 미사일 팔\n"
-"* 동력 펄스 다리\n"
+"* 파워 펄스 다리\n"
 "* 격납고\n"
 "* 호버 제트"
 
@@ -5399,16 +5470,16 @@ msgstr "콜린 부사장"
 msgid "Snake Cob"
 msgstr "스네이크 콥"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_04)
-#: TBD/Z_04/gobjects.tbd:0x8C98
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_05)
+#: TBD/Z_05/MissionInfo.tbd:0x0000 TBD/Z_05/gobjects.tbd:0x65CC
 msgid ""
-"In The Neuropan Testament of the Illumination, the Prophet Jerodyn foretold of the time when the righteous would cleanse the holy worlds of heretics.  The jihad would result in the ascension of the faithful, and the fall of the unbelievers, and signal the return of the Hedoth.\n"
-" \n"
-"The first action of this jihad was in hotly contested Gamma Sector of Hedoth II, in which Rimtech and Mil-Agro forces were already actively engaged.  Jonus and Komrov were to capture a Hedoth structure there, then send the research materials back to Neuropa by having a junior crew blast off with it.  Jonus and Komrov, would maintain a rear-guard action."
+"Following their capture, Jonus and Komrov were placed in high security confinement in a Rimtech prison.  Days of brutal interrogation followed, but Jonus stoically resisted.  The warden of the Rimtech prison believed it was due to Neuropa conditioning, but depression and shame were the true roots of Jonus' silence. \n"
+"\n"
+"Three days after their capture, a Mil-Agro surprise attack damaged the prison and defense grid.  In the chaos, Komrov and Jonus escaped and signaled Neuropa for assistance. A tactical team was inserted in the southeast portion of the sector to provide support, but Jonus and Komrov would first have to elude the Rimtech forces to take command of the support team."
 msgstr ""
-"뉴로파의 깨달음 성서에서 예언자 제로딘은 의로운 자들이 이단으로부터 성스러운 세계를 정화할 때를 예언했다. 이 성전은 신도들의 승천과 불신자들의 몰락을 이끌고, 헤도스의 귀환을 알릴 것이었다.\n"
-" \n"
-"이 성전의 첫 행동은 헤도스 II의 격렬한 쟁탈전이 벌어진 감마 구역에서 시작되었다. 그곳에는 이미 림텍과 밀애그로 부대가 교전 중이었다. 조너스와 콤로프는 그곳의 헤도스 구조물을 점령한 뒤, 소규모 승무원이 연구 자료를 싣고 발진하도록 해 뉴로파로 보낼 예정이었다. 조너스와 콤로프는 후위 작전을 맡아 방어를 유지할 것이었다."
+"사로잡힌 뒤 조너스와 콤로프는 림텍 교도소의 최고 보안 구역에 수감되었다.  며칠간 잔혹한 심문이 이어졌지만 조너스는 담담하게 버텼다.  림텍 교도소장은 그 이유가 뉴로파의 세뇌 때문이라고 믿었으나, 우울과 수치심이 조너스의 침묵이 뿌리였다. \n"
+"\n"
+"체포 사흘 뒤, 밀애그로의 기습으로 교도소와 방어망이 손상되었다.  혼란 속에서 콤로프와 조너스는 탈출해 뉴로파에 지원을 요청했다. 전술 지원대가 구역 남동쪽에 투입되었으나, 조너스와 콤로프는 먼저 림텍군을 따돌리고 지원대의 지휘권을 장악해야 했다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Z_05)
 #: TBD/Z_05/MissionInfo.tbd:0x02AE TBD/Z_05/gobjects.tbd:0x687A
@@ -5454,13 +5525,13 @@ msgid ""
 msgstr ""
 "\n"
 "배경\n"
-"* 제트팩 몸통은 컴봇에 지형을 넘어 날아 지표층과 궤도층 사이를 오갈 능력을 준다.\n"
+"* 제트팩 몸체는 컴봇에 지형을 넘어 날아 지표층과 궤도층 사이를 오갈 능력을 준다.\n"
 "* 버려진 컴봇은 어느 승무원이든 탑승해 조종할 수 있다..\n"
 "\n"
 "기술 발전\n"
 "* 회전 칼날 팔\n"
 "* 소나 다리\n"
-"* 제트팩 몸통\n"
+"* 제트팩 몸체\n"
 "* 네메시스\n"
 "* 호버 폭격기\n"
 "* AI 시설"
@@ -5495,16 +5566,16 @@ msgstr "버려진 기지로 탈출하십시오."
 msgid "V.P. Gillen"
 msgstr "길런 부사장"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_05)
-#: TBD/Z_05/gobjects.tbd:0x65CC
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_06)
+#: TBD/Z_06/MissionInfo.tbd:0x0000 TBD/Z_06/gobjects.tbd:0x3F60
 msgid ""
-"Following their capture, Jonus and Komrov were placed in high security confinement in a Rimtech prison.  Days of brutal interrogation followed, but Jonus stoically resisted.  The warden of the Rimtech prison believed it was due to Neuropa conditioning, but depression and shame were the true roots of Jonus' silence. \n"
-"\n"
-"Three days after their capture, a Mil-Agro surprise attack damaged the prison and defense grid.  In the chaos, Komrov and Jonus escaped and signaled Neuropa for assistance. A tactical team was inserted in the southeast portion of the sector to provide support, but Jonus and Komrov would first have to elude the Rimtech forces to take command of the support team."
+"A Neuropa survey team had discovered numerous Hedoth structures, surrounded by inert guard drones.  However, the moment the Neuropans entered one structure, the drones activated and destroyed the survey team .  Shortly thereafter, Mil-Agro forces entered the sector.  Mil-Agro's swift response implied they had prior knowledge of Neuropa's plans.\n"
+" \n"
+"Counter-attack was imperative.  Jonus was to capture the Hedoth structures before Mil-Agro could.  Only once this task was completed would he and his staff be permitted to blast off."
 msgstr ""
-"사로잡힌 뒤 조너스와 콤로프는 림텍 교도소의 최고 보안 구역에 수감되었다.  며칠간 잔혹한 심문이 이어졌지만 조너스는 담담하게 버텼다.  림텍 교도소장은 그 이유가 뉴로파의 세뇌 때문이라고 믿었으나, 우울과 수치심이 조너스의 침묵이 뿌리였다. \n"
-"\n"
-"체포 사흘 뒤, 밀애그로의 기습으로 교도소와 방어망이 손상되었다.  혼란 속에서 콤로프와 조너스는 탈출해 뉴로파에 지원을 요청했다. 전술 지원대가 구역 남동쪽에 투입되었으나, 조너스와 콤로프는 먼저 림텍군을 따돌리고 지원대의 지휘권을 장악해야 했다."
+"뉴로파 조사대가 멈춰 있는 경비 드론에 둘러싸인 헤도스 구조물 여러 개를 발견했다.  그러나 뉴로파 조사대가 구조물 하나에 들어서는 순간 드론이 작동해 조사대를 전멸시켰다 .  얼마 뒤 밀애그로 부대가 구역에 진입했다.  밀애그로의 신속한 대응은 그들이 뉴로파의 계획을 미리 알고 있었음을 시사했다.\n"
+" \n"
+"반격이 필수적이었다.  조너스는 밀애그로보다 먼저 헤도스 구조물을 점령해야 했다.  이 임무를 완수해야만 그와 그의 참모진은 발진이 허가되었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Z_06)
 #: TBD/Z_06/MissionInfo.tbd:0x0216 TBD/Z_06/gobjects.tbd:0x4176
@@ -5555,12 +5626,12 @@ msgstr ""
 "배경\n"
 "* 레일건은 먼 거리로 발사체를 쏜다.\n"
 "* 정찰 기둥 일제사격은 재충전이 빠르며 지형을 드러내는 영상 기둥 다섯 개를 지표 어디로든 발사한다.\n"
-"* 점 방어 체계는 방어체로 레일건 공격을 막아낸다.\n"
+"* 포인트 방어 체계는 방어체로 레일건 공격을 막아낸다.\n"
 "\n"
 "기술 발전\n"
-"* 자가 수리 몸통\n"
-"* 점 방어 체계\n"
-"* 레일건 위상 충전 포탑\n"
+"* 자가 수리 몸체\n"
+"* 포인트 방어 체계\n"
+"* 레일건 위상 차지 포탑\n"
 "* 레일건 정찰 기둥 일제사격"
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_06)
@@ -5625,16 +5696,16 @@ msgstr "추가 구조물 점령"
 msgid "T.J. Cob"
 msgstr "티제이 콥"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_06)
-#: TBD/Z_06/gobjects.tbd:0x3F60
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_07)
+#: TBD/Z_07/MissionInfo.tbd:0x0000 TBD/Z_07/gobjects.tbd:0x66D4
 msgid ""
-"A Neuropa survey team had discovered numerous Hedoth structures, surrounded by inert guard drones.  However, the moment the Neuropans entered one structure, the drones activated and destroyed the survey team .  Shortly thereafter, Mil-Agro forces entered the sector.  Mil-Agro's swift response implied they had prior knowledge of Neuropa's plans.\n"
-" \n"
-"Counter-attack was imperative.  Jonus was to capture the Hedoth structures before Mil-Agro could.  Only once this task was completed would he and his staff be permitted to blast off."
+"Jonus had come to rely heavily on Komrov's experience and advice.  He was unprepared for the news that Komrov would not be joining him on his next mission.  Komrov would not explain why, but assured Jonus that he would do fine on his own.\n"
+"\n"
+"When Neuropa's secret base at Aadham's Refuge was discovered by Rimtech, Neuropa went on immediate alert in anticipation of a large combot attack.  Jonus had fought in this sector before, and was sent to an orbital platform to hold the area.  Time was critical, and Jonus was promised a large bonus for quickly accomplishing the task."
 msgstr ""
-"뉴로파 조사대가 멈춰 있는 경비 드론에 둘러싸인 헤도스 구조물 여러 개를 발견했다.  그러나 뉴로파 조사대가 구조물 하나에 들어서는 순간 드론이 작동해 조사대를 전멸시켰다 .  얼마 뒤 밀애그로 부대가 구역에 진입했다.  밀애그로의 신속한 대응은 그들이 뉴로파의 계획을 미리 알고 있었음을 시사했다.\n"
-" \n"
-"반격이 필수적이었다.  조너스는 밀애그로보다 먼저 헤도스 구조물을 점령해야 했다.  이 임무를 완수해야만 그와 그의 참모진은 발진이 허가되었다."
+"조너스는 콤로프의 경험과 조언에 크게 의존하게 되어 있었다. 다음 임무에 콤로프가 함께하지 않는다는 소식은 예상 밖이었다. 콤로프는 이유를 밝히지 않았지만 혼자서도 잘 해낼 것이라고 조너스를 안심시켰다.\n"
+"\n"
+"아드함의 피난처에 있는 뉴로파 비밀 기지가 림텍에 발각되자, 뉴로파는 대규모 컴봇 공격을 예상하고 즉시 경계 태세에 들어갔다. 조너스는 이전에 이 구역에서 싸운 적이 있어, 지역을 사수하도록 궤도 플랫폼으로 파견되었다. 시간이 촉박했고, 임무를 신속히 완수하면 큰 보너스를 주겠다는 약속을 받았다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Z_07)
 #: TBD/Z_07/MissionInfo.tbd:0x0242 TBD/Z_07/gobjects.tbd:0x6916
@@ -5710,16 +5781,16 @@ msgstr ""
 msgid "VP Vogelsang"
 msgstr "포겔장 부사장"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_07)
-#: TBD/Z_07/gobjects.tbd:0x66D4
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_08)
+#: TBD/Z_08/MissionInfo.tbd:0x0000 TBD/Z_08/gobjects.tbd:0x81FC
 msgid ""
-"Jonus had come to rely heavily on Komrov's experience and advice.  He was unprepared for the news that Komrov would not be joining him on his next mission.  Komrov would not explain why, but assured Jonus that he would do fine on his own.\n"
+"With its resources waning and its enemies encroaching on Hedoth sites, unrest spread through some Neuropa sects, and the Theocracy feared a dangerous dissention.  A dramatic and profitable victory was required to reunite the sects and boost Neuropa's fortunes.\n"
 "\n"
-"When Neuropa's secret base at Aadham's Refuge was discovered by Rimtech, Neuropa went on immediate alert in anticipation of a large combot attack.  Jonus had fought in this sector before, and was sent to an orbital platform to hold the area.  Time was critical, and Jonus was promised a large bonus for quickly accomplishing the task."
+"Jonus was sent to Ice Sanctuary, which had become the most fiercely contested territory of the war.  Rimtech had taken control, but Mil-Agro maintained a fighting presence there. This was hallowed Neuropa territory and Jonus's task was to completely retake the sector from the enemy.  The need for resources took precedence, thus a bonus would be awarded for salvaged enemy structures.  Komrov returned to aid Jonus in what would prove to be their final mission together."
 msgstr ""
-"조너스는 콤로프의 경험과 조언에 크게 의존하게 되어 있었다. 다음 임무에 콤로프가 함께하지 않는다는 소식은 예상 밖이었다. 콤로프는 이유를 밝히지 않았지만 혼자서도 잘 해낼 것이라고 조너스를 안심시켰다.\n"
+"자원은 줄어들고 적들이 헤도스 거점에 침입하자, 뉴로파의 일부 종파에 불안이 퍼졌고 신정정부는 위험한 분열을 두려워했다. 종파들을 다시 하나로 묶고 뉴로파의 형세를 회복하려면 극적이고 이윤이 큰 승리가 필요했다.\n"
 "\n"
-"아드함의 피난처에 있는 뉴로파 비밀 기지가 림텍에 발각되자, 뉴로파는 대규모 컴봇 공격을 예상하고 즉시 경계 태세에 들어갔다. 조너스는 이전에 이 구역에서 싸운 적이 있어, 지역을 사수하도록 궤도 플랫폼으로 파견되었다. 시간이 촉박했고, 임무를 신속히 완수하면 큰 보너스를 주겠다는 약속을 받았다."
+"조너스는 전쟁에서 가장 치열한 격전지가 된 아이스 생추어리로 파견되었다. 림텍이 통제권을 쥐었으나 밀애그로도 그곳에 전투 병력을 유지하고 있었다. 그곳은 뉴로파의 신성한 영토였고 조너스의 임무는 적에게서 이 구역을 완전히 되찾는 것이었다. 자원 확보가 우선이었기에 적 구조물을 회수하면 보너스가 주어졌다. 콤로프는 조너스와 함께한 마지막 임무가 될 이 작전을 돕기 위해 돌아왔다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Z_08)
 #: TBD/Z_08/MissionInfo.tbd:0x02E0 TBD/Z_08/gobjects.tbd:0x84DC
@@ -5814,16 +5885,16 @@ msgstr "머서 CCO"
 msgid "Wiek Cob"
 msgstr "위크 콥"
 
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_08)
-#: TBD/Z_08/gobjects.tbd:0x81FC
+#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_09)
+#: TBD/Z_09/MissionInfo.tbd:0x0000 TBD/Z_09/gobjects.tbd:0x7EF8
 msgid ""
-"With its resources waning and its enemies encroaching on Hedoth sites, unrest spread through some Neuropa sects, and the Theocracy feared a dangerous dissention.  A dramatic and profitable victory was required to reunite the sects and boost Neuropa's fortunes.\n"
+"Upheavals in the Cob family of Mil-Agro had resulted in a list of Mil-Agro spies being released to Neuropa.  Komrov was the most influential name on the list.  Komrov had provided Mil-Agro with Neuropan secrets for years, including the latest Orbital Weapons technology.  He was a traitorous heretic, but had fled before the Inquisitors could arrest him.\n"
 "\n"
-"Jonus was sent to Ice Sanctuary, which had become the most fiercely contested territory of the war.  Rimtech had taken control, but Mil-Agro maintained a fighting presence there. This was hallowed Neuropa territory and Jonus's task was to completely retake the sector from the enemy.  The need for resources took precedence, thus a bonus would be awarded for salvaged enemy structures.  Komrov returned to aid Jonus in what would prove to be their final mission together."
+"The Theocracy informed Jonus that only he was best suited to stop Komrov from escaping.  Feeling betrayed by the man he had come to trust as a friend, Jonus declared he would kill Komrov on the condition that he would be allowed to leave Neuropa and return to Earth.  To his surprise, they agreed."
 msgstr ""
-"자원은 줄어들고 적들이 헤도스 거점에 침입하자, 뉴로파의 일부 종파에 불안이 퍼졌고 신정정부는 위험한 분열을 두려워했다. 종파들을 다시 하나로 묶고 뉴로파의 형세를 회복하려면 극적이고 이윤이 큰 승리가 필요했다.\n"
+"밀애그로의 콥 가문에서 일어난 격변으로 밀애그로 첩자 명단이 뉴로파에 넘어갔다.  그 명단에서 가장 비중 있는 이름은 콤로프였다.  콤로프는 최신 궤도 무기 기술을 비롯한 뉴로파의 기밀을 수년째 밀애그로에 넘겨왔다.  그는 배신한 이단자였지만, 심문관들이 체포하기 전에 도망친 뒤였다.\n"
 "\n"
-"조너스는 전쟁에서 가장 치열한 격전지가 된 아이스 생추어리로 파견되었다. 림텍이 통제권을 쥐었으나 밀애그로도 그곳에 전투 병력을 유지하고 있었다. 그곳은 뉴로파의 신성한 영토였고 조너스의 임무는 적에게서 이 구역을 완전히 되찾는 것이었다. 자원 확보가 우선이었기에 적 구조물을 회수하면 보너스가 주어졌다. 콤로프는 조너스와 함께한 마지막 임무가 될 이 작전을 돕기 위해 돌아왔다."
+"신정정부는 조너스에게 콤로프의 탈출을 막을 적임자는 그뿐이라고 알렸다.  친구로 믿어온 남자에게 배신당한 심정에 조너스는 뉴로파를 떠나 지구로 돌아갈 수 있게 해준다는 조건으로 콤로프를 죽이겠다고 선언했다.  뜻밖에도 그들은 동의했다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Z_09)
 #: TBD/Z_09/MissionInfo.tbd:0x0290 TBD/Z_09/gobjects.tbd:0x8188
@@ -5921,17 +5992,6 @@ msgstr "제이크 콥"
 #: TBD/Z_09/gobjects.tbd:0x885E
 msgid "Komrov"
 msgstr "콤로프"
-
-#. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_09)
-#: TBD/Z_09/gobjects.tbd:0x7EF8
-msgid ""
-"Upheavals in the Cob family of Mil-Agro had resulted in a list of Mil-Agro spies being released to Neuropa.  Komrov was the most influential name on the list.  Komrov had provided Mil-Agro with Neuropan secrets for years, including the latest Orbital Weapons technology.  He was a traitorous heretic, but had fled before the Inquisitors could arrest him.\n"
-"\n"
-"The Theocracy informed Jonus that only he was best suited to stop Komrov from escaping.  Feeling betrayed by the man he had come to trust as a friend, Jonus declared he would kill Komrov on the condition that he would be allowed to leave Neuropa and return to Earth.  To his surprise, they agreed."
-msgstr ""
-"밀애그로의 콥 가문에서 일어난 격변으로 밀애그로 첩자 명단이 뉴로파에 넘어갔다.  그 명단에서 가장 비중 있는 이름은 콤로프였다.  콤로프는 최신 궤도 무기 기술을 비롯한 뉴로파의 기밀을 수년째 밀애그로에 넘겨왔다.  그는 배신한 이단자였지만, 심문관들이 체포하기 전에 도망친 뒤였다.\n"
-"\n"
-"신정정부는 조너스에게 콤로프의 탈출을 막을 적임자는 그뿐이라고 알렸다.  친구로 믿어온 남자에게 배신당한 심정에 조너스는 뉴로파를 떠나 지구로 돌아갈 수 있게 해준다는 조건으로 콤로프를 죽이겠다고 선언했다.  뜻밖에도 그들은 동의했다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_10)
 #: TBD/Z_10/MissionInfo.tbd:0x0210 TBD/Z_10/gobjects.tbd:0xB3F8

@@ -763,7 +763,7 @@
  },
  {
   "term": "Bomber",
-  "ko": "호버 폭격기",
+  "ko": "폭격기",
   "kind": "unit"
  },
  {
@@ -773,7 +773,7 @@
  },
  {
   "term": "Jet",
-  "ko": "호버 제트",
+  "ko": "제트기",
   "kind": "unit"
  },
  {
@@ -808,12 +808,12 @@
  },
  {
   "term": "DrillTruck",
-  "ko": "시추 트럭",
+  "ko": "드릴 트럭",
   "kind": "unit"
  },
  {
   "term": "Drill Truck",
-  "ko": "시추 트럭",
+  "ko": "드릴 트럭",
   "kind": "unit"
  },
  {
@@ -833,12 +833,12 @@
  },
  {
   "term": "CryoFarm",
-  "ko": "냉동 배양소",
+  "ko": "저온 배양소",
   "kind": "structure"
  },
  {
   "term": "Cryofarm",
-  "ko": "냉동 배양소",
+  "ko": "저온 배양소",
   "kind": "structure"
  },
  {
@@ -863,7 +863,7 @@
  },
  {
   "term": "Archeology",
-  "ko": "고고학 연구소",
+  "ko": "고고학",
   "kind": "structure"
  },
  {
@@ -873,7 +873,7 @@
  },
  {
   "term": "Research",
-  "ko": "연구 시설",
+  "ko": "연구소",
   "kind": "structure"
  },
  {
@@ -969,7 +969,7 @@
  },
  {
   "term": "BotParts",
-  "ko": "컴봇 부품",
+  "ko": "봇 부품",
   "kind": "structure"
  },
  {
@@ -1009,12 +1009,12 @@
  },
  {
   "term": "BasicTorso",
-  "ko": "기본 몸통",
+  "ko": "기본 몸체",
   "kind": "part"
  },
  {
   "term": "Basic Torsos",
-  "ko": "기본 몸통",
+  "ko": "기본 몸체",
   "kind": "part"
  },
  {
@@ -1040,12 +1040,12 @@
  },
  {
   "term": "Armor Torso",
-  "ko": "장갑 몸통",
+  "ko": "장갑 몸체",
   "kind": "part"
  },
  {
   "term": "Hammer",
-  "ko": "망치손",
+  "ko": "망치",
   "kind": "part",
   "note": "objinfo 단축명"
  },
@@ -1077,7 +1077,7 @@
  },
  {
   "term": "Electroblade",
-  "ko": "전기 칼날",
+  "ko": "전격 칼날",
   "kind": "part"
  },
  {
@@ -1087,47 +1087,47 @@
  },
  {
   "term": "LaserGun",
-  "ko": "레이저 총",
+  "ko": "레이저 건",
   "kind": "part"
  },
  {
   "term": "PlasmaGun",
-  "ko": "플라스마 총",
+  "ko": "플라스마 건",
   "kind": "part"
  },
  {
   "term": "PowerGun",
-  "ko": "동력 총",
+  "ko": "파워 건",
   "kind": "part"
  },
  {
   "term": "Powerfist",
-  "ko": "동력 주먹",
+  "ko": "파워 주먹",
   "kind": "part"
  },
  {
   "term": "PwrShield",
-  "ko": "동력 방패",
+  "ko": "파워 실드",
   "kind": "part"
  },
  {
   "term": "Power Shield",
-  "ko": "동력 방패",
+  "ko": "파워 실드",
   "kind": "part"
  },
  {
   "term": "Powershield Legs",
-  "ko": "동력 방패 다리",
+  "ko": "파워 실드 다리",
   "kind": "part"
  },
  {
   "term": "K-Shield",
-  "ko": "K 방패",
+  "ko": "K-실드",
   "kind": "part"
  },
  {
   "term": "ElectroGrip",
-  "ko": "전기 집게",
+  "ko": "전격 집게",
   "kind": "part"
  },
  {
@@ -1137,12 +1137,12 @@
  },
  {
   "term": "EnergyGun",
-  "ko": "에너지 총",
+  "ko": "에너지 건",
   "kind": "part"
  },
  {
   "term": "Gattling",
-  "ko": "개틀링 팔",
+  "ko": "개틀링",
   "kind": "part",
   "note": "원문 오타 Gatling"
  },
@@ -1158,27 +1158,27 @@
  },
  {
   "term": "Flak Torso",
-  "ko": "대공포 몸통",
+  "ko": "대공포 몸체",
   "kind": "part"
  },
  {
   "term": "AreaCloak",
-  "ko": "광역 은폐",
+  "ko": "은폐장",
   "kind": "part"
  },
  {
   "term": "Camo Torso",
-  "ko": "위장 몸통",
+  "ko": "위장 몸체",
   "kind": "part"
  },
  {
   "term": "HTHupgrade",
-  "ko": "격투 강화 다리",
+  "ko": "HTH 업글",
   "kind": "part"
  },
  {
   "term": "HTH Upgrade Legs",
-  "ko": "격투 강화 다리",
+  "ko": "HTH 업글 다리",
   "kind": "part"
  },
  {
@@ -1193,7 +1193,7 @@
  },
  {
   "term": "Homing",
-  "ko": "유도 미사일 팔",
+  "ko": "유도탄",
   "kind": "part"
  },
  {
@@ -1224,28 +1224,28 @@
  },
  {
   "term": "MissileTorso",
-  "ko": "미사일 몸통",
+  "ko": "미사일 몸체",
   "kind": "part"
  },
  {
   "term": "Missile Torso",
-  "ko": "미사일 몸통",
+  "ko": "미사일 몸체",
   "kind": "part"
  },
  {
   "term": "Drunk Missile Torso",
-  "ko": "불규칙 미사일 몸통",
+  "ko": "불규칙 미사일 몸체",
   "kind": "part",
   "note": "의역"
  },
  {
   "term": "E M P",
-  "ko": "EMP 몸통",
+  "ko": "EMP",
   "kind": "part"
  },
  {
   "term": "EMP Torso",
-  "ko": "EMP 몸통",
+  "ko": "EMP 몸체",
   "kind": "part"
  },
  {
@@ -1270,12 +1270,12 @@
  },
  {
   "term": "PhaseCharge",
-  "ko": "위상 충전",
+  "ko": "위상 차지",
   "kind": "part"
  },
  {
   "term": "Phase Charge Turret",
-  "ko": "위상 충전 포탑",
+  "ko": "위상 차지 포탑",
   "kind": "part"
  },
  {
@@ -1300,7 +1300,7 @@
  },
  {
   "term": "ReconSalvo",
-  "ko": "정찰 기둥 일제사격",
+  "ko": "정찰 사격",
   "kind": "part"
  },
  {
@@ -1310,17 +1310,17 @@
  },
  {
   "term": "JetPack",
-  "ko": "제트팩 몸통",
+  "ko": "제트팩",
   "kind": "part"
  },
  {
   "term": "Jetpack Torso",
-  "ko": "제트팩 몸통",
+  "ko": "제트팩 몸체",
   "kind": "part"
  },
  {
   "term": "Jetboots",
-  "ko": "점프제트 다리",
+  "ko": "제트부츠",
   "kind": "part",
   "note": "Jumpjet Legs의 단축명으로 간주"
  },
@@ -1331,7 +1331,7 @@
  },
  {
   "term": "Steady",
-  "ko": "안정 다리",
+  "ko": "안정",
   "kind": "part",
   "note": "objinfo 단축명"
  },
@@ -1342,7 +1342,7 @@
  },
  {
   "term": "Sonar",
-  "ko": "소나 다리",
+  "ko": "소나",
   "kind": "part",
   "note": "objinfo 단축명"
  },
@@ -1353,7 +1353,7 @@
  },
  {
   "term": "SniperBeam",
-  "ko": "저격 레이저 팔",
+  "ko": "저격 레이저",
   "kind": "part"
  },
  {
@@ -1363,17 +1363,17 @@
  },
  {
   "term": "SelfRepair",
-  "ko": "자가 수리 몸통",
+  "ko": "자가 수리",
   "kind": "part"
  },
  {
   "term": "Self Repair Torso",
-  "ko": "자가 수리 몸통",
+  "ko": "자가 수리 몸체",
   "kind": "part"
  },
  {
   "term": "Carpetbomb",
-  "ko": "융단 폭격 팔",
+  "ko": "융단 폭격",
   "kind": "part"
  },
  {
@@ -1388,12 +1388,12 @@
  },
  {
   "term": "ProtoBlast",
-  "ko": "프로토 블라스트",
+  "ko": "시험형 대포",
   "kind": "part"
  },
  {
   "term": "TracerFire",
-  "ko": "예광탄",
+  "ko": "신호탄",
   "kind": "part"
  },
  {
@@ -1403,38 +1403,38 @@
  },
  {
   "term": "DefDisc",
-  "ko": "방어 원반",
+  "ko": "방어 디스크",
   "kind": "part"
  },
  {
   "term": "Howitzer",
-  "ko": "곡사포 몸통",
+  "ko": "곡사포",
   "kind": "part",
   "note": "objinfo 단축명"
  },
  {
   "term": "Howitzer Torso",
-  "ko": "곡사포 몸통",
+  "ko": "곡사포 몸체",
   "kind": "part"
  },
  {
   "term": "PwrPulse",
-  "ko": "동력 펄스 다리",
+  "ko": "파워 펄스",
   "kind": "part"
  },
  {
   "term": "Power Pulse Legs",
-  "ko": "동력 펄스 다리",
+  "ko": "파워 펄스 다리",
   "kind": "part"
  },
  {
   "term": "PointDef",
-  "ko": "점 방어 체계",
+  "ko": "포인트 방어",
   "kind": "part"
  },
  {
   "term": "Point Defense System",
-  "ko": "점 방어 체계",
+  "ko": "포인트 방어 체계",
   "kind": "part"
  },
  {
@@ -1449,7 +1449,7 @@
  },
  {
   "term": "Anti-Air",
-  "ko": "대공 미사일 포탑",
+  "ko": "대공 미사일",
   "kind": "part"
  },
  {

@@ -1,25 +1,19 @@
 #!/usr/bin/env python3
-"""Build the "hybrid tech" data mod for Metal Fatigue.
+"""Hybrid tech mod builder for Metal Fatigue (state + requirements semantics).
 
-For every level directory (TBD/<level>/techtree.tbd and PrebuildTechTree.tbd)
-the three corporation sections (CorpX/CorpY/CorpZ) are unioned class by class:
+For every level techtree/PrebuildTechTree file:
+  * a class a corporation already has (value != 0) is left EXACTLY as-is
+    (value and dependency record);
+  * a class it does not have is copied from the corporation that natively has it
+    in that same file: same value, same dependency record, same class order;
+  * the alien part classes are forced to the final tech tree's state.
 
-    value 0 = not available
-    value 2 = buildable, not researchable
-    value 1 = buildable and researchable          (most permissive)
-    order: 0 < 2 < 1
-
-Each section keeps its original class order; only the 32-bit value fields are
-rewritten in place, so every RIFF/chunk size and every other byte is untouched.
-The secondary (prerequisite display) block is intentionally not modified: it is
-only consumed by the "REQUIRES:" tooltip builder (0x4BC657 -> 0x4B37F0) and does
-not gate availability.
-
-Usage:
-    python3 scripts/build_hybrid.py --src <game dir> --out <dir>
-    python3 scripts/build_hybrid.py --check <out dir>
-
-Stdlib only.
+The secondary block is the per-class requirement list used by the research /
+"REQUIRES:" logic:
+    record = { u32 classHash; u32 relOffsetToNextRecord; u32 requiredClass[]; 0 }
+Sections are rebuilt in DATA; IMPT offsets and chunk sizes are updated. Native
+records keep their order; gained records are appended (or replace a stale record
+for the same class).
 """
 
 from __future__ import annotations
@@ -34,172 +28,124 @@ import zlib
 from pathlib import Path
 
 CORPS = ("CorpXTechTree", "CorpYTechTree", "CorpZTechTree")
-CORP_SHORT = {
-    "CorpXTechTree": "X (Rimtech)",
-    "CorpYTechTree": "Y (Mil-Agro)",
-    "CorpZTechTree": "Z (Neuropa)",
-}
-LEVEL_FILE_NAMES = ("techtree.tbd", "prebuildtechtree.tbd")
+CORP_SHORT = {"CorpXTechTree": "X (Rimtech)", "CorpYTechTree": "Y (Mil-Agro)", "CorpZTechTree": "Z (Neuropa)"}
+LEVEL_NAMES = ("techtree.tbd", "prebuildtechtree.tbd")
+RANK = {0: 0, 2: 1, 1: 2}  # 0 < 2 < 1
 
-# Permissiveness rank: a larger rank is strictly more permissive.
-RANK = {0: 0, 2: 1, 1: 2}
+ALIEN = ("CAlienGenericLegs", "CAlienGenericTorso", "CMultiClawArm", "CProtoBlastArm")
+FINAL_FILES = ("X_10/techtree.tbd", "Y_10/techtree.tbd", "Z_10/techtree.tbd",
+               "M8_30/techtree.tbd", "Credits/TechTree.tbd")
 
 
 def zono_hash(text: str) -> int:
-    """CRC-32 with init 0xFFFFFFFF and no final XOR (engine string hash)."""
     return (zlib.crc32(text.encode("ascii")) ^ 0xFFFFFFFF) & 0xFFFFFFFF
 
 
+ALIEN_ARM_TARGETS = ("CMultiClawArm", "CProtoBlastArm")
+FT_ARM1 = zono_hash("CSniperLaserArm")
+FT_ARM2 = zono_hash("CLongMissileArm")
+FT_TORSO = zono_hash("CHowitzerTorso")
+
+
 CORP_KEYS = {name: zono_hash(name) for name in CORPS}
-KEY_TO_CORP = {value: name for name, value in CORP_KEYS.items()}
+KEY_TO_CORP = {v: k for k, v in CORP_KEYS.items()}
 
 
 class TbdError(RuntimeError):
     pass
 
 
-class Tbd:
-    """Minimal in-place editor for RIFF/TBDF files."""
+def parse_chunks(raw: bytes, label: str):
+    if len(raw) < 16 or raw[:4] != b"RIFF" or raw[8:12] != b"TBDF":
+        raise TbdError(f"{label}: not TBDF")
+    out = []
+    off = 12
+    while off + 8 <= len(raw):
+        cid = raw[off:off + 4]
+        size = struct.unpack_from("<I", raw, off + 4)[0]
+        if off + 8 + size > len(raw):
+            raise TbdError(f"{label}: truncated {cid!r}")
+        out.append((cid, off + 8, size))
+        off += 8 + size + (size & 1)
+    if off != len(raw):
+        raise TbdError(f"{label}: trailing bytes")
+    return out
 
-    def __init__(self, path: Path):
-        self.path = path
-        self.raw = path.read_bytes()
-        self._parse(self.raw)
 
-    @classmethod
-    def from_bytes(cls, raw: bytes, label: str = "<bytes>") -> "Tbd":
-        obj = cls.__new__(cls)
-        obj.path = Path(label)
-        obj.raw = raw
-        obj._parse(raw)
-        return obj
+def get_payload(raw: bytes, chunks, cid: bytes):
+    hits = [(o, s) for c, o, s in chunks if c == cid]
+    if len(hits) != 1:
+        raise TbdError(f"chunk {cid!r} count {len(hits)}")
+    return hits[0]
 
-    def _parse(self, raw: bytes) -> None:
-        if len(raw) < 16 or raw[0:4] != b"RIFF" or raw[8:12] != b"TBDF":
-            raise TbdError(f"{self.path}: not a TBDF RIFF file")
-        self.chunks: list[tuple[bytes, int, int]] = []  # (id, payload_off, size)
-        off = 12
-        while off + 8 <= len(raw):
-            cid = raw[off:off + 4]
-            size = struct.unpack_from("<I", raw, off + 4)[0]
-            if off + 8 + size > len(raw):
-                raise TbdError(f"{self.path}: truncated chunk {cid!r}")
-            self.chunks.append((cid, off + 8, size))
-            off += 8 + size + (size & 1)
-        if off != len(raw):
-            raise TbdError(f"{self.path}: trailing bytes after last chunk ({len(raw) - off})")
 
-    def payload(self, cid: bytes) -> tuple[int, int]:
-        found = [(o, s) for c, o, s in self.chunks if c == cid]
-        if len(found) != 1:
-            raise TbdError(f"{self.path}: expected exactly one {cid!r} chunk, got {len(found)}")
-        return found[0]
-
-    def section_offsets(self) -> dict[str, int]:
-        imp_off, imp_size = self.payload(b"IMPT")
-        if imp_size < 4:
-            raise TbdError(f"{self.path}: IMPT too small")
-        count = struct.unpack_from("<I", self.raw, imp_off)[0]
-        if 4 + count * 8 > imp_size:
-            raise TbdError(f"{self.path}: IMPT count {count} exceeds chunk size")
-        data_off, data_size = self.payload(b"DATA")
-        out: dict[str, int] = {}
-        for i in range(count):
-            h, rel = struct.unpack_from("<II", self.raw, imp_off + 4 + i * 8)
-            name = KEY_TO_CORP.get(h)
-            if name is None:
-                continue
-            if rel >= data_size:
-                raise TbdError(f"{self.path}: section offset {rel:#x} outside DATA")
-            if name in out:
-                raise TbdError(f"{self.path}: duplicate section {name}")
-            out[name] = data_off + rel
-        missing = [n for n in CORPS if n not in out]
-        if missing:
-            raise TbdError(f"{self.path}: missing corp sections {missing}")
-        return out
-
-    def read_section(self, payload_off: int) -> list[tuple[int, int, int]]:
-        """Read the dense (offset, classHash, value) table."""
-        rows: list[tuple[int, int, int]] = []
-        pos = payload_off
-        while True:
-            if pos + 8 > len(self.raw):
-                raise TbdError(f"{self.path}: section at {payload_off:#x} runs off end")
-            h, v = struct.unpack_from("<II", self.raw, pos)
-            if h == 0 and v == 0xFFFFFFFF:
+def read_section(data: bytes, off: int, end: int):
+    pos = off
+    rows = []
+    while True:
+        if pos + 8 > end:
+            raise TbdError(f"section @{off:#x}: no sentinel")
+        h, v = struct.unpack_from("<II", data, pos)
+        if h == 0 and v == 0xFFFFFFFF:
+            break
+        if v not in RANK:
+            raise TbdError(f"value {v} @{pos:#x}")
+        rows.append((h, v))
+        pos += 8
+        if len(rows) > 4096:
+            raise TbdError("runaway section")
+    sentinel = pos
+    pos += 8
+    records = []  # ordered [(key, [vals])]
+    rec_start = pos
+    while True:
+        if pos + 4 > end:
+            raise TbdError(f"records @{rec_start:#x}: no terminator")
+        key = struct.unpack_from("<I", data, pos)[0]
+        if key == 0:
+            return rows, sentinel, records, pos + 4
+        if pos + 8 > end:
+            raise TbdError(f"records @{rec_start:#x}: truncated record")
+        key, rel = struct.unpack_from("<II", data, pos)
+        q = pos + 8
+        vals = []
+        while q + 4 <= end:
+            v = struct.unpack_from("<I", data, q)[0]
+            if v == 0:
                 break
-            if v not in RANK:
-                raise TbdError(f"{self.path}: unexpected tech value {v} at {pos:#x}")
-            rows.append((pos, h, v))
-            pos += 8
-            if len(rows) > 4096:
-                raise TbdError(f"{self.path}: section at {payload_off:#x} not terminated")
-        return rows
+            vals.append(v)
+            q += 4
+        if q + 4 > end:
+            raise TbdError(f"record {key:08x} list not terminated")
+        records.append((key, vals))
+        if rel < 8 or rel % 4:
+            raise TbdError(f"record {key:08x} bad rel {rel}")
+        nxt = pos + rel
+        if nxt <= pos:
+            raise TbdError("record chain not advancing")
+        pos = nxt
 
 
-def union_value(values: list[int]) -> int:
-    return max(values, key=lambda v: RANK[v])
+def build_section(rows, records):
+    out = bytearray()
+    for h, v in rows:
+        out += struct.pack("<II", h, v)
+    out += struct.pack("<II", 0, 0xFFFFFFFF)
+    for key, vals in records:
+        rel = 8 + 4 * (len(vals) + 1)
+        out += struct.pack("<II", key, rel)
+        for v in vals:
+            out += struct.pack("<I", v)
+        out += struct.pack("<I", 0)
+    out += struct.pack("<II", 0, 0)
+    return bytes(out)
 
 
-def build_plan(path: Path) -> tuple[bytearray, dict]:
-    tbd = Tbd(path)
-    offsets = tbd.section_offsets()
-    sections = {name: tbd.read_section(offsets[name]) for name in CORPS}
-
-    lengths = {len(rows) for rows in sections.values()}
-    if len(lengths) != 1:
-        raise TbdError(f"{path}: corp sections have different lengths {sorted(lengths)}")
-    orders = {name: [h for _, h, _ in rows] for name, rows in sections.items()}
-    base = orders[CORPS[0]]
-    if len(set(base)) != len(base):
-        raise TbdError(f"{path}: duplicate class hash in a section")
-    if any(order != base and set(order) != set(base) for order in orders.values()):
-        raise TbdError(f"{path}: corp sections do not contain the same class set")
-
-    orig = {name: {h: v for _, h, v in sections[name]} for name in CORPS}
-    union = {h: union_value([orig[name][h] for name in CORPS]) for h in base}
-
-    out = bytearray(tbd.raw)
-    changes: dict[str, dict[str, int]] = {name: {} for name in CORPS}
-    for name in CORPS:
-        for pos, h, old in sections[name]:
-            new = union[h]
-            if old != new:
-                struct.pack_into("<I", out, pos + 4, new)
-                key = f"{old}->{new}"
-                changes[name][key] = changes[name].get(key, 0) + 1
-
-    meta = {
-        "orders": orders,
-        "orig": orig,
-        "union": union,
-        "chunks": [[cid.decode("latin-1"), size] for cid, _, size in tbd.chunks],
-        "size": len(tbd.raw),
-        "changes": changes,
-    }
-    return out, meta
-
-
-def skeleton_digest(raw: bytes, orders: dict[str, list[int]]) -> str:
-    """sha256 of the file with every tech value field zeroed (position-preserving)."""
-    tbd = Tbd.from_bytes(raw)
-    offsets = tbd.section_offsets()
-    buf = bytearray(raw)
-    for name in CORPS:
-        rows = tbd.read_section(offsets[name])
-        if [h for _, h, _ in rows] != orders[name]:
-            raise TbdError(f"class order changed in {name}")
-        for pos, _, _ in rows:
-            struct.pack_into("<I", buf, pos + 4, 0)
-    return hashlib.sha256(buf).hexdigest()
-
-
-def class_names(src: Path) -> dict[int, str]:
+def class_names(src: Path):
     exe = src / "MFatigue.exe"
     if not exe.is_file():
         return {}
-    names: dict[int, str] = {}
+    names = {}
     for tok in set(re.findall(rb"[A-Za-z_][A-Za-z0-9_]{3,60}", exe.read_bytes())):
         try:
             s = tok.decode("ascii")
@@ -209,194 +155,310 @@ def class_names(src: Path) -> dict[int, str]:
     return names
 
 
-def level_file_kind(path: Path) -> str | None:
-    """Return the canonical lower-case kind for a level file, else None (case-insensitive)."""
-    low = path.name.lower()
-    return low if low in LEVEL_FILE_NAMES else None
+class FileModel:
+    def __init__(self, path: Path):
+        self.path = path
+        self.raw = path.read_bytes()
+        self.chunks = parse_chunks(self.raw, str(path))
+        self.data_off, data_size = get_payload(self.raw, self.chunks, b"DATA")
+        self.data = bytearray(self.raw[self.data_off:self.data_off + data_size])
+        imp_off, imp_size = get_payload(self.raw, self.chunks, b"IMPT")
+        self.imp_off = imp_off
+        self.imp = bytearray(self.raw[imp_off:imp_off + imp_size])
+        n = struct.unpack_from("<I", self.imp, 0)[0]
+        ents = []
+        for i in range(n):
+            h, off = struct.unpack_from("<II", self.imp, 4 + i * 8)
+            ents.append((h, off))
+        self.imp_entries = ents
+        self.sections = {}
+        ordered = sorted(range(n), key=lambda i: ents[i][1])
+        for rank, i in enumerate(ordered):
+            h, off = ents[i]
+            end = ents[ordered[rank + 1]][1] if rank + 1 < len(ordered) else len(self.data)
+            self.sections[i] = read_section(self.data, off, end)
+        self.header_end = min((e[1] for e in ents), default=0)
+        self.header = bytes(self.data[:self.header_end])
 
 
-def iter_level_files(src: Path):
-    tbd = src / "TBD"
-    for level_dir in sorted(p for p in tbd.iterdir() if p.is_dir()):
-        # pick each kind once, preserving the on-disk file name/case
-        for kind in LEVEL_FILE_NAMES:
-            matches = [p for p in level_dir.iterdir() if p.is_file() and p.name.lower() == kind]
-            if matches:
-                yield matches[0]
+def plan_file(model: FileModel, names: dict[int, str]):
+    secs = {}
+    for idx, (rows, sent, recs, end) in model.sections.items():
+        corp = KEY_TO_CORP[model.imp_entries[idx][0]]
+        secs[corp] = {"idx": idx, "rows": rows, "recs": recs, "end": end,
+                      "map": dict(rows), "recmap": dict(recs)}
+
+    # native: value != 0 for that corp in the ORIGINAL file
+    donor = {}
+    new_rows = {}
+    new_recs = {}
+    for corp in CORPS:
+        rows = []
+        recs = list(secs[corp]["recs"])
+        have = {k for k, _ in recs}
+        for h, v in secs[corp]["rows"]:
+            if v != 0:
+                rows.append((h, v))
+                continue
+            donors = [c for c in CORPS if secs[c]["map"].get(h, 0) != 0]
+            if not donors:
+                rows.append((h, 0))
+                continue
+            src = max(donors, key=lambda c: (RANK[secs[c]["map"][h]],
+                                            1 if c == corp else 0))
+            rows.append((h, secs[src]["map"][h]))
+            src_rec = secs[src]["recmap"].get(h)
+            if src_rec:
+                if h in have:
+                    recs = [(k, list(src_rec) if k == h else vv) for k, vv in recs]
+                else:
+                    recs.append((h, list(src_rec)))
+        new_rows[corp] = rows
+        new_recs[corp] = recs
+
+    # Final-tier alien rule (after native/gained): alien parts appear exactly where
+    # the final-tier anchors appear, with the anchor's value and requirement record.
+    for corp in CORPS:
+        rmap = dict(new_rows[corp])
+        rrec = dict(new_recs[corp])
+        arm = None
+        if rmap.get(FT_ARM1, 0) != 0:
+            arm = FT_ARM1
+        elif rmap.get(FT_ARM2, 0) != 0:
+            arm = FT_ARM2
+        if arm is None:
+            continue
+        arm_val, arm_rec = rmap[arm], rrec.get(arm)
+        torso_val, torso_rec = ( (rmap[FT_TORSO], rrec.get(FT_TORSO))
+                                 if rmap.get(FT_TORSO, 0) != 0 else (arm_val, arm_rec) )
+        wants = {h: (arm_val, arm_rec, True) for h in (zono_hash(n) for n in ALIEN_ARM_TARGETS)}
+        wants[zono_hash("CAlienGenericTorso")] = (torso_val, torso_rec, False)
+        wants[zono_hash("CAlienGenericLegs")] = (torso_val, torso_rec, False)
+        rows = []
+        for h, v in new_rows[corp]:
+            if h in wants:
+                nv, nrec, _ = wants[h]
+                rows.append((h, nv))
+                rrec.pop(h, None)
+                if nrec:
+                    rrec[h] = list(nrec)
+            else:
+                rows.append((h, v))
+        recs = [ (k, v) for k, v in new_recs[corp] if k not in wants ]
+        recs += [ (h, list(rrec[h])) for h in wants if h in rrec ]
+        new_rows[corp] = rows
+        new_recs[corp] = recs
+
+    # rebuild DATA: header + sections (in original offset order) + tail after last section
+    order_idx = sorted(model.sections.keys())
+    body = bytearray(model.header)
+    new_offsets = {}
+    for idx in order_idx:
+        corp = KEY_TO_CORP[model.imp_entries[idx][0]]
+        new_offsets[idx] = len(body)
+        body += build_section(new_rows[corp], new_recs[corp])
+    # preserve any bytes after the last section in the original DATA (zero padding usually)
+    last_idx = max(model.sections.keys(), key=lambda i: model.sections[i][3])
+    tail_start = model.sections[last_idx][3]
+    body += model.data[tail_start:]
+    while len(body) % 4:
+        body.append(0)
+    return body, new_offsets, new_rows, new_recs
+
+
+def rebuild(rab: bytes, model: FileModel, new_data: bytes, new_offsets: dict) -> bytes:
+    imp = bytearray(model.imp)
+    for idx, off in new_offsets.items():
+        struct.pack_into("<I", imp, 4 + idx * 8 + 4, off)
+    out = bytearray(b"RIFF\0\0\0\0TBDF")
+    for cid, off, size in model.chunks:
+        if cid == b"DATA":
+            payload = new_data
+            struct.pack_into("<I", out, 4, 0)  # later
+            out += b"DATA" + struct.pack("<I", len(payload)) + payload
+            if len(payload) & 1:
+                out += b"\0"
+        else:
+            payload = bytes(imp) if cid == b"IMPT" else rab[off:off + size]
+            out += cid + struct.pack("<I", len(payload)) + payload
+            if len(payload) & 1:
+                out += b"\0"
+    struct.pack_into("<I", out, 4, len(out) - 8)
+    return bytes(out)
 
 
 def do_build(src: Path, out: Path) -> int:
     out.mkdir(parents=True, exist_ok=True)
-    # Start from a clean level-file set so --check's file-set assertion is meaningful.
-    stale_tbd = out / "TBD"
-    if stale_tbd.is_dir():
-        for stale in stale_tbd.glob("*/*.tbd"):
-            if level_file_kind(stale) is not None:
-                stale.unlink()
-    (out / ".hybrid-manifest.json").unlink(missing_ok=True)
+    names = class_names(src)
     files = list(iter_level_files(src))
     if not files:
-        print(f"error: no level techtree files under {src / 'TBD'}", file=sys.stderr)
+        print("error: no level techtree files", file=sys.stderr)
         return 2
-
-    manifest: dict = {"src": str(src.resolve()), "files": []}
-    transitions = {name: {} for name in CORPS}
-    newly: dict[str, set[int]] = {name: set() for name in CORPS}
-    had_originally: dict[str, set[int]] = {name: set() for name in CORPS}
+    manifest = {"files": []}
     changed = 0
-
+    avail = {}  # rel -> corp -> {alienHash: value}
     for path in files:
-        probe = Tbd(path)
-        imp_off, _ = probe.payload(b"IMPT")
-        if struct.unpack_from("<I", probe.raw, imp_off)[0] == 0:
-            # Empty container (e.g. TBD/X_09/PrebuildTechTree.tbd): nothing to patch.
-            continue
-        try:
-            data, meta = build_plan(path)
-        except TbdError as exc:
-            print(f"error: {exc}", file=sys.stderr)
-            return 2
-
-        for name in CORPS:
-            for key, count in meta["changes"][name].items():
-                transitions[name][key] = transitions[name].get(key, 0) + count
-            for h, value in meta["orig"][name].items():
-                if value:
-                    had_originally[name].add(h)
-                elif meta["union"][h]:
-                    newly[name].add(h)
-
-        if bytes(data) == path.read_bytes():
-            continue
         rel = path.relative_to(src).as_posix()
-        target = out / rel
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(data)
+        try:
+            m = FileModel(path)
+        except TbdError as e:
+            print(f"error: {e}", file=sys.stderr)
+            return 2
+        if not m.sections:
+            continue  # empty container (X_09/PrebuildTechTree.tbd)
+        data, offsets, rows, recs = plan_file(m, names)
+        new = rebuild(m.raw, m, data, offsets)
+        if new == m.raw:
+            continue
+        (out / rel).parent.mkdir(parents=True, exist_ok=True)
+        (out / rel).write_bytes(new)
+        avail[rel] = {c: {h: v for h, v in rows[c] if names.get(h) in ALIEN}
+                      for c in CORPS}
         changed += 1
-        original_skeleton = skeleton_digest(path.read_bytes(), meta["orders"])
-        patched_skeleton = skeleton_digest(bytes(data), meta["orders"])
-        assert original_skeleton == patched_skeleton, f"{rel}: build touched non-value bytes"
         manifest["files"].append({
             "rel": rel,
-            "size": meta["size"],
-            "chunks": meta["chunks"],
-            "orders": meta["orders"],
-            "union": [[h, meta["union"][h]] for h in meta["orders"][CORPS[0]]],
-            "skeleton": original_skeleton,
+            "size": len(new),
+            "rows": [[[h, v] for h, v in rows[c]] for c in CORPS],
+            "recs": [[[k, vv] for k, vv in recs[c]] for c in CORPS],
+            "src_rows": [[[h, v] for h, v in m.sections[m.imp_entries.index(
+                next(e for e in m.imp_entries if e[0] == CORP_KEYS[c]))][0]] for c in CORPS],
+            "src_recs": [[[k, vv] for k, vv in m.sections[m.imp_entries.index(
+                next(e for e in m.imp_entries if e[0] == CORP_KEYS[c]))][2]] for c in CORPS],
         })
-
-    (out / ".hybrid-manifest.json").write_text(
-        json.dumps(manifest, indent=1, sort_keys=True) + "\n", encoding="utf-8"
-    )
-
-    names = class_names(src)
-    label = lambda h: names.get(h, f"0x{h:08X}")
-
+    (out / ".hybrid-manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
     print(f"files scanned: {len(files)}")
     print(f"files changed: {changed}")
-    for name in CORPS:
-        tr = ", ".join(f"{k}:{v}" for k, v in sorted(transitions[name].items())) or "(none)"
-        print(f"{CORP_SHORT[name]}: transitions {tr}; newly available classes {len(newly[name])}")
-    print("newly available per corp (any level):")
-    for name in CORPS:
-        print(f"  {CORP_SHORT[name]}: " + ", ".join(label(h) for h in sorted(newly[name])))
-    print("cross-faction gains (never available to that corp in any original, obtained via union):")
-    for name in CORPS:
-        gained = sorted(newly[name] - had_originally[name])
-        print(f"  {CORP_SHORT[name]}: " + (", ".join(label(h) for h in gained) or "(none)"))
-    print(f"classes available to at least one corp somewhere: {len(set().union(*had_originally.values()))}")
+    # first level where each alien becomes available, per campaign/map family
+    def family_key(rel):
+        level = rel.split("/")[1]
+        return level
+    import re as _re
+    def level_of(rel):
+        return rel.split("/")[1]
+    def sort_key(rel):
+        lv = level_of(rel)
+        m = _re.match(r"(X|Y|Z)_(\d+)$", lv)
+        if m: return (0, m.group(1), int(m.group(2)))
+        m = _re.match(r"M(\d+)_(\d+)$", lv)
+        if m: return (1, int(m.group(1)), int(m.group(2)))
+        return (2, lv, 0)
+    print("alien availability (first file per family, any corp section):")
+    for aname in ALIEN:
+        ah = zono_hash(aname)
+        row = []
+        for fam in ("X", "Y", "Z"):
+            hit = next((level_of(r) for r in sorted(avail, key=sort_key)
+                        if level_of(r).startswith(fam + "_") and any(avail[r][c].get(ah, 0) != 0 for c in CORPS)), None)
+            row.append(hit)
+        mhit = next((level_of(r) for r in sorted(avail, key=sort_key)
+                     if level_of(r).startswith("M") and any(avail[r][c].get(ah, 0) != 0 for c in CORPS)), None)
+        print(f"  {aname}: X={row[0]} Y={row[1]} Z={row[2]} M={mhit}")
     return 0
+
+
+def iter_level_files(src: Path):
+    tbd = src / "TBD"
+    for d in sorted(p for p in tbd.iterdir() if p.is_dir()):
+        for kind in LEVEL_NAMES:
+            cand = [p for p in d.iterdir() if p.is_file() and p.name.lower() == kind]
+            if cand:
+                yield cand[0]
 
 
 def do_check(out: Path) -> int:
-    manifest_path = out / ".hybrid-manifest.json"
-    if not manifest_path.is_file():
-        print(f"error: {manifest_path} not found", file=sys.stderr)
-        return 2
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    problems: list[str] = []
-
-    expected = {entry["rel"] for entry in manifest["files"]}
-    actual = {
-        p.relative_to(out).as_posix()
-        for p in (out / "TBD").glob("*/*.tbd")
-        if level_file_kind(p) is not None
-    }
-    if expected != actual:
-        problems.append(
-            f"output file set mismatch: extra={sorted(actual - expected)} "
-            f"missing={sorted(expected - actual)}"
-        )
-
-    for entry in manifest["files"]:
-        rel = entry["rel"]
-        path = out / rel
-        if not path.is_file():
-            problems.append(f"{rel}: missing")
-            continue
-        raw = path.read_bytes()
-        if len(raw) != entry["size"]:
-            problems.append(f"{rel}: size {len(raw)} != {entry['size']}")
-            continue
+    man = json.loads((out / ".hybrid-manifest.json").read_text())
+    bad = []
+    names_lookup = {zono_hash(n): n for n in ALIEN}
+    for e in man["files"]:
+        p = out / e["rel"]
+        if not p.is_file():
+            bad.append(f"{e['rel']}: missing"); continue
+        raw = p.read_bytes()
+        if len(raw) != e["size"]:
+            bad.append(f"{e['rel']}: size mismatch")
+        if struct.unpack_from("<I", raw, 4)[0] != len(raw) - 8:
+            bad.append(f"{e['rel']}: RIFF size")
         try:
-            tbd = Tbd.from_bytes(raw, rel)
-        except TbdError as exc:
-            problems.append(f"{rel}: {exc}")
-            continue
-
-        chunks = [[cid.decode("latin-1"), size] for cid, _, size in tbd.chunks]
-        if chunks != entry["chunks"]:
-            problems.append(f"{rel}: chunk layout/sizes changed")
-
-        offsets = tbd.section_offsets()
-        union = {h: v for h, v in entry["union"]}
-        for name in CORPS:
-            rows = tbd.read_section(offsets[name])
-            order = [h for _, h, _ in rows]
-            if order != entry["orders"][name]:
-                problems.append(f"{rel}: {name} class order changed")
+            m = FileModel(p)
+        except Exception as ex:
+            bad.append(f"{e['rel']}: {ex}"); continue
+        if len(m.sections) != 3:
+            bad.append(f"{e['rel']}: {len(m.sections)} sections"); continue
+        src_rows = [[tuple(x) for x in e["src_rows"][i]] for i in range(3)]
+        src_recs = [[(k, list(v)) for k, v in e["src_recs"][i]] for i in range(3)]
+        for ci, corp in enumerate(CORPS):
+            idx = next((i for i, (h, _) in enumerate(m.imp_entries) if h == CORP_KEYS[corp]), None)
+            if idx is None:
+                bad.append(f"{e['rel']}: missing {corp}"); continue
+            rows, sent, recs, end = m.sections[idx]
+            if rows != [tuple(x) for x in e["rows"][ci]]:
+                bad.append(f"{e['rel']}: {corp} rows differ")
+            if recs != [(k, list(v)) for k, v in e["recs"][ci]]:
+                bad.append(f"{e['rel']}: {corp} records differ")
             if len(rows) != 93:
-                problems.append(f"{rel}: {name} has {len(rows)} classes (expected 93)")
-            for _, h, v in rows:
-                if v != union.get(h):
-                    problems.append(f"{rel}: {name} class {h:08X} value {v} != union {union.get(h)}")
-
-        try:
-            digest = skeleton_digest(raw, entry["orders"])
-        except TbdError as exc:
-            problems.append(f"{rel}: {exc}")
-            continue
-        if digest != entry["skeleton"]:
-            problems.append(f"{rel}: non-value bytes differ from the original")
-
-    if problems:
-        for problem in problems:
-            print(f"FAIL: {problem}", file=sys.stderr)
-        print(f"check FAILED: {len(problems)} problem(s)", file=sys.stderr)
+                bad.append(f"{e['rel']}: {corp} {len(rows)} classes")
+            out_map = dict(rows); out_rec = dict(recs)
+            smap = dict(src_rows[ci]); srec = dict(src_recs[ci])
+            for h, sv in src_rows[ci]:
+                if sv != 0:
+                    if out_map.get(h) != sv:
+                        bad.append(f"{e['rel']}: {corp} native {h:08X} changed")
+                    if out_rec.get(h) != srec.get(h):
+                        bad.append(f"{e['rel']}: {corp} native {h:08X} requirements changed")
+                else:
+                    if names_lookup.get(h) in ALIEN or h == zono_hash("CAlienGenericArm"):
+                        continue
+                    donors = [c for c in CORPS if dict(src_rows[CORPS.index(c)]).get(h, 0) != 0]
+                    if not donors:
+                        if out_map.get(h) != 0:
+                            bad.append(f"{e['rel']}: {corp} {h:08X} should stay 0")
+                    else:
+                        donor = max(donors, key=lambda c: RANK[dict(src_rows[CORPS.index(c)])[h]])
+                        dv = dict(src_rows[CORPS.index(donor)])[h]
+                        if out_map.get(h) != dv:
+                            bad.append(f"{e['rel']}: {corp} {h:08X} != donor value")
+                        if out_rec.get(h) != dict(src_recs[CORPS.index(donor)]).get(h):
+                            bad.append(f"{e['rel']}: {corp} {h:08X} != donor requirements")
+            # alien rule
+            s_alien_arm = dict(src_rows[ci]).get(zono_hash("CAlienGenericArm"), 0)
+            s_alien_arm_rec = dict(src_recs[ci]).get(zono_hash("CAlienGenericArm"))
+            if out_map.get(zono_hash("CAlienGenericArm"), 0) != s_alien_arm or \
+               out_rec.get(zono_hash("CAlienGenericArm")) != s_alien_arm_rec:
+                bad.append(f"{e['rel']}: {corp} CAlienGenericArm changed")
+            arm = FT_ARM1 if out_map.get(FT_ARM1, 0) != 0 else (FT_ARM2 if out_map.get(FT_ARM2, 0) != 0 else None)
+            if arm is None:
+                for h in (zono_hash(n) for n in ALIEN):
+                    if out_map.get(h, 0) != dict(src_rows[ci]).get(h, 0) or \
+                       out_rec.get(h) != dict(src_recs[ci]).get(h):
+                        bad.append(f"{e['rel']}: {corp} {h:08X} alien should keep source")
+            else:
+                for h in (zono_hash(n) for n in ALIEN_ARM_TARGETS):
+                    if out_map.get(h) != out_map.get(arm) or out_rec.get(h) != out_rec.get(arm):
+                        bad.append(f"{e['rel']}: {corp} {h:08X} alien arm != anchor")
+                tor = FT_TORSO if out_map.get(FT_TORSO, 0) != 0 else arm
+                for h in (zono_hash("CAlienGenericTorso"), zono_hash("CAlienGenericLegs")):
+                    if out_map.get(h) != out_map.get(tor) or out_rec.get(h) != out_rec.get(tor):
+                        bad.append(f"{e['rel']}: {corp} {h:08X} alien torso/legs != anchor")
+    if bad:
+        for b in bad[:20]:
+            print("FAIL:", b, file=sys.stderr)
+        print(f"check FAILED: {len(bad)}", file=sys.stderr)
         return 1
-
-    print(
-        f"check OK: {len(manifest['files'])} files; all three corp tables equal the "
-        f"per-file union; class order, chunk sizes and every non-value byte preserved"
-    )
+    print(f"check OK: {len(man['files'])} files; native untouched, gained mirror donor, aliens follow final-tier anchors")
     return 0
 
 
-def main(argv: list[str]) -> int:
-    parser = argparse.ArgumentParser(description="Metal Fatigue hybrid-tech data mod builder")
-    parser.add_argument("--src", type=Path, help="original game directory (read-only)")
-    parser.add_argument("--out", type=Path, help="output directory for the mod tree")
-    parser.add_argument("--check", type=Path, metavar="OUT", help="verify an existing build")
-    args = parser.parse_args(argv)
-
-    if args.check is not None:
-        return do_check(args.check)
-    if args.src is None or args.out is None:
-        parser.error("--src and --out are required unless --check is used")
-    if not (args.src / "TBD").is_dir():
-        print(f"error: {args.src}/TBD not found", file=sys.stderr)
-        return 2
-    return do_build(args.src, args.out)
+def main(argv):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--src", type=Path)
+    ap.add_argument("--out", type=Path)
+    ap.add_argument("--check", type=Path, metavar="OUT")
+    a = ap.parse_args(argv)
+    if a.check:
+        return do_check(a.check)
+    if not a.src or not a.out:
+        ap.error("--src and --out required")
+    return do_build(a.src, a.out)
 
 
 if __name__ == "__main__":

@@ -19,6 +19,12 @@ python3 "$R/scripts/test_wrap.py" --stage "$STAGE" --src "$SRC"
 python3 "$R/scripts/build_hybrid.py" --src "$SRC" --out "$HYB"
 python3 "$R/scripts/build_hybrid.py" --check "$HYB"
 
+# a running game locks the exe/dll mid-sync and would be left with original TBDs
+if tasklist.exe /FI "IMAGENAME eq MFatigue.exe" 2>/dev/null | grep -qi mfatigue; then
+  echo "MFatigue.exe is running: close the game, then rerun to update build/testgame" >&2
+  exit 1
+fi
+
 rsync -a --delete --exclude /Save/ "$SRC/" "$GAME/"
 rsync -a --exclude font_layout.json "$STAGE/" "$GAME/"
 rsync -a --exclude .hybrid-manifest.json "$HYB/" "$GAME/"
