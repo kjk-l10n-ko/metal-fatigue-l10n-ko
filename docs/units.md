@@ -5,7 +5,7 @@
 | 분류 | 원문 | 번역 | 한도(CP949 바이트) |
 |---|---|---|---|
 | 부품 | Anti-Air | 대공 미사일 | 19 |
-| 부품 | AreaCloak | 은폐장 | 19 |
+| 부품 | AreaCloak | 은폐장 몸체 | 19 |
 | 부품 | Armor | 장갑 | 19 |
 | 부품 | Armorfist | 장갑 주먹 | 19 |
 | 부품 | Attack | 공격 | 19 |
@@ -14,28 +14,28 @@
 | 부품 | BasicLegs | 기본 다리 | 19 |
 | 부품 | BasicTorso | 기본 몸체 | 19 |
 | 부품 | BladeFist | 칼날 주먹 | 19 |
-| 부품 | Blastpulse | 폭발 펄스 | 19 |
+| 부품 | Blastpulse | 충격파 다리 | 19 |
 | 부품 | Cannon | 대포 | 19 |
 | 부품 | Carpetbomb | 융단 폭격 | 19 |
 | 부품 | DefDisc | 방어 디스크 | 19 |
 | 부품 | Defense | 방어 | 19 |
 | 부품 | E M P | EMP | 19 |
 | 부품 | Electroblade | 회전 칼날 | 19 |
-| 부품 | ElectroGrip | 전기 충격 | 19 |
+| 부품 | ElectroGrip | 충격 그립 | 19 |
 | 부품 | EnergyBank | 에너지 저장고 | 19 |
 | 부품 | EnergyGun | 에너지 건 | 19 |
-| 부품 | Flak | 대공포 | 19 |
-| 부품 | ForceField | 역장 | 19 |
+| 부품 | Flak | 대공포 몸체 | 19 |
+| 부품 | ForceField | 역장 몸체 | 19 |
 | 부품 | Gattling | 개틀링 | 19 |
 | 부품 | Hammer | 망치손 | 19 |
 | 부품 | Homing | 유도탄 | 19 |
-| 부품 | Howitzer | 곡사포 | 19 |
-| 부품 | HTHupgrade | 근접 강화 | 19 |
-| 부품 | Jetboots | 제트부츠 | 19 |
-| 부품 | JetPack | 제트팩 | 19 |
+| 부품 | Howitzer | 곡사포 몸체 | 19 |
+| 부품 | HTHupgrade | 근접 다리 | 19 |
+| 부품 | Jetboots | 제트 부츠 | 19 |
+| 부품 | JetPack | 제트팩 몸체 | 19 |
 | 부품 | K-Shield | 키네틱 실드 | 19 |
 | 부품 | Katana | 카타나 | 19 |
-| 부품 | LaserGun | 레이저 건 | 19 |
+| 부품 | LaserGun | 레이저건 다리 | 19 |
 | 부품 | LaserSword | 레이저 검 | 19 |
 | 부품 | LaserTurret | 레이저 포탑 | 19 |
 | 부품 | Lava | 용암 | 19 |
@@ -49,21 +49,21 @@
 | 부품 | PlasmaGun | 플라스마 건 | 19 |
 | 부품 | PointDef | 포인트 방어 | 19 |
 | 부품 | Powerfist | 파워 주먹 | 19 |
-| 부품 | PowerGun | 파워 건 | 19 |
+| 부품 | PowerGun | 파워건 다리 | 19 |
 | 부품 | ProtoBlast | 시험형 대포 | 19 |
-| 부품 | PwrPulse | 파워 펄스 | 19 |
+| 부품 | PwrPulse | 파동파 다리 | 19 |
 | 부품 | PwrShield | 파워 실드 | 19 |
 | 부품 | Recon | 탐지 | 19 |
 | 부품 | ReconPole | 탐지봉 | 19 |
 | 부품 | ReconSalvo | 탐지 사격 | 19 |
-| 부품 | SelfRepair | 자가 수리 | 19 |
+| 부품 | SelfRepair | 자가수리 몸체 | 19 |
 | 부품 | SniperBeam | 저격 레이저 | 19 |
-| 부품 | Sonar | 소나 | 19 |
-| 부품 | Speed | 속도 | 19 |
-| 부품 | Steady | 안정화 | 19 |
-| 부품 | Strength | 근력 | 19 |
+| 부품 | Sonar | 소나 다리 | 19 |
+| 부품 | Speed | 속도 다리 | 19 |
+| 부품 | Steady | 안정화 다리 | 19 |
+| 부품 | Strength | 근력 다리 | 19 |
 | 부품 | Tectonic | 지각 어뢰 | 19 |
-| 부품 | TracerFire | 추적탄 | 19 |
+| 부품 | TracerFire | 추적탄 몸체 | 19 |
 | 차량/유닛 | Alien | 외계 | 19 |
 | 차량/유닛 | Artillery | 이동식 포병 | 19 |
 | 차량/유닛 | Bomber | 폭격기 | 19 |

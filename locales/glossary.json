@@ -1087,7 +1087,7 @@
  },
  {
   "term": "LaserGun",
-  "ko": "레이저 건",
+  "ko": "레이저건 다리",
   "kind": "part"
  },
  {
@@ -1097,7 +1097,7 @@
  },
  {
   "term": "PowerGun",
-  "ko": "파워 건",
+  "ko": "파워건 다리",
   "kind": "part"
  },
  {
@@ -1127,7 +1127,7 @@
  },
  {
   "term": "ElectroGrip",
-  "ko": "전기 충격",
+  "ko": "충격 그립",
   "kind": "part"
  },
  {
@@ -1153,7 +1153,7 @@
  },
  {
   "term": "Flak",
-  "ko": "대공포",
+  "ko": "대공포 몸체",
   "kind": "part"
  },
  {
@@ -1163,7 +1163,7 @@
  },
  {
   "term": "AreaCloak",
-  "ko": "은폐장",
+  "ko": "은폐장 몸체",
   "kind": "part"
  },
  {
@@ -1173,22 +1173,22 @@
  },
  {
   "term": "HTHupgrade",
-  "ko": "근접 강화",
+  "ko": "근접 다리",
   "kind": "part"
  },
  {
   "term": "HTH Upgrade Legs",
-  "ko": "근접 강화 다리",
+  "ko": "근접 다리",
   "kind": "part"
  },
  {
   "term": "Speed",
-  "ko": "속도",
+  "ko": "속도 다리",
   "kind": "part"
  },
  {
   "term": "Strength",
-  "ko": "근력",
+  "ko": "근력 다리",
   "kind": "part"
  },
  {
@@ -1310,7 +1310,7 @@
  },
  {
   "term": "JetPack",
-  "ko": "제트팩",
+  "ko": "제트팩 몸체",
   "kind": "part"
  },
  {
@@ -1320,7 +1320,7 @@
  },
  {
   "term": "Jetboots",
-  "ko": "제트부츠",
+  "ko": "제트 부츠",
   "kind": "part",
   "note": "Jumpjet Legs의 단축명으로 간주"
  },
@@ -1331,7 +1331,7 @@
  },
  {
   "term": "Steady",
-  "ko": "안정화",
+  "ko": "안정화 다리",
   "kind": "part",
   "note": "objinfo 단축명"
  },
@@ -1342,7 +1342,7 @@
  },
  {
   "term": "Sonar",
-  "ko": "소나",
+  "ko": "소나 다리",
   "kind": "part",
   "note": "objinfo 단축명"
  },
@@ -1363,7 +1363,7 @@
  },
  {
   "term": "SelfRepair",
-  "ko": "자가 수리",
+  "ko": "자가수리 몸체",
   "kind": "part"
  },
  {
@@ -1383,7 +1383,7 @@
  },
  {
   "term": "Blastpulse",
-  "ko": "폭발 펄스",
+  "ko": "충격파 다리",
   "kind": "part"
  },
  {
@@ -1393,7 +1393,7 @@
  },
  {
   "term": "TracerFire",
-  "ko": "추적탄",
+  "ko": "추적탄 몸체",
   "kind": "part"
  },
  {
@@ -1408,7 +1408,7 @@
  },
  {
   "term": "Howitzer",
-  "ko": "곡사포",
+  "ko": "곡사포 몸체",
   "kind": "part",
   "note": "objinfo 단축명"
  },
@@ -1419,7 +1419,7 @@
  },
  {
   "term": "PwrPulse",
-  "ko": "파워 펄스",
+  "ko": "파동파 다리",
   "kind": "part"
  },
  {
@@ -1695,7 +1695,7 @@
  },
  {
   "term": "ForceField",
-  "ko": "역장",
+  "ko": "역장 몸체",
   "kind": "part"
  }
 ]

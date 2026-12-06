@@ -816,9 +816,17 @@ msgstr "장갑 주먹"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
-#: TBD/objinfo.tbd:0x5842 TBD/objinfo.tbd:0x5B7C
+#: TBD/objinfo.tbd:0x5842
+msgctxt "ArmorLegs"
 msgid "Armor"
-msgstr "장갑"
+msgstr "장갑 다리"
+
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
+#: TBD/objinfo.tbd:0x5B7C
+msgctxt "ArmorTorso"
+msgid "Armor"
+msgstr "장갑 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄); 인게임 우클릭 명령/툴팁 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -866,7 +874,7 @@ msgstr "발진"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x7BCE
 msgid "Blastpulse"
-msgstr "폭발 펄스"
+msgstr "충격파 다리"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -924,15 +932,22 @@ msgstr "미사일 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
-#: TBD/objinfo.tbd:0xA91C TBD/objinfo.tbd:0xAF8C
+#: TBD/objinfo.tbd:0xAF8C
 msgid "E M P"
 msgstr "EMP"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
+#: TBD/objinfo.tbd:0xA91C
+msgctxt "EMPTorso"
+msgid "E M P"
+msgstr "EMP 몸체"
+
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xB2C6
 msgid "ElectroGrip"
-msgstr "전기 충격"
+msgstr "충격 그립"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -948,27 +963,34 @@ msgstr "에너지 건"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
-#: TBD/objinfo.tbd:0x19B52 TBD/objinfo.tbd:0xBFBA
+#: TBD/objinfo.tbd:0xBFBA
 msgid "PwrShield"
 msgstr "파워 실드"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
+#: TBD/objinfo.tbd:0x19B52
+msgctxt "PowerShieldLegs"
+msgid "PwrShield"
+msgstr "실드 다리"
+
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xC62E
 msgid "Flak"
-msgstr "대공포"
+msgstr "대공포 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xC968
 msgid "ForceField"
-msgstr "역장"
+msgstr "역장 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xCCA8
 msgid "AreaCloak"
-msgstr "은폐장"
+msgstr "은폐장 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -980,7 +1002,7 @@ msgstr "개틀링"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xE336
 msgid "HTHupgrade"
-msgstr "근접 강화"
+msgstr "근접 다리"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -992,13 +1014,13 @@ msgstr "망치"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xE9B2
 msgid "Speed"
-msgstr "속도"
+msgstr "속도 다리"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xECEC
 msgid "Strength"
-msgstr "근력"
+msgstr "근력 다리"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1028,7 +1050,7 @@ msgstr "호버 차량"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x10D26
 msgid "Howitzer"
-msgstr "곡사포"
+msgstr "곡사포 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1046,13 +1068,13 @@ msgstr "탐지 사격"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x11D4E
 msgid "JetPack"
-msgstr "제트팩"
+msgstr "제트팩 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1208A
 msgid "Jetboots"
-msgstr "제트부츠"
+msgstr "제트 부츠"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1064,7 +1086,7 @@ msgstr "카타나"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x12704
 msgid "LaserGun"
-msgstr "레이저 건"
+msgstr "레이저건 다리"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1190,13 +1212,13 @@ msgstr "파워 주먹"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x191A0
 msgid "PowerGun"
-msgstr "파워 건"
+msgstr "파워건 다리"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x19814
 msgid "PwrPulse"
-msgstr "파워 펄스"
+msgstr "파동파 다리"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1218,9 +1240,23 @@ msgstr "플랫폼"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
-#: TBD/objinfo.tbd:0x1AB80 TBD/objinfo.tbd:0x1AEBA TBD/objinfo.tbd:0x1B1F4
+#: TBD/objinfo.tbd:0x1AB80
 msgid "Recon"
 msgstr "탐지"
+
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
+#: TBD/objinfo.tbd:0x1AEBA
+msgctxt "ReconLegs"
+msgid "Recon"
+msgstr "탐지기 다리"
+
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
+#: TBD/objinfo.tbd:0x1B1F4
+msgctxt "ReconTorso"
+msgid "Recon"
+msgstr "탐지 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1256,7 +1292,7 @@ msgstr "회전 칼날"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1CF0C
 msgid "SelfRepair"
-msgstr "자가 수리"
+msgstr "자가수리 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1280,13 +1316,13 @@ msgstr "태양광 패널"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1DF40
 msgid "Sonar"
-msgstr "소나"
+msgstr "소나 다리"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1E27A
 msgid "Steady"
-msgstr "안정화"
+msgstr "안정화 다리"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1304,7 +1340,7 @@ msgstr "지각 어뢰"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1F5D4
 msgid "TracerFire"
-msgstr "추적탄"
+msgstr "추적탄 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
