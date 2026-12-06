@@ -1634,7 +1634,7 @@ msgstr "유닛 최대 수를 초과했습니다."
 #. 시스템/멀티플레이 메시지 (자동 줄바꿈 텍스트 상자)
 #: TBD/strings.tbd:0x038C
 msgid "Lava is drained"
-msgstr "용암이 배수되었습니다."
+msgstr "용암이 고갈되었습니다."
 
 #. 시스템/멀티플레이 메시지 (자동 줄바꿈 텍스트 상자) · printf format string: keep %s/%d
 #. placeholders; literal % is written %%
