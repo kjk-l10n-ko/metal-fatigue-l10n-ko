@@ -769,11 +769,32 @@ msgstr "AI 시설"
 msgid "Hanger"
 msgstr "격납고"
 
-#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄); 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
-#. max_bytes: 28 (CP949 19 B)
-#: MFatigue.exe:0xE0F08 TBD/objinfo.tbd:0x3E70 TBD/objinfo.tbd:0x41AA TBD/objinfo.tbd:0x44E4
+#. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
+#. max_bytes: 7 (CP949 5 B)
+#: MFatigue.exe:0xE0F08
 msgid "Alien"
 msgstr "외계"
+
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
+#: TBD/objinfo.tbd:0x3E70
+msgctxt "AlienGenericArm"
+msgid "Alien"
+msgstr "외계 팔"
+
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
+#: TBD/objinfo.tbd:0x41AA
+msgctxt "AlienGenericLegs"
+msgid "Alien"
+msgstr "외계 다리"
+
+#. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
+#. max_bytes: 28 (CP949 19 B)
+#: TBD/objinfo.tbd:0x44E4
+msgctxt "AlienGenericTorso"
+msgid "Alien"
+msgstr "외계 몸체"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
