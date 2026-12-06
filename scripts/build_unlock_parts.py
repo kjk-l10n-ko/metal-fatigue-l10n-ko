@@ -32,7 +32,7 @@ CORP_SHORT = {"CorpXTechTree": "X (Rimtech)", "CorpYTechTree": "Y (Mil-Agro)", "
 LEVEL_NAMES = ("techtree.tbd", "prebuildtechtree.tbd")
 RANK = {0: 0, 2: 1, 1: 2}  # 0 < 2 < 1
 
-ALIEN = ("CAlienGenericLegs", "CAlienGenericTorso", "CMultiClawArm", "CProtoBlastArm")
+ALIEN = ("CAlienGenericLegs", "CAlienGenericTorso", "CAlienGenericArm", "CMultiClawArm", "CProtoBlastArm")
 FINAL_FILES = ("X_10/techtree.tbd", "Y_10/techtree.tbd", "Z_10/techtree.tbd",
                "M8_30/techtree.tbd", "Credits/TechTree.tbd")
 
@@ -78,7 +78,7 @@ def trailer_crc_ok(data: bytes) -> bool | None:
     return struct.unpack_from("<I", data, ck)[0] == zlib.crc32(bytes(data[:ck - 0x80])) ^ 0xFFFFFFFF
 
 
-ALIEN_ARM_TARGETS = ("CMultiClawArm", "CProtoBlastArm")
+ALIEN_ARM_TARGETS = ("CAlienGenericArm", "CMultiClawArm", "CProtoBlastArm")
 FT_ARM1 = zono_hash("CSniperLaserArm")
 FT_ARM2 = zono_hash("CLongMissileArm")
 FT_TORSO = zono_hash("CHowitzerTorso")
@@ -445,7 +445,7 @@ def do_check(out: Path) -> int:
                     if out_rec.get(h) != srec.get(h):
                         bad.append(f"{e['rel']}: {corp} native {h:08X} requirements changed")
                 else:
-                    if names_lookup.get(h) in ALIEN or h == zono_hash("CAlienGenericArm"):
+                    if names_lookup.get(h) in ALIEN:
                         continue
                     donors = [c for c in CORPS if dict(src_rows[CORPS.index(c)]).get(h, 0) != 0]
                     if not donors:
@@ -459,11 +459,6 @@ def do_check(out: Path) -> int:
                         if out_rec.get(h) != dict(src_recs[CORPS.index(donor)]).get(h):
                             bad.append(f"{e['rel']}: {corp} {h:08X} != donor requirements")
             # alien rule
-            s_alien_arm = dict(src_rows[ci]).get(zono_hash("CAlienGenericArm"), 0)
-            s_alien_arm_rec = dict(src_recs[ci]).get(zono_hash("CAlienGenericArm"))
-            if out_map.get(zono_hash("CAlienGenericArm"), 0) != s_alien_arm or \
-               out_rec.get(zono_hash("CAlienGenericArm")) != s_alien_arm_rec:
-                bad.append(f"{e['rel']}: {corp} CAlienGenericArm changed")
             arm = FT_ARM1 if out_map.get(FT_ARM1, 0) != 0 else (FT_ARM2 if out_map.get(FT_ARM2, 0) != 0 else None)
             if arm is None:
                 for h in (zono_hash(n) for n in ALIEN):
