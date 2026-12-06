@@ -15,3 +15,4 @@ review/
 
 # 부품 스펙표용 추출 아이콘 (원본 저작물, 커밋 금지)
 docs/part_specs/images/
+.obsidian/
