@@ -22,68 +22,68 @@ tags: [metal-fatigue, combot, specs]
 
 ## 몸체 (Torso) (13종)
 
-| 이미지 (림텍 / 밀애그로 / 뉴로파) | 세력 | 부품명 (영문) | 금액 | 체력 | 방어 (K/E) | 공격력 (K/E) | 공속(초) | 사거리 | 이동속도 | 무게 | 시야 | 특수 능력 |
-| :---------------------------------------------------------------------------------------------------------------------------------------: | :------: | :-----------------------: | :--: | :--: | :-------: | :-------: | :---: | :----: | :--: | :-: | :--: | :--------------------------------------------------------- |
-| ![[images/rimtech/BasicTorso.png\|98]] ![[images/milagro/BasicTorso.png\|98]] ![[images/neuropa/BasicTorso.png\|98]] | 공통 | **기본 몸체** (BasicTorso) | 400 | 179 | 5% / 5% | - | - | - | -4.5 | 60 | 100 | - |
-| ![[images/rimtech/DrunkMissileTorso.png\|98]] ![[images/milagro/DrunkMissileTorso.png\|98]] ![[images/neuropa/DrunkMissileTorso.png\|98]] | 림텍 | **미사일 몸체** (MissileTorso) | 650 | 175 | 7% / 2% | 24 / 8 | 5.00 | 120 | -5.0 | 85 | 100 | 대공 가능 |
-| ![[images/rimtech/ForceFieldTorso.png\|98]] ![[images/milagro/ForceFieldTorso.png\|98]] ![[images/neuropa/ForceFieldTorso.png\|98]] | 림텍 | **역장** (ForceField) | 650 | 140 | 5% / 10% | - | 12.00 | - | -4.0 | 60 | 95 | 에너지 방어막 전개(쿨 12초) |
-| ![[images/rimtech/EMPTorso.png\|98]] ![[images/milagro/EMPTorso.png\|98]] ![[images/neuropa/EMPTorso.png\|98]] | 림텍 | **EMP** (E M P) | 700 | 188 | 0% / 8% | 10 / 25 | 12.00 | 39 | -4.0 | 85 | 110 | 주변 EMP 범위 공격 |
-| ![[images/rimtech/ArmorTorso.png\|98]] ![[images/milagro/ArmorTorso.png\|98]] ![[images/neuropa/ArmorTorso.png\|98]] | 림텍 | **장갑** (Armor) | 850 | 358 | 20% / 10% | - | - | - | -5.5 | 60 | 85 | 고체력·고장갑 |
-| ![[images/rimtech/ReconTorso.png\|98]] ![[images/milagro/ReconTorso.png\|98]] ![[images/neuropa/ReconTorso.png\|98]] | 밀애그로 | **탐지** (Recon) | 500 | 163 | 0% / 8% | - | - | - | -3.5 | 100 | 148 | 은폐 탐지, 절단 +10% |
-| ![[images/rimtech/FlakTorso.png\|98]] ![[images/milagro/FlakTorso.png\|98]] ![[images/neuropa/FlakTorso.png\|98]] | 밀애그로 | **대공포** (Flak) | 650 | 175 | 3% / 12% | 62 / 10 | 4.00 | 90 | -4.5 | 75 | 95 | 대공 가능 |
-| ![[images/rimtech/HowitzerTorso.png\|98]] ![[images/milagro/HowitzerTorso.png\|98]] ![[images/neuropa/HowitzerTorso.png\|98]] | 밀애그로 | **곡사포** (Howitzer) | 1200 | 40 | 2% / 7% | 90 / 20 | 20.00 | 500 | -6.5 | 125 | 85 | 초장거리 포격 |
-| ![[images/rimtech/TracerFireTorso.png\|98]] ![[images/milagro/TracerFireTorso.png\|98]] ![[images/neuropa/TracerFireTorso.png\|98]] | 뉴로파 | **추적탄** (TracerFire) | 475 | 146 | 3% / 12% | 10 / 62 | 4.00 | 100 | -4.5 | 125 | 100 | 대공 가능 |
-| ![[images/rimtech/GRPCammoTorso.png\|98]] ![[images/milagro/GRPCammoTorso.png\|98]] ![[images/neuropa/GRPCammoTorso.png\|98]] | 뉴로파 | **은폐장** (AreaCloak) | 650 | 81 | 7% / 2% | - | - | 64(은폐) | -5.0 | 100 | 93 | 주변 아군 은폐(반경 64) |
-| ![[images/rimtech/SelfRepairTorso.png\|98]] ![[images/milagro/SelfRepairTorso.png\|98]] ![[images/neuropa/SelfRepairTorso.png\|98]] | 뉴로파 | **자가 수리** (SelfRepair) | 800 | 188 | 15% / 5% | - | - | - | -6.0 | 60 | 100 | 자가 체력 회복 |
-| ![[images/rimtech/JetPackTorso.png\|98]] | 림텍(언락) | **제트팩** (JetPack) | 900 | 20 | 2% / 2% | - | - | - | -3.5 | 60 | 110 | 비행·지표↔궤도 이동 (바닐라 미보유, unlock_parts 사용 시) |
-| ![[images/milagro/JetPackTorso.png\|98]] | 밀애그로 | **제트팩** (JetPack) | 900 | 20 | 0% / 4% | - | - | - | -3.5 | 60 | 105 | 비행·지표↔궤도 이동 |
-| ![[images/neuropa/JetPackTorso.png\|98]] | 뉴로파 | **제트팩** (JetPack) | 900 | 20 | 4% / 0% | - | - | - | -3.5 | 60 | 120 | 비행·지표↔궤도 이동 |
-| ![[images/hedoth/AlienGenericTorso.png\|98]] | 헤도스 | **외계 몸체** (Alien) | 3900 | 1098 | 23% / 23% | 20 / 20 | 2.00 | 120 | -3.5 | 40 | 105 | 대공 가능 |
+| 이미지 | 세력 | 부품명<br>(영문) | 금액 | 체력 | 방어<br>(K/E) | 공격력<br>(K/E) | 공속<br>(초) | 사거리 | 이동속도 | 무게 | 시야 | 특수 능력 |
+| :---------------------------------------------------------------------------------------------------------------------------------------: | :----: | :-----------------------: | :--: | :--: | :-------: | :-------: | :---: | :----: | :--: | :-: | :-: | :---------------- |
+| ![[images/rimtech/BasicTorso.png\|98]] ![[images/milagro/BasicTorso.png\|98]] ![[images/neuropa/BasicTorso.png\|98]] | 공통 | **기본 몸체**<br>(BasicTorso) | 400 | 179 | 5%<br>5% | - | - | - | -4.5 | 60 | 100 | - |
+| ![[images/rimtech/DrunkMissileTorso.png\|98]] ![[images/milagro/DrunkMissileTorso.png\|98]] ![[images/neuropa/DrunkMissileTorso.png\|98]] | 림텍 | **미사일 몸체**<br>(MissileTorso) | 650 | 175 | 7%<br>2% | 24<br>8 | 5.00 | 120 | -5.0 | 85 | 100 | 대공 가능 |
+| ![[images/rimtech/ForceFieldTorso.png\|98]] ![[images/milagro/ForceFieldTorso.png\|98]] ![[images/neuropa/ForceFieldTorso.png\|98]] | 림텍 | **역장**<br>(ForceField) | 650 | 140 | 5%<br>10% | - | 12.00 | - | -4.0 | 60 | 95 | 에너지 방어막 전개(쿨 12초) |
+| ![[images/rimtech/EMPTorso.png\|98]] ![[images/milagro/EMPTorso.png\|98]] ![[images/neuropa/EMPTorso.png\|98]] | 림텍 | **EMP**<br>(E M P) | 700 | 188 | 0%<br>8% | 10<br>25 | 12.00 | 39 | -4.0 | 85 | 110 | 주변 EMP 범위 공격 |
+| ![[images/rimtech/ArmorTorso.png\|98]] ![[images/milagro/ArmorTorso.png\|98]] ![[images/neuropa/ArmorTorso.png\|98]] | 림텍 | **장갑**<br>(Armor) | 850 | 358 | 20%<br>10% | - | - | - | -5.5 | 60 | 85 | 고체력·고장갑 |
+| ![[images/rimtech/ReconTorso.png\|98]] ![[images/milagro/ReconTorso.png\|98]] ![[images/neuropa/ReconTorso.png\|98]] | 밀애그로 | **탐지**<br>(Recon) | 500 | 163 | 0%<br>8% | - | - | - | -3.5 | 100 | 148 | 은폐 탐지, 절단 +10% |
+| ![[images/rimtech/FlakTorso.png\|98]] ![[images/milagro/FlakTorso.png\|98]] ![[images/neuropa/FlakTorso.png\|98]] | 밀애그로 | **대공포**<br>(Flak) | 650 | 175 | 3%<br>12% | 62<br>10 | 4.00 | 90 | -4.5 | 75 | 95 | 대공 가능 |
+| ![[images/rimtech/HowitzerTorso.png\|98]] ![[images/milagro/HowitzerTorso.png\|98]] ![[images/neuropa/HowitzerTorso.png\|98]] | 밀애그로 | **곡사포**<br>(Howitzer) | 1200 | 40 | 2%<br>7% | 90<br>20 | 20.00 | 500 | -6.5 | 125 | 85 | 초장거리 포격 |
+| ![[images/rimtech/TracerFireTorso.png\|98]] ![[images/milagro/TracerFireTorso.png\|98]] ![[images/neuropa/TracerFireTorso.png\|98]] | 뉴로파 | **추적탄**<br>(TracerFire) | 475 | 146 | 3%<br>12% | 10<br>62 | 4.00 | 100 | -4.5 | 125 | 100 | 대공 가능 |
+| ![[images/rimtech/GRPCammoTorso.png\|98]] ![[images/milagro/GRPCammoTorso.png\|98]] ![[images/neuropa/GRPCammoTorso.png\|98]] | 뉴로파 | **은폐장**<br>(AreaCloak) | 650 | 81 | 7%<br>2% | - | - | 64(은폐) | -5.0 | 100 | 93 | 주변 아군 은폐(반경 64) |
+| ![[images/rimtech/SelfRepairTorso.png\|98]] ![[images/milagro/SelfRepairTorso.png\|98]] ![[images/neuropa/SelfRepairTorso.png\|98]] | 뉴로파 | **자가 수리**<br>(SelfRepair) | 800 | 188 | 15%<br>5% | - | - | - | -6.0 | 60 | 100 | 자가 체력 회복 |
+| ![[images/rimtech/JetPackTorso.png\|98]] | 림텍(잠김) | **제트팩**<br>(JetPack) | 900 | 20 | 2%<br>2% | - | - | - | -3.5 | 60 | 110 | 비행 |
+| ![[images/milagro/JetPackTorso.png\|98]] | 밀애그로 | **제트팩**<br>(JetPack) | 900 | 20 | 0%<br>4% | - | - | - | -3.5 | 60 | 105 | 비행 |
+| ![[images/neuropa/JetPackTorso.png\|98]] | 뉴로파 | **제트팩**<br>(JetPack) | 900 | 20 | 4%<br>0% | - | - | - | -3.5 | 60 | 120 | 비행 |
+| ![[images/hedoth/AlienGenericTorso.png\|98]] | 헤도스 | **외계 몸체**<br>(Alien) | 3900 | 1098 | 23%<br>23% | 20<br>20 | 2.00 | 120 | -3.5 | 40 | 105 | 대공 가능 |
 
 ## 팔 — 근거리 (Melee Arm) (14종)
 
-| 이미지 (림텍 / 밀애그로 / 뉴로파) | 세력 | 부품명 (영문) | 금액 | 체력 | 방어 (K/E) | 공격력 (K/E) | 명중률 | 공속(초) | 이동속도 | 무게 | 특수 능력 |
-| :---------------------------------------------------------------------------------------------------------------------------------: | :--: | :----------------------: | :--: | :--: | :-------: | :-------: | :-: | :---: | :--: | :-: | :----------------- |
-| ![[images/rimtech/BasicHandArm.png\|98]] | 림텍 | **기본 팔** (BasicArm) | 65 | 112 | 7% / 7% | 5 / 5 | 90% | 0.65 | -0.5 | 30 | 기본 팔, 절단 +10% |
-| ![[images/milagro/BasicHandArm.png\|98]] ![[images/neuropa/BasicHandArm.png\|98]] | 밀애그로/뉴로파 | **기본 팔** (BasicArm) | 65 | 112 | 7% / 7% | 5 / 5 | 90% | 0.65 | -0.5 | 30 | 기본 팔 |
-| ![[images/rimtech/EnergyShieldArm.png\|98]] ![[images/milagro/EnergyShieldArm.png\|98]] ![[images/neuropa/EnergyShieldArm.png\|98]] | 림텍 | **파워 실드** (PwrShield) | 150 | 450 | 5% / 25% | 5 / 5 | 80% | 0.75 | -2.5 | 30 | 에너지(E) 방패 |
-| ![[images/rimtech/KatanaSwordArm.png\|98]] ![[images/milagro/KatanaSwordArm.png\|98]] ![[images/neuropa/KatanaSwordArm.png\|98]] | 림텍 | **카타나** (Katana) | 200 | 173 | 20% / 13% | 20 / 5 | 80% | 0.75 | -2.0 | 40 | 물리(K) 근접 공격 |
-| ![[images/rimtech/LaserSwordArm.png\|98]] ![[images/milagro/LaserSwordArm.png\|98]] ![[images/neuropa/LaserSwordArm.png\|98]] | 림텍 | **레이저 검** (LaserSword) | 325 | 224 | 12% / 20% | 5 / 35 | 80% | 0.75 | -1.5 | 40 | 에너지(E) 근접 공격 |
-| ![[images/rimtech/ArmorFistArm.png\|98]] ![[images/milagro/ArmorFistArm.png\|98]] ![[images/neuropa/ArmorFistArm.png\|98]] | 림텍 | **장갑 주먹** (Armorfist) | 375 | 300 | 13% / 20% | 40 / 2 | 90% | 1.00 | -2.0 | 30 | 물리(K) 강타, 절단 +10% |
-| ![[images/rimtech/AxeArm.png\|98]] ![[images/milagro/AxeArm.png\|98]] ![[images/neuropa/AxeArm.png\|98]] | 밀애그로 | **도끼** (Axe) | 200 | 204 | 17% / 25% | 30 / 2 | 80% | 0.75 | -4.0 | 40 | 물리(K) 근접 공격 |
-| ![[images/milagro/BladeFistArm.png\|98]] ![[images/neuropa/BladeFistArm.png\|98]] | 밀애그로 | **칼날 주먹** (BladeFist) | 375 | 300 | 13% / 20% | 40 / 2 | 90% | 1.00 | -2.0 | 30 | 물리(K) 강타, 절단 +10% (뉴로파 동일) |
-| ![[images/rimtech/BladeFistArm.png\|98]] | 림텍(언락) | **칼날 주먹** (BladeFist) | 375 | 300 | 13% / 20% | 37 / 2 | 90% | 1.00 | -2.0 | 30 | 물리(K) 강타, 절단 +10% (바닐라 미보유, unlock_parts 사용 시) |
-| ![[images/rimtech/HammerHandArm.png\|98]] ![[images/milagro/HammerHandArm.png\|98]] ![[images/neuropa/HammerHandArm.png\|98]] | 밀애그로 | **망치** (Hammer) | 700 | 338 | 12% / 20% | 62 / 7 | 70% | 1.00 | -4.0 | 60 | 물리(K) 중타 |
-| ![[images/rimtech/ShieldArm.png\|98]] ![[images/milagro/ShieldArm.png\|98]] ![[images/neuropa/ShieldArm.png\|98]] | 뉴로파 | **키네틱 실드** (K-Shield) | 150 | 450 | 25% / 5% | 5 / 5 | 80% | 0.75 | -3.0 | 30 | 물리(K) 방패 |
-| ![[images/rimtech/ElectroGripArm.png\|98]] ![[images/milagro/ElectroGripArm.png\|98]] ![[images/neuropa/ElectroGripArm.png\|98]] | 뉴로파 | **전기 충격** (ElectroGrip) | 220 | 185 | 20% / 12% | 2 / 25 | 80% | 1.00 | -2.0 | 30 | 에너지(E) 근접 공격 |
-| ![[images/rimtech/PowerFistArm.png\|98]] ![[images/milagro/PowerFistArm.png\|98]] ![[images/neuropa/PowerFistArm.png\|98]] | 뉴로파 | **파워 주먹** (Powerfist) | 375 | 300 | 12% / 20% | 2 / 40 | 90% | 1.00 | -2.0 | 30 | 에너지(E) 강타, 절단 +10% |
-| ![[images/rimtech/RotaryBladeArm.png\|98]] ![[images/milagro/RotaryBladeArm.png\|98]] ![[images/neuropa/RotaryBladeArm.png\|98]] | 뉴로파 | **회전 칼날** (Electroblade) | 500 | 320 | 15% / 3% | 12 / 45 | 90% | 0.75 | -2.5 | 40 | 고속 에너지(E) 절단 |
-| ![[images/hedoth/MultiClawArm.png\|98]] | 헤도스 | **다중 발톱** (MultiClaw) | 1700 | 195 | 20% / 20% | 90 / 90 | 90% | 2.50 | -1.5 | 60 | 최상위 K+E 동시 타격 |
-| ![[images/hedoth/AlienGenericArm.png\|98]] | 헤도스 | **외계 팔** (Alien) | 3900 | 1107 | 23% / 23% | 37 / 30 | - | 1.00 | -1.0 | 20 | 헤도스 기본 팔 |
+| 이미지 | 세력 | 부품명<br>(영문) | 금액 | 체력 | 방어<br>(K/E) | 공격력<br>(K/E) | 명중률 | 공속<br>(초) | 이동속도 | 무게 | 특수 능력 |
+| :---------------------------------------------------------------------------------------------------------------------------------: | :------: | :----------------------: | :--: | :--: | :-------: | :-------: | :-: | :---: | :--: | :-: | :------------------------- |
+| ![[images/rimtech/BasicHandArm.png\|98]] | 림텍 | **기본 팔**<br>(BasicArm) | 65 | 112 | 7%<br>7% | 5<br>5 | 90% | 0.65 | -0.5 | 30 | 기본 팔, 절단 +10% |
+| ![[images/milagro/BasicHandArm.png\|98]] ![[images/neuropa/BasicHandArm.png\|98]] | 밀애그로/뉴로파 | **기본 팔**<br>(BasicArm) | 65 | 112 | 7%<br>7% | 5<br>5 | 90% | 0.65 | -0.5 | 30 | 기본 팔 |
+| ![[images/rimtech/EnergyShieldArm.png\|98]] ![[images/milagro/EnergyShieldArm.png\|98]] ![[images/neuropa/EnergyShieldArm.png\|98]] | 림텍 | **파워 실드**<br>(PwrShield) | 150 | 450 | 5%<br>25% | 5<br>5 | 80% | 0.75 | -2.5 | 30 | 에너지(E) 방패 |
+| ![[images/rimtech/KatanaSwordArm.png\|98]] ![[images/milagro/KatanaSwordArm.png\|98]] ![[images/neuropa/KatanaSwordArm.png\|98]] | 림텍 | **카타나**<br>(Katana) | 200 | 173 | 20%<br>13% | 20<br>5 | 80% | 0.75 | -2.0 | 40 | 물리(K) 근접 공격 |
+| ![[images/rimtech/LaserSwordArm.png\|98]] ![[images/milagro/LaserSwordArm.png\|98]] ![[images/neuropa/LaserSwordArm.png\|98]] | 림텍 | **레이저 검**<br>(LaserSword) | 325 | 224 | 12%<br>20% | 5<br>35 | 80% | 0.75 | -1.5 | 40 | 에너지(E) 근접 공격 |
+| ![[images/rimtech/ArmorFistArm.png\|98]] ![[images/milagro/ArmorFistArm.png\|98]] ![[images/neuropa/ArmorFistArm.png\|98]] | 림텍 | **장갑 주먹**<br>(Armorfist) | 375 | 300 | 13%<br>20% | 40<br>2 | 90% | 1.00 | -2.0 | 30 | 물리(K) 강타, 절단 +10% |
+| ![[images/rimtech/AxeArm.png\|98]] ![[images/milagro/AxeArm.png\|98]] ![[images/neuropa/AxeArm.png\|98]] | 밀애그로 | **도끼**<br>(Axe) | 200 | 204 | 17%<br>25% | 30<br>2 | 80% | 0.75 | -4.0 | 40 | 물리(K) 근접 공격 |
+| ![[images/milagro/BladeFistArm.png\|98]] ![[images/neuropa/BladeFistArm.png\|98]] | 밀애그로 | **칼날 주먹**<br>(BladeFist) | 375 | 300 | 13%<br>20% | 40<br>2 | 90% | 1.00 | -2.0 | 30 | 물리(K) 강타, 절단 +10% (뉴로파 동일) |
+| ![[images/rimtech/BladeFistArm.png\|98]] | 림텍(잠김) | **칼날 주먹**<br>(BladeFist) | 375 | 300 | 13%<br>20% | 37<br>2 | 90% | 1.00 | -2.0 | 30 | 물리(K) 강타, 절단 +10% |
+| ![[images/rimtech/HammerHandArm.png\|98]] ![[images/milagro/HammerHandArm.png\|98]] ![[images/neuropa/HammerHandArm.png\|98]] | 밀애그로 | **망치**<br>(Hammer) | 700 | 338 | 12%<br>20% | 62<br>7 | 70% | 1.00 | -4.0 | 60 | 물리(K) 중타 |
+| ![[images/rimtech/ShieldArm.png\|98]] ![[images/milagro/ShieldArm.png\|98]] ![[images/neuropa/ShieldArm.png\|98]] | 뉴로파 | **키네틱 실드**<br>(K-Shield) | 150 | 450 | 25%<br>5% | 5<br>5 | 80% | 0.75 | -3.0 | 30 | 물리(K) 방패 |
+| ![[images/rimtech/ElectroGripArm.png\|98]] ![[images/milagro/ElectroGripArm.png\|98]] ![[images/neuropa/ElectroGripArm.png\|98]] | 뉴로파 | **전기 충격**<br>(ElectroGrip) | 220 | 185 | 20%<br>12% | 2<br>25 | 80% | 1.00 | -2.0 | 30 | 에너지(E) 근접 공격 |
+| ![[images/rimtech/PowerFistArm.png\|98]] ![[images/milagro/PowerFistArm.png\|98]] ![[images/neuropa/PowerFistArm.png\|98]] | 뉴로파 | **파워 주먹**<br>(Powerfist) | 375 | 300 | 12%<br>20% | 2<br>40 | 90% | 1.00 | -2.0 | 30 | 에너지(E) 강타, 절단 +10% |
+| ![[images/rimtech/RotaryBladeArm.png\|98]] ![[images/milagro/RotaryBladeArm.png\|98]] ![[images/neuropa/RotaryBladeArm.png\|98]] | 뉴로파 | **회전 칼날**<br>(Electroblade) | 500 | 320 | 15%<br>3% | 12<br>45 | 90% | 0.75 | -2.5 | 40 | 고속 에너지(E) 절단 |
+| ![[images/hedoth/MultiClawArm.png\|98]] | 헤도스 | **다중 발톱**<br>(MultiClaw) | 1700 | 195 | 20%<br>20% | 90<br>90 | 90% | 2.50 | -1.5 | 60 | 최상위 K+E 동시 타격 |
+| ![[images/hedoth/AlienGenericArm.png\|98]] | 헤도스 | **외계 팔**<br>(Alien) | 3900 | 1107 | 23%<br>23% | 37<br>30 | - | 1.00 | -1.0 | 20 | 헤도스 기본 팔 |
 
 ## 팔 — 원거리 (Ranged Arm) (8종)
 
-| 이미지 (림텍 / 밀애그로 / 뉴로파) | 세력 | 부품명 (영문) | 금액 | 체력 | 방어 (K/E) | 공격력 (K/E) | 근접 백업 (K/E) | 명중률 | 공속(초) | 사거리 | 이동속도 | 무게 | 시야 | 특수 능력 |
+| 이미지 | 세력 | 부품명<br>(영문) | 금액 | 체력 | 방어<br>(K/E) | 공격력<br>(K/E) | 근접 백업<br>(K/E) | 명중률 | 공속<br>(초) | 사거리 | 이동속도 | 무게 | 시야 | 특수 능력 |
 | :---------------------------------------------------------------------------------------------------------------------------------------: | :--: | :---------------------: | :--: | :-: | :-------: | :-------: | :---------: | :-: | :---: | :-: | :--: | :-: | :--: | :----------------------- |
-| ![[images/rimtech/EnergyBlasterArm.png\|98]] ![[images/milagro/EnergyBlasterArm.png\|98]] ![[images/neuropa/EnergyBlasterArm.png\|98]] | 림텍 | **에너지 건** (EnergyGun) | 385 | 145 | 5% / 12% | 5 / 30 | 5 / 5 | 90% | 3.50 | 100 | -2.0 | 40 | - | 대공 가능 |
-| ![[images/rimtech/LongMissileArm.png\|98]] ![[images/milagro/LongMissileArm.png\|98]] ![[images/neuropa/LongMissileArm.png\|98]] | 림텍 | **미사일 팔** (MissleArm) | 1300 | 145 | 10% / 5% | 70 / 35 | 5 / 5 | 90% | 14.00 | 300 | -3.5 | 50 | - | 장거리 미사일, 대공 가능 |
-| ![[images/rimtech/GattlingGunArm.png\|98]] ![[images/milagro/GattlingGunArm.png\|98]] ![[images/neuropa/GattlingGunArm.png\|98]] | 밀애그로 | **개틀링** (Gattling) | 385 | 145 | 3% / 9% | 31 / 5 | 5 / 5 | 80% | 3.50 | 100 | -3.0 | 40 | - | 대공 가능 |
-| ![[images/rimtech/CarpetBombArm.png\|98]] ![[images/milagro/CarpetBombArm.png\|98]] ![[images/neuropa/CarpetBombArm.png\|98]] | 밀애그로 | **융단 폭격** (Carpetbomb) | 800 | 181 | 5% / 10% | 9 / 1 | 5 / 5 | 90% | 4.50 | 135 | -3.5 | 60 | - | 다탄두 광역 폭격 (발당 K 9 / E 1) |
-| ![[images/rimtech/PlasmaCannonArm.png\|98]] ![[images/milagro/PlasmaCannonArm.png\|98]] ![[images/neuropa/PlasmaCannonArm.png\|98]] | 뉴로파 | **플라스마 건** (PlasmaGun) | 225 | 139 | 7% / 2% | 2 / 20 | 7 / 2 | 90% | 4.00 | 150 | -3.0 | 60 | - | 대공 가능 |
-| ![[images/rimtech/HomingMissilesArm.png\|98]] ![[images/milagro/HomingMissilesArm.png\|98]] ![[images/neuropa/HomingMissilesArm.png\|98]] | 뉴로파 | **유도탄** (Homing) | 370 | 140 | 10% / 5% | 7 / 33 | 5 / 5 | 90% | 4.00 | 170 | -3.0 | 50 | - | 유도·대공 가능 |
-| ![[images/rimtech/SniperLaserArm.png\|98]] ![[images/milagro/SniperLaserArm.png\|98]] ![[images/neuropa/SniperLaserArm.png\|98]] | 뉴로파 | **저격 레이저** (SniperBeam) | 1340 | 125 | 9% / 3% | 30 / 100 | 5 / 5 | 95% | 15.00 | 400 | -2.0 | 60 | +26 | 초장거리 저격, 대공 가능 |
-| ![[images/hedoth/ProtoBlastArm.png\|98]] | 헤도스 | **시험형 대포** (ProtoBlast) | 1700 | 260 | 20% / 20% | 50 / 50 | 30 / 30 | 90% | 5.00 | 130 | -1.5 | 60 | - | 대공 가능 |
+| ![[images/rimtech/EnergyBlasterArm.png\|98]] ![[images/milagro/EnergyBlasterArm.png\|98]] ![[images/neuropa/EnergyBlasterArm.png\|98]] | 림텍 | **에너지 건**<br>(EnergyGun) | 385 | 145 | 5%<br>12% | 5<br>30 | 5<br>5 | 90% | 3.50 | 100 | -2.0 | 40 | - | 대공 가능 |
+| ![[images/rimtech/LongMissileArm.png\|98]] ![[images/milagro/LongMissileArm.png\|98]] ![[images/neuropa/LongMissileArm.png\|98]] | 림텍 | **미사일 팔**<br>(MissleArm) | 1300 | 145 | 10%<br>5% | 70<br>35 | 5<br>5 | 90% | 14.00 | 300 | -3.5 | 50 | - | 장거리 미사일, 대공 가능 |
+| ![[images/rimtech/GattlingGunArm.png\|98]] ![[images/milagro/GattlingGunArm.png\|98]] ![[images/neuropa/GattlingGunArm.png\|98]] | 밀애그로 | **개틀링**<br>(Gattling) | 385 | 145 | 3%<br>9% | 31<br>5 | 5<br>5 | 80% | 3.50 | 100 | -3.0 | 40 | - | 대공 가능 |
+| ![[images/rimtech/CarpetBombArm.png\|98]] ![[images/milagro/CarpetBombArm.png\|98]] ![[images/neuropa/CarpetBombArm.png\|98]] | 밀애그로 | **융단 폭격**<br>(Carpetbomb) | 800 | 181 | 5%<br>10% | 9<br>1 | 5<br>5 | 90% | 4.50 | 135 | -3.5 | 60 | - | 다탄두 광역 폭격 (발당 K 9 / E 1) |
+| ![[images/rimtech/PlasmaCannonArm.png\|98]] ![[images/milagro/PlasmaCannonArm.png\|98]] ![[images/neuropa/PlasmaCannonArm.png\|98]] | 뉴로파 | **플라스마 건**<br>(PlasmaGun) | 225 | 139 | 7%<br>2% | 2<br>20 | 7<br>2 | 90% | 4.00 | 150 | -3.0 | 60 | - | 대공 가능 |
+| ![[images/rimtech/HomingMissilesArm.png\|98]] ![[images/milagro/HomingMissilesArm.png\|98]] ![[images/neuropa/HomingMissilesArm.png\|98]] | 뉴로파 | **유도탄**<br>(Homing) | 370 | 140 | 10%<br>5% | 7<br>33 | 5<br>5 | 90% | 4.00 | 170 | -3.0 | 50 | - | 유도·대공 가능 |
+| ![[images/rimtech/SniperLaserArm.png\|98]] ![[images/milagro/SniperLaserArm.png\|98]] ![[images/neuropa/SniperLaserArm.png\|98]] | 뉴로파 | **저격 레이저**<br>(SniperBeam) | 1340 | 125 | 9%<br>3% | 30<br>100 | 5<br>5 | 95% | 15.00 | 400 | -2.0 | 60 | +26 | 초장거리 저격, 대공 가능 |
+| ![[images/hedoth/ProtoBlastArm.png\|98]] | 헤도스 | **시험형 대포**<br>(ProtoBlast) | 1700 | 260 | 20%<br>20% | 50<br>50 | 30<br>30 | 90% | 5.00 | 130 | -1.5 | 60 | - | 대공 가능 |
 
 ## 다리 (Legs) (16종)
 
-| 이미지 (림텍 / 밀애그로 / 뉴로파) | 세력 | 부품명 (영문) | 금액 | 체력 | 방어 (K/E) | 공격력 (K/E) | 명중률 | 공속(초) | 사거리 | 이동속도 | 무게 | 시야 | 특수 능력 |
-| :------------------------------------------------------------------------------------------------------------------------------------: | :--: | :----------------------: | :--: | :-: | :-------: | :-------: | :-: | :---: | :-----: | :---: | :-: | :--: | :-------------------------------- |
-| ![[images/rimtech/BasicLegs.png\|98]] ![[images/milagro/BasicLegs.png\|98]] ![[images/neuropa/BasicLegs.png\|98]] | 공통 | **기본 다리** (BasicLegs) | 100 | 114 | 2% / 2% | - | - | - | - | +24.0 | 20 | - | 절단 +5% |
+| 이미지 | 세력 | 부품명 <br>(영문) | 금액 | 체력 | 방어 <br>(K/E) | 공격력 <br>(K/E) | 명중률 | 공속<br>(초) | 사거리 | 이동속도 | 무게 | 시야 | 특수 능력 |
+| :------------------------------------------------------------------------------------------------------------------------------------: | :--: | :-----------------------: | :--: | :-: | :----------: | :-----------: | :-: | :-------: | :-----: | :---: | :-: | :-: | :-------------------------------- |
+| ![[images/rimtech/BasicLegs.png\|98]] ![[images/milagro/BasicLegs.png\|98]] ![[images/neuropa/BasicLegs.png\|98]] | 공통 | **기본 다리** <br>(BasicLegs) | 100 | 114 | 2%<br>2% | - | - | - | - | +24.0 | 20 | - | 절단 +5% |
 | ![[images/rimtech/DrunkMissileLegs.png\|98]] ![[images/milagro/DrunkMissileLegs.png\|98]] ![[images/neuropa/DrunkMissileLegs.png\|98]] | 림텍 | **미사일 다리** (MissileLegs) | 225 | 119 | 4% / 1% | 24 / 8 | 45% | 5.00 | 100 | +21.0 | 20 | - | 다리 보조 미사일 |
 | ![[images/rimtech/ReconLegs.png\|98]] ![[images/milagro/ReconLegs.png\|98]] ![[images/neuropa/ReconLegs.png\|98]] | 림텍 | **탐지** (Recon) | 225 | 81 | 5% / 0% | - | - | - | - | +24.5 | 30 | 148 | 은폐 탐지, 절단 +5% |
 | ![[images/rimtech/BlastPulseLegs.png\|98]] ![[images/milagro/BlastPulseLegs.png\|98]] ![[images/neuropa/BlastPulseLegs.png\|98]] | 림텍 | **폭발 펄스** (Blastpulse) | 300 | 114 | 10% / 1% | 20 / 4 | - | 13.00 | 39 | +21.0 | 20 | - | 주변 물리(K) 충격파 |
 | ![[images/rimtech/HTHupgradeLegs.png\|98]] ![[images/milagro/HTHupgradeLegs.png\|98]] ![[images/neuropa/HTHupgradeLegs.png\|98]] | 림텍 | **근접 강화** (HTHupgrade) | 475 | 114 | 3% / 3% | 15 / 15 | - | 1.00 | - | +22.0 | 25 | - | 모든 근접 무기 피해 증가(K+15/E+15), 절단 +5% |
-| ![[images/rimtech/JumpJetLegs.png\|98]] ![[images/milagro/JumpJetLegs.png\|98]] ![[images/neuropa/JumpJetLegs.png\|98]] | 림텍 | **제트부츠** (Jetboots) | 500 | 20 | 2% / 2% | - | - | 2.00 | 100(점프) | +20.0 | 25 | - | 비행·지표↔궤도 이동(점프 쿨 2초) |
+| ![[images/rimtech/JumpJetLegs.png\|98]] ![[images/milagro/JumpJetLegs.png\|98]] ![[images/neuropa/JumpJetLegs.png\|98]] | 림텍 | **제트부츠** (Jetboots) | 500 | 20 | 2% / 2% | - | - | 2.00 | 100(점프) | +20.0 | 25 | - | 비행 (점프 쿨 2초) |
 | ![[images/rimtech/PowerShieldLegs.png\|98]] ![[images/milagro/PowerShieldLegs.png\|98]] ![[images/neuropa/PowerShieldLegs.png\|98]] | 밀애그로 | **파워 실드** (PwrShield) | 200 | 188 | 5% / 20% | - | - | - | - | +19.5 | 35 | - | 에너지(E) 장갑, 절단 +5% |
 | ![[images/rimtech/PowerGunLegs.png\|98]] ![[images/milagro/PowerGunLegs.png\|98]] ![[images/neuropa/PowerGunLegs.png\|98]] | 밀애그로 | **파워 건** (PowerGun) | 230 | 130 | 1% / 7% | 24 / 4 | 80% | 3.75 | 85 | +22.0 | 20 | - | 다리 보조 기관포 |
 | ![[images/rimtech/HighStrengthLegs.png\|98]] ![[images/milagro/HighStrengthLegs.png\|98]] ![[images/neuropa/HighStrengthLegs.png\|98]] | 밀애그로 | **근력** (Strength) | 275 | 188 | 10% / 10% | - | - | - | - | +44.0 | 20 | - | 무게 감속 보정 계수 0.5 (중장비 적재 특화) |
