@@ -130,7 +130,7 @@ msgstr "낮음"
 #: TBD/Menu.tbd:0x11162 TBD/Menu.tbd:0xA4AE TBD/Menu.tbd:0xBFE0
 #: TBD/menumulti.tbd:0x32EA
 msgid "Medium"
-msgstr "중급"
+msgstr "보통"
 
 #. 메인 메뉴 옵션/라벨 (한 줄); 멀티플레이 로비 옵션/텍스트 (한 줄)
 #: TBD/Menu.tbd:0x1116A TBD/menumulti.tbd:0x32F2
@@ -440,7 +440,7 @@ msgstr "고급"
 #. max_bytes: 7 (CP949 5 B)
 #: TBD/Menu.tbd:0xA516 TBD/Menu.tbd:0xC048
 msgid "Easy"
-msgstr "초급"
+msgstr "쉬움"
 
 #. 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄)
 #. max_bytes: 27 (CP949 18 B)
