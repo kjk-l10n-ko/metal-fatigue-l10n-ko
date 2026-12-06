@@ -41,6 +41,43 @@ def zono_hash(text: str) -> int:
     return (zlib.crc32(text.encode("ascii")) ^ 0xFFFFFFFF) & 0xFFFFFFFF
 
 
+# Loader-verified trailer at the end of DATA (see adapters/metal_fatigue.py):
+#   [protected data][128-byte xor block][u32 crc][17 signature dwords][32 zeros]
+# crc = no-final-xor CRC-32 of the protected data. A stale crc makes the file not
+# register at all (no tech tree -> everything buildable, crashes on skirmish/exit).
+def _crc_entry(i: int) -> int:
+    c = i
+    for _ in range(8):
+        c = (c >> 1) ^ 0xEDB88320 if c & 1 else c >> 1
+    return c
+
+
+TRAILER_SIG = struct.pack("<17I", *(_crc_entry(i) for i in range(1, 18)))
+
+
+def _trailer_crc_off(data) -> int | None:
+    n = len(data)
+    if n < 0x80 + 4 + 68 + 32 or bytes(data[n - 32:]) != bytes(32) or bytes(data[n - 100:n - 32]) != TRAILER_SIG:
+        return None
+    return n - 104
+
+
+def fix_trailer_crc(data: bytes) -> bytes:
+    ck = _trailer_crc_off(data)
+    if ck is None:
+        return data
+    out = bytearray(data)
+    struct.pack_into("<I", out, ck, zlib.crc32(bytes(out[:ck - 0x80])) ^ 0xFFFFFFFF)
+    return bytes(out)
+
+
+def trailer_crc_ok(data: bytes) -> bool | None:
+    ck = _trailer_crc_off(data)
+    if ck is None:
+        return None
+    return struct.unpack_from("<I", data, ck)[0] == zlib.crc32(bytes(data[:ck - 0x80])) ^ 0xFFFFFFFF
+
+
 ALIEN_ARM_TARGETS = ("CMultiClawArm", "CProtoBlastArm")
 FT_ARM1 = zono_hash("CSniperLaserArm")
 FT_ARM2 = zono_hash("CLongMissileArm")
@@ -273,7 +310,7 @@ def rebuild(rab: bytes, model: FileModel, new_data: bytes, new_offsets: dict) ->
     out = bytearray(b"RIFF\0\0\0\0TBDF")
     for cid, off, size in model.chunks:
         if cid == b"DATA":
-            payload = new_data
+            payload = fix_trailer_crc(new_data)
             struct.pack_into("<I", out, 4, 0)  # later
             out += b"DATA" + struct.pack("<I", len(payload)) + payload
             if len(payload) & 1:
@@ -382,6 +419,8 @@ def do_check(out: Path) -> int:
             m = FileModel(p)
         except Exception as ex:
             bad.append(f"{e['rel']}: {ex}"); continue
+        if trailer_crc_ok(m.data) is False:
+            bad.append(f"{e['rel']}: trailer CRC stale")
         if len(m.sections) != 3:
             bad.append(f"{e['rel']}: {len(m.sections)} sections"); continue
         src_rows = [[tuple(x) for x in e["src_rows"][i]] for i in range(3)]
