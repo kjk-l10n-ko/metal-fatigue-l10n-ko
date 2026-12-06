@@ -1077,7 +1077,7 @@
  },
  {
   "term": "Electroblade",
-  "ko": "전격 칼날",
+  "ko": "회전 칼날",
   "kind": "part"
  },
  {
@@ -1127,7 +1127,7 @@
  },
  {
   "term": "ElectroGrip",
-  "ko": "전격 집게",
+  "ko": "전기 충격",
   "kind": "part"
  },
  {
@@ -1270,7 +1270,7 @@
  },
  {
   "term": "PhaseCharge",
-  "ko": "위상 차지",
+  "ko": "위상 충전",
   "kind": "part"
  },
  {
@@ -1290,22 +1290,22 @@
  },
  {
   "term": "ReconPole",
-  "ko": "정찰 기둥",
+  "ko": "탐지봉",
   "kind": "part"
  },
  {
   "term": "Recon Pole",
-  "ko": "정찰 기둥",
+  "ko": "탐지봉",
   "kind": "part"
  },
  {
   "term": "ReconSalvo",
-  "ko": "정찰 사격",
+  "ko": "탐지 사격",
   "kind": "part"
  },
  {
   "term": "Recon Pole Salvo",
-  "ko": "정찰 기둥 일제사격",
+  "ko": "탐지봉 일제사격",
   "kind": "part"
  },
  {
@@ -1331,13 +1331,13 @@
  },
  {
   "term": "Steady",
-  "ko": "안정",
+  "ko": "안정화",
   "kind": "part",
   "note": "objinfo 단축명"
  },
  {
   "term": "Steady Legs",
-  "ko": "안정 다리",
+  "ko": "안정화 다리",
   "kind": "part"
  },
  {
@@ -1393,7 +1393,7 @@
  },
  {
   "term": "TracerFire",
-  "ko": "신호탄",
+  "ko": "추적탄",
   "kind": "part"
  },
  {
@@ -1454,7 +1454,7 @@
  },
  {
   "term": "Recon",
-  "ko": "정찰",
+  "ko": "탐지",
   "kind": "part",
   "note": "objinfo 단축명"
  },
@@ -1495,7 +1495,7 @@
  },
  {
   "term": "Recon Enhancer",
-  "ko": "정찰 강화 장치",
+  "ko": "탐지 강화 장치",
   "kind": "concept"
  },
  {

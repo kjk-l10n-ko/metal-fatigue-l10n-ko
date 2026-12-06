@@ -20,8 +20,8 @@
 | 부품 | DefDisc | 방어 디스크 | 19 |
 | 부품 | Defense | 방어 | 19 |
 | 부품 | E M P | EMP | 19 |
-| 부품 | Electroblade | 전격 칼날 | 19 |
-| 부품 | ElectroGrip | 전격 집게 | 19 |
+| 부품 | Electroblade | 회전 칼날 | 19 |
+| 부품 | ElectroGrip | 전기 충격 | 19 |
 | 부품 | EnergyBank | 에너지 저장고 | 19 |
 | 부품 | EnergyGun | 에너지 건 | 19 |
 | 부품 | Flak | 대공포 | 19 |
@@ -45,7 +45,7 @@
 | 부품 | MultiClaw | 다중 발톱 | 19 |
 | 부품 | NeutronBomb | 중성자 폭탄 | 19 |
 | 부품 | OrbitalBomb | 궤도 폭탄 | 19 |
-| 부품 | PhaseCharge | 위상 차지 | 19 |
+| 부품 | PhaseCharge | 위상 충전 | 19 |
 | 부품 | PlasmaGun | 플라스마 건 | 19 |
 | 부품 | PointDef | 포인트 방어 | 19 |
 | 부품 | Powerfist | 파워 주먹 | 19 |
@@ -53,17 +53,17 @@
 | 부품 | ProtoBlast | 시험형 대포 | 19 |
 | 부품 | PwrPulse | 파워 펄스 | 19 |
 | 부품 | PwrShield | 파워 실드 | 19 |
-| 부품 | Recon | 정찰 | 19 |
-| 부품 | ReconPole | 정찰 기둥 | 19 |
-| 부품 | ReconSalvo | 정찰 사격 | 19 |
+| 부품 | Recon | 탐지 | 19 |
+| 부품 | ReconPole | 탐지봉 | 19 |
+| 부품 | ReconSalvo | 탐지 사격 | 19 |
 | 부품 | SelfRepair | 자가 수리 | 19 |
 | 부품 | SniperBeam | 저격 레이저 | 19 |
 | 부품 | Sonar | 소나 | 19 |
 | 부품 | Speed | 속도 | 19 |
-| 부품 | Steady | 안정 | 19 |
+| 부품 | Steady | 안정화 | 19 |
 | 부품 | Strength | 근력 | 19 |
 | 부품 | Tectonic | 지각 어뢰 | 19 |
-| 부품 | TracerFire | 신호탄 | 19 |
+| 부품 | TracerFire | 추적탄 | 19 |
 | 차량/유닛 | Alien | 외계 | 19 |
 | 차량/유닛 | Artillery | 이동식 포병 | 19 |
 | 차량/유닛 | Bomber | 폭격기 | 19 |

@@ -75,11 +75,8 @@ msgstr "{c120} 합계 {c158} %d{c207}%d"
 #. literal % is written %%
 #: TBD/Menu.tbd:0xD18E
 #, python-format
-msgid ""
-"{p078}{c337} Maximum Vehicle Level is %d{p148}{c337} Maximum Structure Level"
-" is %d{p324}{c029} Maximum Crew Level is %d"
-msgstr ""
-"{p078}{c337} 최대 차량 등급 %d{p148}{c337} 최대 구조물 등급 %d{p324}{c029} 최대 승무원 등급 %d"
+msgid "{p078}{c337} Maximum Vehicle Level is %d{p148}{c337} Maximum Structure Level is %d{p324}{c029} Maximum Crew Level is %d"
+msgstr "{p078}{c337} 최대 차량 등급 %d{p148}{c337} 최대 구조물 등급 %d{p324}{c029} 최대 승무원 등급 %d"
 
 #. 메인 메뉴 옵션/라벨 (한 줄)
 #: TBD/Menu.tbd:0xD1FA
@@ -127,8 +124,7 @@ msgstr "낮음"
 
 #. 메인 메뉴 옵션/라벨 (한 줄); 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄); 멀티플레이 로비 옵션/텍스트 (한 줄)
 #. max_bytes: 10 (CP949 7 B)
-#: TBD/Menu.tbd:0x11162 TBD/Menu.tbd:0xA4AE TBD/Menu.tbd:0xBFE0
-#: TBD/menumulti.tbd:0x32EA
+#: TBD/Menu.tbd:0x11162 TBD/Menu.tbd:0xA4AE TBD/Menu.tbd:0xBFE0 TBD/menumulti.tbd:0x32EA
 msgid "Medium"
 msgstr "보통"
 
@@ -185,8 +181,7 @@ msgstr "전체"
 #. 메인 메뉴 옵션/라벨 (한 줄); 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄); 인게임 일시정지 메뉴 라벨 (고정 슬롯); 멀티플레이
 #. 로비 옵션/텍스트 (한 줄); 멀티플레이 로비 버튼/라벨 (고정 슬롯, 한 줄)
 #. max_bytes: 10 (CP949 7 B)
-#: TBD/Menu.tbd:0x10998 TBD/Menu.tbd:0x111C8 TBD/ingamemenu.tbd:0x15DA
-#: TBD/menumulti.tbd:0x2B2E TBD/menumulti.tbd:0x337C
+#: TBD/Menu.tbd:0x10998 TBD/Menu.tbd:0x111C8 TBD/ingamemenu.tbd:0x15DA TBD/menumulti.tbd:0x2B2E TBD/menumulti.tbd:0x337C
 msgid "Allies"
 msgstr "동맹"
 
@@ -333,18 +328,14 @@ msgstr "스크롤 속도"
 #. 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄); 인게임 일시정지 메뉴 라벨 (고정 슬롯); 멀티플레이 로비 버튼/라벨 (고정 슬롯, 한
 #. 줄); 저장/불러오기 메뉴 라벨 (고정 슬롯)
 #. max_bytes: 4 (CP949 3 B)
-#: TBD/Menu.tbd:0x7EC4 TBD/Menu.tbd:0xEC34 TBD/ingamemenu.tbd:0x091C
-#: TBD/menumulti.tbd:0x0EEA TBD/misc.tbd:0x2F520
+#: TBD/Menu.tbd:0x7EC4 TBD/Menu.tbd:0xEC34 TBD/ingamemenu.tbd:0x091C TBD/menumulti.tbd:0x0EEA TBD/misc.tbd:0x2F520
 msgid "OK"
 msgstr "예"
 
 #. 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄); 인게임 일시정지 메뉴 라벨 (고정 슬롯); 멀티플레이 로비 버튼/라벨 (고정 슬롯, 한
 #. 줄); 저장/불러오기 메뉴 라벨 (고정 슬롯)
 #. max_bytes: 10 (CP949 7 B)
-#: TBD/Menu.tbd:0x11BD0 TBD/Menu.tbd:0x1207A TBD/Menu.tbd:0x12776
-#: TBD/Menu.tbd:0x7F28 TBD/Menu.tbd:0xA3E0 TBD/Menu.tbd:0xEC98
-#: TBD/Menu.tbd:0xFB1E TBD/ingamemenu.tbd:0x0980 TBD/menumulti.tbd:0x0F4E
-#: TBD/menumulti.tbd:0x1D16 TBD/misc.tbd:0x2F584 TBD/misc.tbd:0x2FEC8
+#: TBD/Menu.tbd:0x11BD0 TBD/Menu.tbd:0x1207A TBD/Menu.tbd:0x12776 TBD/Menu.tbd:0x7F28 TBD/Menu.tbd:0xA3E0 TBD/Menu.tbd:0xEC98 TBD/Menu.tbd:0xFB1E TBD/ingamemenu.tbd:0x0980 TBD/menumulti.tbd:0x0F4E TBD/menumulti.tbd:0x1D16 TBD/misc.tbd:0x2F584 TBD/misc.tbd:0x2FEC8
 msgid "Cancel"
 msgstr "취소"
 
@@ -398,29 +389,25 @@ msgstr "기록 항목"
 
 #. 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄); 인게임 일시정지 메뉴 라벨 (고정 슬롯); 저장/불러오기 메뉴 라벨 (고정 슬롯)
 #. max_bytes: 7 (CP949 5 B)
-#: TBD/Menu.tbd:0x90B6 TBD/Menu.tbd:0xBD2A TBD/Menu.tbd:0xCB02
-#: TBD/ingamemenu.tbd:0x0EE0 TBD/misc.tbd:0x2FF96
+#: TBD/Menu.tbd:0x90B6 TBD/Menu.tbd:0xBD2A TBD/Menu.tbd:0xCB02 TBD/ingamemenu.tbd:0x0EE0 TBD/misc.tbd:0x2FF96
 msgid "Save"
 msgstr "저장"
 
 #. 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄); 인게임 일시정지 메뉴 라벨 (고정 슬롯); 저장/불러오기 메뉴 라벨 (고정 슬롯)
 #. max_bytes: 7 (CP949 5 B)
-#: TBD/Menu.tbd:0x911C TBD/Menu.tbd:0xBD90 TBD/Menu.tbd:0xCA9C
-#: TBD/ingamemenu.tbd:0x0E7A TBD/misc.tbd:0x2FF30
+#: TBD/Menu.tbd:0x911C TBD/Menu.tbd:0xBD90 TBD/Menu.tbd:0xCA9C TBD/ingamemenu.tbd:0x0E7A TBD/misc.tbd:0x2FF30
 msgid "Load"
 msgstr "로드"
 
 #. 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄)
 #. max_bytes: 10 (CP949 7 B)
-#: TBD/Menu.tbd:0x9182 TBD/Menu.tbd:0xBDF6 TBD/Menu.tbd:0xCB68
-#: TBD/Menu.tbd:0xDC8A
+#: TBD/Menu.tbd:0x9182 TBD/Menu.tbd:0xBDF6 TBD/Menu.tbd:0xCB68 TBD/Menu.tbd:0xDC8A
 msgid "Return"
 msgstr "뒤로"
 
 #. 메인 메뉴 버튼/라벨 (고정 슬롯, 한 줄); 인게임 일시정지 메뉴 라벨 (고정 슬롯)
 #. max_bytes: 13 (CP949 9 B)
-#: TBD/Menu.tbd:0x91EA TBD/Menu.tbd:0xBE5E TBD/Menu.tbd:0xCBD0
-#: TBD/ingamemenu.tbd:0x10F4 TBD/ingamemenu.tbd:0x18E2
+#: TBD/Menu.tbd:0x91EA TBD/Menu.tbd:0xBE5E TBD/Menu.tbd:0xCBD0 TBD/ingamemenu.tbd:0x10F4 TBD/ingamemenu.tbd:0x18E2
 msgid "Continue"
 msgstr "계속"
 
@@ -731,46 +718,7 @@ msgstr "잠시 기다려 주십시오."
 
 #. 멀티플레이 로비 옵션/텍스트 (한 줄); 시스템/멀티플레이 메시지 (자동 줄바꿈 텍스트 상자); 멀티플레이/스커미시 목표 (여러
 #. 미션/파일); 멀티플레이 목표/메시지 (여러 미션/파일)
-#: TBD/M2_01/MissionInfo.tbd:0x014C TBD/M2_01/MultiInfo.tbd:0x014C
-#: TBD/M2_01/gobjects.tbd:0x0DD4 TBD/M2_03/MissionInfo.tbd:0x0180
-#: TBD/M2_03/MultiInfo.tbd:0x0180 TBD/M2_03/gobjects.tbd:0x0E7C
-#: TBD/M2_04/MissionInfo.tbd:0x01B0 TBD/M2_04/MultiInfo.tbd:0x01B0
-#: TBD/M2_04/gobjects.tbd:0x0F78 TBD/M2_05/MissionInfo.tbd:0x01BA
-#: TBD/M2_05/MultiInfo.tbd:0x01BA TBD/M2_05/gobjects.tbd:0x124A
-#: TBD/M2_06/MissionInfo.tbd:0x01BC TBD/M2_06/MultiInfo.tbd:0x01BC
-#: TBD/M2_06/gobjects.tbd:0x0EDC TBD/M2_07/MissionInfo.tbd:0x01FE
-#: TBD/M2_07/MultiInfo.tbd:0x01FE TBD/M2_07/gobjects.tbd:0x0EDA
-#: TBD/M3_08/MissionInfo.tbd:0x019E TBD/M3_08/MultiInfo.tbd:0x019E
-#: TBD/M3_08/gobjects.tbd:0x17A2 TBD/M3_09/MissionInfo.tbd:0x0182
-#: TBD/M3_09/MultiInfo.tbd:0x0182 TBD/M3_09/gobjects.tbd:0x12DE
-#: TBD/M4_10/MissionInfo.tbd:0x017C TBD/M4_10/MultiInfo.tbd:0x017C
-#: TBD/M4_10/gobjects.tbd:0x1BC8 TBD/M4_11/MissionInfo.tbd:0x020A
-#: TBD/M4_11/MultiInfo.tbd:0x020A TBD/M4_11/gobjects.tbd:0x196A
-#: TBD/M4_12/MissionInfo.tbd:0x0272 TBD/M4_12/MultiInfo.tbd:0x0272
-#: TBD/M4_12/gobjects.tbd:0x1D2E TBD/M4_14/MissionInfo.tbd:0x0176
-#: TBD/M4_14/MultiInfo.tbd:0x0176 TBD/M4_14/gobjects.tbd:0x18C6
-#: TBD/M4_15/MissionInfo.tbd:0x02A4 TBD/M4_15/MultiInfo.tbd:0x02A4
-#: TBD/M4_15/gobjects.tbd:0x1E7C TBD/M4_16/MissionInfo.tbd:0x015C
-#: TBD/M4_16/MultiInfo.tbd:0x015C TBD/M4_16/gobjects.tbd:0x18F8
-#: TBD/M5_17/MissionInfo.tbd:0x019C TBD/M5_17/MultiInfo.tbd:0x019C
-#: TBD/M5_17/gobjects.tbd:0x2060 TBD/M5_18/MissionInfo.tbd:0x01EC
-#: TBD/M5_18/MultiInfo.tbd:0x01EC TBD/M5_18/gobjects.tbd:0x1DF4
-#: TBD/M6_19/MissionInfo.tbd:0x0270 TBD/M6_19/gobjects.tbd:0x22F0
-#: TBD/M6_20/MissionInfo.tbd:0x023E TBD/M6_20/MultiInfo.tbd:0x023E
-#: TBD/M6_20/gobjects.tbd:0x22BA TBD/M6_21/MissionInfo.tbd:0x020C
-#: TBD/M6_21/MultiInfo.tbd:0x020C TBD/M6_21/gobjects.tbd:0x20C0
-#: TBD/M8_22/MissionInfo.tbd:0x022E TBD/M8_22/MultiInfo.tbd:0x022E
-#: TBD/M8_22/gobjects.tbd:0x3052 TBD/M8_24/MissionInfo.tbd:0x01DE
-#: TBD/M8_24/MultiInfo.tbd:0x01DE TBD/M8_24/gobjects.tbd:0x2CD6
-#: TBD/M8_25/MissionInfo.tbd:0x01B8 TBD/M8_25/MultiInfo.tbd:0x01B8
-#: TBD/M8_25/gobjects.tbd:0x2B78 TBD/M8_26/MissionInfo.tbd:0x01F0
-#: TBD/M8_26/MultiInfo.tbd:0x01F0 TBD/M8_26/gobjects.tbd:0x3EF8
-#: TBD/M8_27/MissionInfo.tbd:0x010C TBD/M8_27/MultiInfo.tbd:0x010C
-#: TBD/M8_27/gobjects.tbd:0x2C74 TBD/M8_29/MissionInfo.tbd:0x0118
-#: TBD/M8_29/MultiInfo.tbd:0x0118 TBD/M8_29/gobjects.tbd:0x2D14
-#: TBD/M8_30/MissionInfo.tbd:0x0168 TBD/M8_30/MultiInfo.tbd:0x0168
-#: TBD/M8_30/gobjects.tbd:0x2930 TBD/menumulti.tbd:0x334C
-#: TBD/strings.tbd:0x06F6
+#: TBD/M2_01/MissionInfo.tbd:0x014C TBD/M2_01/MultiInfo.tbd:0x014C TBD/M2_01/gobjects.tbd:0x0DD4 TBD/M2_03/MissionInfo.tbd:0x0180 TBD/M2_03/MultiInfo.tbd:0x0180 TBD/M2_03/gobjects.tbd:0x0E7C TBD/M2_04/MissionInfo.tbd:0x01B0 TBD/M2_04/MultiInfo.tbd:0x01B0 TBD/M2_04/gobjects.tbd:0x0F78 TBD/M2_05/MissionInfo.tbd:0x01BA TBD/M2_05/MultiInfo.tbd:0x01BA TBD/M2_05/gobjects.tbd:0x124A TBD/M2_06/MissionInfo.tbd:0x01BC TBD/M2_06/MultiInfo.tbd:0x01BC TBD/M2_06/gobjects.tbd:0x0EDC TBD/M2_07/MissionInfo.tbd:0x01FE TBD/M2_07/MultiInfo.tbd:0x01FE TBD/M2_07/gobjects.tbd:0x0EDA TBD/M3_08/MissionInfo.tbd:0x019E TBD/M3_08/MultiInfo.tbd:0x019E TBD/M3_08/gobjects.tbd:0x17A2 TBD/M3_09/MissionInfo.tbd:0x0182 TBD/M3_09/MultiInfo.tbd:0x0182 TBD/M3_09/gobjects.tbd:0x12DE TBD/M4_10/MissionInfo.tbd:0x017C TBD/M4_10/MultiInfo.tbd:0x017C TBD/M4_10/gobjects.tbd:0x1BC8 TBD/M4_11/MissionInfo.tbd:0x020A TBD/M4_11/MultiInfo.tbd:0x020A TBD/M4_11/gobjects.tbd:0x196A TBD/M4_12/MissionInfo.tbd:0x0272 TBD/M4_12/MultiInfo.tbd:0x0272 TBD/M4_12/gobjects.tbd:0x1D2E TBD/M4_14/MissionInfo.tbd:0x0176 TBD/M4_14/MultiInfo.tbd:0x0176 TBD/M4_14/gobjects.tbd:0x18C6 TBD/M4_15/MissionInfo.tbd:0x02A4 TBD/M4_15/MultiInfo.tbd:0x02A4 TBD/M4_15/gobjects.tbd:0x1E7C TBD/M4_16/MissionInfo.tbd:0x015C TBD/M4_16/MultiInfo.tbd:0x015C TBD/M4_16/gobjects.tbd:0x18F8 TBD/M5_17/MissionInfo.tbd:0x019C TBD/M5_17/MultiInfo.tbd:0x019C TBD/M5_17/gobjects.tbd:0x2060 TBD/M5_18/MissionInfo.tbd:0x01EC TBD/M5_18/MultiInfo.tbd:0x01EC TBD/M5_18/gobjects.tbd:0x1DF4 TBD/M6_19/MissionInfo.tbd:0x0270 TBD/M6_19/gobjects.tbd:0x22F0 TBD/M6_20/MissionInfo.tbd:0x023E TBD/M6_20/MultiInfo.tbd:0x023E TBD/M6_20/gobjects.tbd:0x22BA TBD/M6_21/MissionInfo.tbd:0x020C TBD/M6_21/MultiInfo.tbd:0x020C TBD/M6_21/gobjects.tbd:0x20C0 TBD/M8_22/MissionInfo.tbd:0x022E TBD/M8_22/MultiInfo.tbd:0x022E TBD/M8_22/gobjects.tbd:0x3052 TBD/M8_24/MissionInfo.tbd:0x01DE TBD/M8_24/MultiInfo.tbd:0x01DE TBD/M8_24/gobjects.tbd:0x2CD6 TBD/M8_25/MissionInfo.tbd:0x01B8 TBD/M8_25/MultiInfo.tbd:0x01B8 TBD/M8_25/gobjects.tbd:0x2B78 TBD/M8_26/MissionInfo.tbd:0x01F0 TBD/M8_26/MultiInfo.tbd:0x01F0 TBD/M8_26/gobjects.tbd:0x3EF8 TBD/M8_27/MissionInfo.tbd:0x010C TBD/M8_27/MultiInfo.tbd:0x010C TBD/M8_27/gobjects.tbd:0x2C74 TBD/M8_29/MissionInfo.tbd:0x0118 TBD/M8_29/MultiInfo.tbd:0x0118 TBD/M8_29/gobjects.tbd:0x2D14 TBD/M8_30/MissionInfo.tbd:0x0168 TBD/M8_30/MultiInfo.tbd:0x0168 TBD/M8_30/gobjects.tbd:0x2930 TBD/menumulti.tbd:0x334C TBD/strings.tbd:0x06F6
 msgid "Standard Elimination"
 msgstr "표준 소멸전"
 
@@ -823,8 +771,7 @@ msgstr "격납고"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄); 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
-#: MFatigue.exe:0xE0F08 TBD/objinfo.tbd:0x3E70 TBD/objinfo.tbd:0x41AA
-#: TBD/objinfo.tbd:0x44E4
+#: MFatigue.exe:0xE0F08 TBD/objinfo.tbd:0x3E70 TBD/objinfo.tbd:0x41AA TBD/objinfo.tbd:0x44E4
 msgid "Alien"
 msgstr "외계"
 
@@ -964,7 +911,7 @@ msgstr "EMP"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xB2C6
 msgid "ElectroGrip"
-msgstr "전격 집게"
+msgstr "전기 충격"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1066,13 +1013,13 @@ msgstr "곡사포"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x11064
 msgid "ReconPole"
-msgstr "정찰 기둥"
+msgstr "탐지봉"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x116D8
 msgid "ReconSalvo"
-msgstr "정찰 사격"
+msgstr "탐지 사격"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1192,7 +1139,7 @@ msgstr "전초기지"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x17AFE
 msgid "PhaseCharge"
-msgstr "위상 차지"
+msgstr "위상 충전"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1252,7 +1199,7 @@ msgstr "플랫폼"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1AB80 TBD/objinfo.tbd:0x1AEBA TBD/objinfo.tbd:0x1B1F4
 msgid "Recon"
-msgstr "정찰"
+msgstr "탐지"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1282,7 +1229,7 @@ msgstr "봇 부품"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1C894
 msgid "Electroblade"
-msgstr "전격 칼날"
+msgstr "회전 칼날"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1318,7 +1265,7 @@ msgstr "소나"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1E27A
 msgid "Steady"
-msgstr "안정"
+msgstr "안정화"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1336,7 +1283,7 @@ msgstr "지각 어뢰"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1F5D4
 msgid "TracerFire"
-msgstr "신호탄"
+msgstr "추적탄"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -1896,8 +1843,7 @@ msgid "Reading is fun!"
 msgstr "독서는 즐거운 법!"
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_01); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_01)
-#: TBD/M2_01/MissionInfo.tbd:0x0000 TBD/M2_01/MultiInfo.tbd:0x0000
-#: TBD/M2_01/gobjects.tbd:0x0C88
+#: TBD/M2_01/MissionInfo.tbd:0x0000 TBD/M2_01/MultiInfo.tbd:0x0000 TBD/M2_01/gobjects.tbd:0x0C88
 msgid ""
 "SEA OF SERENITY\n"
 "A small battlefield with limited surface resources.  Metajoule acquisition should be focused underground and in orbit using solar panels.\n"
@@ -1910,8 +1856,7 @@ msgstr ""
 "다리우스 IV에 위치한 유명한 전장. 전설적인 림텍의 이카루스 앤젤러스가 숙련된 이스턴 선 테러 조직의 돌격 핵심 부대를 섬멸한 곳이다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_02); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_02)
-#: TBD/M2_02/MissionInfo.tbd:0x0000 TBD/M2_02/MultiInfo.tbd:0x0000
-#: TBD/M2_02/gobjects.tbd:0x0E80
+#: TBD/M2_02/MissionInfo.tbd:0x0000 TBD/M2_02/MultiInfo.tbd:0x0000 TBD/M2_02/gobjects.tbd:0x0E80
 msgid ""
 "NORTH BANK\n"
 "An alien construction Enhancer lies between the two players.\n"
@@ -1926,47 +1871,27 @@ msgstr ""
 #. 멀티플레이/스커미시 목표 (한 줄) (M2_02); 멀티플레이 목표/메시지 (M2_02); 멀티플레이/스커미시 목표 (한 줄)
 #. (M8_23); 멀티플레이 목표/메시지 (M8_23); 멀티플레이/스커미시 목표 (한 줄) (M8_28); 멀티플레이 목표/메시지
 #. (M8_28)
-#: TBD/M2_02/MissionInfo.tbd:0x00D0 TBD/M2_02/MultiInfo.tbd:0x00D0
-#: TBD/M2_02/gobjects.tbd:0x0F50 TBD/M8_23/MissionInfo.tbd:0x022C
-#: TBD/M8_23/MultiInfo.tbd:0x022C TBD/M8_23/gobjects.tbd:0x2D8C
-#: TBD/M8_28/MissionInfo.tbd:0x01D0 TBD/M8_28/MultiInfo.tbd:0x01D0
-#: TBD/M8_28/gobjects.tbd:0x30BC
+#: TBD/M2_02/MissionInfo.tbd:0x00D0 TBD/M2_02/MultiInfo.tbd:0x00D0 TBD/M2_02/gobjects.tbd:0x0F50 TBD/M8_23/MissionInfo.tbd:0x022C TBD/M8_23/MultiInfo.tbd:0x022C TBD/M8_23/gobjects.tbd:0x2D8C TBD/M8_28/MissionInfo.tbd:0x01D0 TBD/M8_28/MultiInfo.tbd:0x01D0 TBD/M8_28/gobjects.tbd:0x30BC
 msgid "Capture and hold the Alien Enhancer for 15 minutes."
 msgstr "외계 강화 장치를 점령하고 15분간 유지"
 
 #. 멀티플레이/스커미시 목표 (여러 미션/파일); 멀티플레이 목표/메시지 (여러 미션/파일)
-#: TBD/M2_02/MissionInfo.tbd:0x010A TBD/M2_02/MultiInfo.tbd:0x010A
-#: TBD/M2_02/gobjects.tbd:0x0F8A TBD/M4_13/MissionInfo.tbd:0x01BE
-#: TBD/M4_13/MultiInfo.tbd:0x01BE TBD/M4_13/gobjects.tbd:0x207A
-#: TBD/M8_23/MissionInfo.tbd:0x0266 TBD/M8_23/MultiInfo.tbd:0x0266
-#: TBD/M8_23/gobjects.tbd:0x2DC6 TBD/M8_28/MissionInfo.tbd:0x020A
-#: TBD/M8_28/MultiInfo.tbd:0x020A TBD/M8_28/gobjects.tbd:0x30F6
+#: TBD/M2_02/MissionInfo.tbd:0x010A TBD/M2_02/MultiInfo.tbd:0x010A TBD/M2_02/gobjects.tbd:0x0F8A TBD/M4_13/MissionInfo.tbd:0x01BE TBD/M4_13/MultiInfo.tbd:0x01BE TBD/M4_13/gobjects.tbd:0x207A TBD/M8_23/MissionInfo.tbd:0x0266 TBD/M8_23/MultiInfo.tbd:0x0266 TBD/M8_23/gobjects.tbd:0x2DC6 TBD/M8_28/MissionInfo.tbd:0x020A TBD/M8_28/MultiInfo.tbd:0x020A TBD/M8_28/gobjects.tbd:0x30F6
 msgid "OVERSEER: Enhancer Captured. Well done, commander."
 msgstr "오버시어: 강화 장치 점령. 잘하셨습니다, 사령관."
 
 #. 멀티플레이/스커미시 목표 (여러 미션/파일); 멀티플레이 목표/메시지 (여러 미션/파일)
-#: TBD/M2_02/MissionInfo.tbd:0x013E TBD/M2_02/MultiInfo.tbd:0x013E
-#: TBD/M2_02/gobjects.tbd:0x0FBE TBD/M4_13/MissionInfo.tbd:0x01F2
-#: TBD/M4_13/MultiInfo.tbd:0x01F2 TBD/M4_13/gobjects.tbd:0x20AE
-#: TBD/M8_23/MissionInfo.tbd:0x029A TBD/M8_23/MultiInfo.tbd:0x029A
-#: TBD/M8_23/gobjects.tbd:0x2DFA TBD/M8_28/MissionInfo.tbd:0x023E
-#: TBD/M8_28/MultiInfo.tbd:0x023E TBD/M8_28/gobjects.tbd:0x312A
+#: TBD/M2_02/MissionInfo.tbd:0x013E TBD/M2_02/MultiInfo.tbd:0x013E TBD/M2_02/gobjects.tbd:0x0FBE TBD/M4_13/MissionInfo.tbd:0x01F2 TBD/M4_13/MultiInfo.tbd:0x01F2 TBD/M4_13/gobjects.tbd:0x20AE TBD/M8_23/MissionInfo.tbd:0x029A TBD/M8_23/MultiInfo.tbd:0x029A TBD/M8_23/gobjects.tbd:0x2DFA TBD/M8_28/MissionInfo.tbd:0x023E TBD/M8_28/MultiInfo.tbd:0x023E TBD/M8_28/gobjects.tbd:0x312A
 msgid "Capture the Enhancer"
 msgstr "강화 장치 점령"
 
 #. 미션 성공/실패 결과 메시지 (여러 미션/파일); 멀티플레이 목표/메시지 (여러 미션/파일)
-#: TBD/M2_02/MissionInfo.tbd:0x0168 TBD/M2_02/MultiInfo.tbd:0x0168
-#: TBD/M2_02/gobjects.tbd:0x0FE8 TBD/M4_13/MissionInfo.tbd:0x021C
-#: TBD/M4_13/MultiInfo.tbd:0x021C TBD/M4_13/gobjects.tbd:0x20D8
-#: TBD/M8_23/MissionInfo.tbd:0x02C4 TBD/M8_23/MultiInfo.tbd:0x02C4
-#: TBD/M8_23/gobjects.tbd:0x2E24 TBD/M8_28/MissionInfo.tbd:0x0268
-#: TBD/M8_28/MultiInfo.tbd:0x0268 TBD/M8_28/gobjects.tbd:0x3154
+#: TBD/M2_02/MissionInfo.tbd:0x0168 TBD/M2_02/MultiInfo.tbd:0x0168 TBD/M2_02/gobjects.tbd:0x0FE8 TBD/M4_13/MissionInfo.tbd:0x021C TBD/M4_13/MultiInfo.tbd:0x021C TBD/M4_13/gobjects.tbd:0x20D8 TBD/M8_23/MissionInfo.tbd:0x02C4 TBD/M8_23/MultiInfo.tbd:0x02C4 TBD/M8_23/gobjects.tbd:0x2E24 TBD/M8_28/MissionInfo.tbd:0x0268 TBD/M8_28/MultiInfo.tbd:0x0268 TBD/M8_28/gobjects.tbd:0x3154
 msgid "Hedoth Enhancer Captured By Opponent - MISSION FAILED"
 msgstr "헤도스 강화 장치 피탈 - 임무 실패"
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_03); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_03)
-#: TBD/M2_03/MissionInfo.tbd:0x0000 TBD/M2_03/MultiInfo.tbd:0x0000
-#: TBD/M2_03/gobjects.tbd:0x0CFC
+#: TBD/M2_03/MissionInfo.tbd:0x0000 TBD/M2_03/MultiInfo.tbd:0x0000 TBD/M2_03/gobjects.tbd:0x0CFC
 msgid ""
 "CITY OF THE GODS\n"
 "Small Hedoth city with numerous resources found above and below the surface.  Underground travel is limited due to Hedoth subway system surrounded by undrillable rock and metal.\n"
@@ -1979,8 +1904,7 @@ msgstr ""
 "헤도스 프라임 북서쪽 구역에 있는 헤도스 도시로, 여기서 림텍의 젊은 리어든 상병이 브릭 콥이 이끄는 두 개의 노련한 밀애그로 군대를 상대로 병력을 이끌어 승리했다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_04); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_04)
-#: TBD/M2_04/MissionInfo.tbd:0x0000 TBD/M2_04/MultiInfo.tbd:0x0000
-#: TBD/M2_04/gobjects.tbd:0x0DC8
+#: TBD/M2_04/MissionInfo.tbd:0x0000 TBD/M2_04/MultiInfo.tbd:0x0000 TBD/M2_04/gobjects.tbd:0x0DC8
 msgid ""
 "GATES OF STEEL\n"
 "Hedoth city with a large wall structure separating the two combatants leaving only 3 narrow paths to each other's base.  There are ample resources above and below the surface of the city as well as plenty of building area in orbit.\n"
@@ -1993,8 +1917,7 @@ msgstr ""
 "바사 콥이 이끄는 밀애그로 사단이 유리한 위치를 점하고 림텍 병력의 파도를 22시간 내리 막아내다가 증원군이 도착했던 헤도스 II의 전장."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_05); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_05)
-#: TBD/M2_05/MissionInfo.tbd:0x0000 TBD/M2_05/MultiInfo.tbd:0x0000
-#: TBD/M2_05/gobjects.tbd:0x1090
+#: TBD/M2_05/MissionInfo.tbd:0x0000 TBD/M2_05/MultiInfo.tbd:0x0000 TBD/M2_05/gobjects.tbd:0x1090
 msgid ""
 "LEE'S CHASM\n"
 "Battlefield separated by a large chasm in the center.  All land units must pass through this large chasm to reach the opponent's base which makes artillery a very effective weapon when positioned around the ridges.\n"
@@ -2007,8 +1930,7 @@ msgstr ""
 "2125년 리 사령관이 열세인 사회주의군에 패한 유명한 전장.  리가 이끄는 림텍군은 말라붙은 하천 바닥 한가운데를 지나다 대규모 포격을 받았다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_06); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_06)
-#: TBD/M2_06/MissionInfo.tbd:0x0000 TBD/M2_06/MultiInfo.tbd:0x0000
-#: TBD/M2_06/gobjects.tbd:0x0D20
+#: TBD/M2_06/MissionInfo.tbd:0x0000 TBD/M2_06/MultiInfo.tbd:0x0000 TBD/M2_06/gobjects.tbd:0x0D20
 msgid ""
 "VOYEUR'S PASS \n"
 "Great battlefield for two players. Long, narrow battlefield with winding passes and elevated plateaus. Good resources above and below each base, but none in the center of the map. Underground travel is limited due to a lot of undrillable rock, but each side is still accessible. \n"
@@ -2021,8 +1943,7 @@ msgstr ""
 "이스턴 선 동맹이 전쟁 훈련을 위해 쓰던 옛 시험장으로, 지금은 뉴로파가 지휘관 후보를 훈련하고 평가하는 데 사용한다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M2_07); 멀티플레이 맵 브리핑(자동 줄바꿈) (M2_07)
-#: TBD/M2_07/MissionInfo.tbd:0x0000 TBD/M2_07/MultiInfo.tbd:0x0000
-#: TBD/M2_07/gobjects.tbd:0x0CDC
+#: TBD/M2_07/MissionInfo.tbd:0x0000 TBD/M2_07/MultiInfo.tbd:0x0000 TBD/M2_07/gobjects.tbd:0x0CDC
 msgid ""
 "THE GREAT BARRIER\n"
 "A large Hedoth wall structure limits land travel from one side to the other to only one narrow route.  Metajoule counts are high in all of the lava pools surrounding each base, but none as high as the one lying under the center of the great wall.\n"
@@ -2035,8 +1956,7 @@ msgstr ""
 "리겔 VII의 외딴 지역으로, 헤도스 전쟁 이전에 림텍 조사대가 거대한 헤도스 구조물을 발견한 곳이다. 조사대는 최소한의 조사만 마치고 구조물을 버리고 헤도스 II의 컴봇 임무로 복귀해야 했다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M3_08); 멀티플레이 맵 브리핑(자동 줄바꿈) (M3_08)
-#: TBD/M3_08/MissionInfo.tbd:0x0000 TBD/M3_08/MultiInfo.tbd:0x0000
-#: TBD/M3_08/gobjects.tbd:0x1604
+#: TBD/M3_08/MissionInfo.tbd:0x0000 TBD/M3_08/MultiInfo.tbd:0x0000 TBD/M3_08/gobjects.tbd:0x1604
 msgid ""
 "FRUITLESS PLAINS\n"
 "Limited land obstacles and great underground resources make this an excellent 2-3 player ground warfare map. \n"
@@ -2049,8 +1969,7 @@ msgstr ""
 "헤도스 전투가 시작되기 전 코포네이션끼리 영토 분쟁을 가리기 위해 만든 전장이다. 각 코포네이션은 최고의 승무원이나 승무원단을 서로 겨루게 했고, 이긴 코포네이션이 패자로부터 더 이상의 이의 없이 그 땅을 차지했다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M3_09); 멀티플레이 맵 브리핑(자동 줄바꿈) (M3_09)
-#: TBD/M3_09/MissionInfo.tbd:0x0000 TBD/M3_09/MultiInfo.tbd:0x0000
-#: TBD/M3_09/gobjects.tbd:0x115C
+#: TBD/M3_09/MissionInfo.tbd:0x0000 TBD/M3_09/MultiInfo.tbd:0x0000 TBD/M3_09/gobjects.tbd:0x115C
 msgid ""
 "MOORE'S TOMB\n"
 "Battlefield with limited resources other than the rich lava pit that sits at the bottom of the large crater in the center of the map.\n"
@@ -2063,8 +1982,7 @@ msgstr ""
 "헤도스 전투 이전, 이 분화구를 조사하던 림텍 측량팀이 필사의 구조 요청을 보낸 뒤 사라졌다.  현장에서는 시신도 장비도 수습되지 않았으며, 그들의 행방은 여전히 수수께끼로 남아 있다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_10); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_10)
-#: TBD/M4_10/MissionInfo.tbd:0x0000 TBD/M4_10/MultiInfo.tbd:0x0000
-#: TBD/M4_10/gobjects.tbd:0x1A4C
+#: TBD/M4_10/MissionInfo.tbd:0x0000 TBD/M4_10/MultiInfo.tbd:0x0000 TBD/M4_10/gobjects.tbd:0x1A4C
 msgid ""
 "VIRGINIA VALLEY\n"
 "Resource rich valley with 4 plateaus surrounding a wide open battlefield.  Underground focus can prove very effective due to the large amount of resources and drillable rock.\n"
@@ -2077,8 +1995,7 @@ msgstr ""
 "헤도스 전투 초기에 림텍이 세운 첫 기지 중 하나가 있던 곳이다.  \"뉴프로비던스 학살\" 이후 림텍의 주 훈련 시설이 되었다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_11); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_11)
-#: TBD/M4_11/MissionInfo.tbd:0x0000 TBD/M4_11/MultiInfo.tbd:0x0000
-#: TBD/M4_11/gobjects.tbd:0x1760
+#: TBD/M4_11/MissionInfo.tbd:0x0000 TBD/M4_11/MultiInfo.tbd:0x0000 TBD/M4_11/gobjects.tbd:0x1760
 msgid ""
 "FLINN'S RIDGE\n"
 "Desert region with 4 lava-rich plateaus overlooking a large, barren valley.  Underground resources are somewhat scarce except for the high concentration of metajoules found in the center of the map.\n"
@@ -2091,8 +2008,7 @@ msgstr ""
 "밀애그로 신병에게 가장 두려운 임무는 플린 능선이다.  플린 능선의 일 평균 기온은 110도에서 150도 사이이다.  밀애그로는 두 개의 가장 큰 교역로 사이에 끼어 있는 뛰어난 위치 덕에 전쟁 전 이 지역에 통신 기지를 세웠다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_12); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_12)
-#: TBD/M4_12/MissionInfo.tbd:0x0000 TBD/M4_12/MultiInfo.tbd:0x0000
-#: TBD/M4_12/gobjects.tbd:0x1ABC
+#: TBD/M4_12/MissionInfo.tbd:0x0000 TBD/M4_12/MultiInfo.tbd:0x0000 TBD/M4_12/gobjects.tbd:0x1ABC
 msgid ""
 "TANNHAUSER GATE\n"
 "A hot, humid region with a high concentration of metajoules in the center of the valley atop a large plateau.  The multiple asteroids provide plenty of space to collect solar energy in orbit.\n"
@@ -2105,8 +2021,7 @@ msgstr ""
 "밀애그로 타격대가 강하선의 항법 컴퓨터 오작동으로 이 지역에 완전히 우연히 당도했다. 이들은 행성 반대편에서 공격받던 밀애그로 기지를 지원하러 가는 중이었다. 결국 계획된 목적지에 도착했을 때는 이미 너무 늦었다. 뉴로파가 기지를 점령했고 포로는 남기지 않았다. 새로 도착한 타격대도 예외가 아니었다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_13); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_13)
-#: TBD/M4_13/MissionInfo.tbd:0x0000 TBD/M4_13/MultiInfo.tbd:0x0000
-#: TBD/M4_13/gobjects.tbd:0x1EBC
+#: TBD/M4_13/MissionInfo.tbd:0x0000 TBD/M4_13/MultiInfo.tbd:0x0000 TBD/M4_13/gobjects.tbd:0x1EBC
 msgid ""
 "AIDAN'S GULCH\n"
 "An alien Enhancer lies in the valley floor.  A large impassable valley separates two sides.  The only route to the enemies base is through the air or underground.  Great map for Allies - Players 1 and 2 vs. players 3 and 4.\n"
@@ -2119,14 +2034,12 @@ msgstr ""
 "림텍의 에이던 장군은 이 지역에서 뉴로파 군을 상대로 부대를 승리로 이끌었으며, 이 전투는 전쟁에서 가장 짧은 전투로 기록되었다."
 
 #. 멀티플레이/스커미시 목표 (한 줄) (M4_13); 멀티플레이 목표/메시지 (M4_13)
-#: TBD/M4_13/MissionInfo.tbd:0x0182 TBD/M4_13/MultiInfo.tbd:0x0182
-#: TBD/M4_13/gobjects.tbd:0x203E
+#: TBD/M4_13/MissionInfo.tbd:0x0182 TBD/M4_13/MultiInfo.tbd:0x0182 TBD/M4_13/gobjects.tbd:0x203E
 msgid "Capture and Hold the Defense Enhancer for 15 minutes."
 msgstr "방어 강화 장치를 점령하고 15분간 유지"
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_14); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_14)
-#: TBD/M4_14/MissionInfo.tbd:0x0000 TBD/M4_14/MultiInfo.tbd:0x0000
-#: TBD/M4_14/gobjects.tbd:0x1750
+#: TBD/M4_14/MissionInfo.tbd:0x0000 TBD/M4_14/MultiInfo.tbd:0x0000 TBD/M4_14/gobjects.tbd:0x1750
 msgid ""
 "THE BANKS OF MIDAS\n"
 "Artificial plateaus line the edges of this alien city that contains few lava pools above and below ground, but has many asteroids to build upon.  Great map for Allies - Players 1 and 2 vs. Players 3 and 4. \n"
@@ -2139,8 +2052,7 @@ msgstr ""
 "최근 전투가 끝난 뒤 이 외계 도시에 어둠이 깔리기 시작할 때, 구조물들이 주황색 연기로 가득한 노을 너머로 황금빛으로 빛났다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_15); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_15)
-#: TBD/M4_15/MissionInfo.tbd:0x0000 TBD/M4_15/MultiInfo.tbd:0x0000
-#: TBD/M4_15/gobjects.tbd:0x1BD8
+#: TBD/M4_15/MissionInfo.tbd:0x0000 TBD/M4_15/MultiInfo.tbd:0x0000 TBD/M4_15/gobjects.tbd:0x1BD8
 msgid ""
 "DUNES OF AMBER\n"
 "High, complex ridges line the lava rich plains of this desert region.  Underground resources are also abundant.\n"
@@ -2153,8 +2065,7 @@ msgstr ""
 "림텍이 이 황량한 곳에서 준비한 전투는 아마도 벌어지지 않은 가장 큰 전투였을 것이다.  림텍은 밀애그로가 이 지역에서 비밀 무기를 개발 중이며 이를 20개 이상의 컴봇 사단이 지키고 있다는 정보를 가로챘다.  림텍은 최고 장군 셋과 함께 컴봇 사단 서른두 개를 파견했지만, 텅 빈 사막만 발견했다.  진짜 전투는 헤도스 프라임의 똑같이 외딴 지역에서 벌어지고 있었고, 림텍군은 수적으로 크게 열세였으나 리어든 상병의 대담한 지휘로 승리했다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M4_16); 멀티플레이 맵 브리핑(자동 줄바꿈) (M4_16)
-#: TBD/M4_16/MissionInfo.tbd:0x0000 TBD/M4_16/MultiInfo.tbd:0x0000
-#: TBD/M4_16/gobjects.tbd:0x179C
+#: TBD/M4_16/MissionInfo.tbd:0x0000 TBD/M4_16/MultiInfo.tbd:0x0000 TBD/M4_16/gobjects.tbd:0x179C
 msgid ""
 "VALE OF HEROES\n"
 "Several plateaus provide the starting point for 3 players, while the other begins in a deep valley that sits atop a couple of rich underground lava pits.\n"
@@ -2167,8 +2078,7 @@ msgstr ""
 "뉴로파와 밀애그로 사이의 두 번째 전투였던 이 전장에서, 뉴로파의 아움 프라우스토는 완강히 밀애그로의 컴봇과 탱크 떼를 헤치고 부대를 이끌었다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M5_17); 멀티플레이 맵 브리핑(자동 줄바꿈) (M5_17)
-#: TBD/M5_17/MissionInfo.tbd:0x0000 TBD/M5_17/MultiInfo.tbd:0x0000
-#: TBD/M5_17/gobjects.tbd:0x1EC4
+#: TBD/M5_17/MissionInfo.tbd:0x0000 TBD/M5_17/MultiInfo.tbd:0x0000 TBD/M5_17/gobjects.tbd:0x1EC4
 msgid ""
 "BANKS OF SALVADOR\n"
 "This battlefield provides an abundance of lava pits and asteroids for all 5 players.\n"
@@ -2181,8 +2091,7 @@ msgstr ""
 "뉴로파에 참패한 후 고뇌와 혼란에 빠진 친 사령관으로부터 뒤아멜 소령은 지휘권을 인계받았다.  뒤아멜 소령은 남은 림텍 병력을 모아 도시 반대편으로 후퇴했고, 증원군이 도착하자 방심하던 적을 몰아냈다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M5_18); 멀티플레이 맵 브리핑(자동 줄바꿈) (M5_18)
-#: TBD/M5_18/MissionInfo.tbd:0x0000 TBD/M5_18/MultiInfo.tbd:0x0000
-#: TBD/M5_18/gobjects.tbd:0x1C08
+#: TBD/M5_18/MissionInfo.tbd:0x0000 TBD/M5_18/MultiInfo.tbd:0x0000 TBD/M5_18/gobjects.tbd:0x1C08
 msgid ""
 "CORRIDORS OF WRATH\n"
 "The center of this Hedoth city contains a very rich supply of lava above and below ground.  Losing control of the center can prove very costly if poor resource management was used at the beginning of the battle.\n"
@@ -2208,8 +2117,7 @@ msgstr ""
 "탈리그라 2의 외딴 지역에 있는 이 사막은 굶어 죽은 400여 명의 밀애그로 병력이 묻힌 묘지다.  보아하니 작전 전체의 기록이 실수로 파괴되어, 보급선에는 이곳을 3개월마다 재보급해야 한다는 사실이 전혀 전달되지 않았던 모양이다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M6_20); 멀티플레이 맵 브리핑(자동 줄바꿈) (M6_20)
-#: TBD/M6_20/MissionInfo.tbd:0x0000 TBD/M6_20/MultiInfo.tbd:0x0000
-#: TBD/M6_20/gobjects.tbd:0x207C
+#: TBD/M6_20/MissionInfo.tbd:0x0000 TBD/M6_20/MultiInfo.tbd:0x0000 TBD/M6_20/gobjects.tbd:0x207C
 msgid ""
 "THE EMERALD VALLEY\n"
 "Grassy region with several ridges overlooking a sunken canyon with rolling hills.  The underground is rich in Metajoules, particularly in the center.  Great map for Allies - Player 1 and 2 vs. Player 3 and 4 vs. Player 5 and 6.\n"
@@ -2222,8 +2130,7 @@ msgstr ""
 "원래 림텍의 여행 계열사가 휴양지로 계획했던 이 지역은 헤도스 전투가 시작된 직후 전장이 되었다. 림텍의 \"붉은 개\" 람 장군은 밀애그로 진격이 끝날 때 밀애그로 사령관에게 목이 잘려 최초의 림텍 \"고위 간부\" 전사자가 되었다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M6_21); 멀티플레이 맵 브리핑(자동 줄바꿈) (M6_21)
-#: TBD/M6_21/MissionInfo.tbd:0x0000 TBD/M6_21/MultiInfo.tbd:0x0000
-#: TBD/M6_21/gobjects.tbd:0x1EB4
+#: TBD/M6_21/MissionInfo.tbd:0x0000 TBD/M6_21/MultiInfo.tbd:0x0000 TBD/M6_21/gobjects.tbd:0x1EB4
 msgid ""
 "WALLS OF DIVISION\n"
 "Large maze-like city with a large open metal plateau running through the center.  The Metajoule enriched lava pits that surround each base should be a closely guarded closely since there aren't very many of them.  Great map for Allies - Player 1 and 2 vs. Player 3 and 4 vs. Player 5 and 6.\n"
@@ -2236,8 +2143,7 @@ msgstr ""
 "동쪽 성벽을 3일 내내 지키며 밀애그로의 공격 물결을 막아낸 끝에, 림텍의 놀런 사령관은 밀애그로 포로들이 자비를 베풀지도 모른다고 어리석게 여겨 항복했다. 그들은 자비를 베풀지 않았다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_22); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_22)
-#: TBD/M8_22/MissionInfo.tbd:0x0000 TBD/M8_22/MultiInfo.tbd:0x0000
-#: TBD/M8_22/gobjects.tbd:0x2E24
+#: TBD/M8_22/MissionInfo.tbd:0x0000 TBD/M8_22/MultiInfo.tbd:0x0000 TBD/M8_22/gobjects.tbd:0x2E24
 msgid ""
 "FORTRESS OF RUIN\n"
 "Large alien city build around a large, centralized maze containing a very rich lava pool.  \n"
@@ -2250,8 +2156,7 @@ msgstr ""
 "헤도스 III 전투 중 림텍, 밀애그로, 뉴로파 사이에 벌어진 세 차례의 대규모 삼자전으로 이름을 얻은 외계 도시다.  \"에이던의 광란\"이라 불린 첫 전투는 림텍과 뉴로파 군이 마침내 밀애그로 증원군에 압도될 때까지 10일간 이어졌다.  두 번째 전투는 림텍이 구역을 되찾으며 끝났으나, 5일 뒤 세 번째 전투가 터져 뉴로파가 승리를 거두었다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_23); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_23)
-#: TBD/M8_23/MissionInfo.tbd:0x0000 TBD/M8_23/MultiInfo.tbd:0x0000
-#: TBD/M8_23/gobjects.tbd:0x2B60
+#: TBD/M8_23/MissionInfo.tbd:0x0000 TBD/M8_23/MultiInfo.tbd:0x0000 TBD/M8_23/gobjects.tbd:0x2B60
 msgid ""
 "PLAINS OF DECEMBER\n"
 "The enhancer is in a tough position - the central asteroid in orbit. Getting there is half the battle.\n"
@@ -2264,8 +2169,7 @@ msgstr ""
 "림텍의 광물 탐사대가 이 행성에서 헤도스 구조물을 발견했을 때, 그들은 즉시 기지사령부에 통보했다. 안타깝게도 뉴로파의 보급선이 그 신호를 가로챘고, 자신들의 병력에도 이를 알렸다. 두 군대는 거의 동시에 도착해 거대하고 혼란스러운 전투를 벌였고, 양측 모두 큰 타격을 입었다. 밀애그로의 스카이호크가 잔당을 정리하러 급습했을 때, 그들이 마주한 저항은 거의 없었다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_24); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_24)
-#: TBD/M8_24/MissionInfo.tbd:0x0000 TBD/M8_24/MultiInfo.tbd:0x0000
-#: TBD/M8_24/gobjects.tbd:0x2AF8
+#: TBD/M8_24/MissionInfo.tbd:0x0000 TBD/M8_24/MultiInfo.tbd:0x0000 TBD/M8_24/gobjects.tbd:0x2AF8
 msgid ""
 "ENIGMAS OF IRON\n"
 "Alien city cramped with a complex system of walls and pillars.  Ground attacks may prove difficult to coordinate, but the orbit and underground are very accessible.\n"
@@ -2278,8 +2182,7 @@ msgstr ""
 "림텍의 윈쿱 장군이 공격 명령을 내렸을 때, 그는 자신의 부대를 향해 사격하고 있다는 사실을 전혀 알지 못했다. \"기이하게 굽이치는 외계 구조물은 누구라도 혼란스럽게 만들었다\"고 그의 변호사는 의회에서 주장했다. 윈쿱 장군은 의회에서 유죄 판결을 받고 명예 면직되었다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_25); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_25)
-#: TBD/M8_25/MissionInfo.tbd:0x0000 TBD/M8_25/MultiInfo.tbd:0x0000
-#: TBD/M8_25/gobjects.tbd:0x29C0
+#: TBD/M8_25/MissionInfo.tbd:0x0000 TBD/M8_25/MultiInfo.tbd:0x0000 TBD/M8_25/gobjects.tbd:0x29C0
 msgid ""
 "RIVERS RUN DRY \n"
 "Large desert region with ample resources and flat ground for waging large ground offensives. \n"
@@ -2292,8 +2195,7 @@ msgstr ""
 "전쟁의 최대 지상 전투 중 하나가 이 사막에서 벌어졌다. 이곳은 림텍과 뉴로파 군이 압도적인 밀애그로 군에 맞서 싸우기 위해 일시적으로 동맹을 맺은 첫 사례이기도 했다. 그러나 밀애그로 군은 너무 많고 집요해서 동맹으로도 역부족이었다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_26); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_26)
-#: TBD/M8_26/MissionInfo.tbd:0x0000 TBD/M8_26/MultiInfo.tbd:0x0000
-#: TBD/M8_26/gobjects.tbd:0x3D08
+#: TBD/M8_26/MissionInfo.tbd:0x0000 TBD/M8_26/MultiInfo.tbd:0x0000 TBD/M8_26/gobjects.tbd:0x3D08
 msgid ""
 "THE PRIZE\n"
 "A malfunctioning alien combot stands idle atop the center plateau guarded by alien tanks.  A player who could capture and research this alien robot could become very powerful.\n"
@@ -2306,8 +2208,7 @@ msgstr ""
 "헤도스 프라임의 열대 지역으로, 림텍의 볼크 대령이 지휘하던 원격 정찰 부대가 고장 난 외계 로봇을 발견했던 곳이다.  어리석게도 볼크 대령은 외계 탱크의 전력을 과소평가하고 부대에 그 지역을 확보하라고 명했다.  볼크 대령과 부대는 그 후로 소식이 끊겼다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_27); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_27)
-#: TBD/M8_27/MissionInfo.tbd:0x0000 TBD/M8_27/MultiInfo.tbd:0x0000
-#: TBD/M8_27/gobjects.tbd:0x2B68
+#: TBD/M8_27/MissionInfo.tbd:0x0000 TBD/M8_27/MultiInfo.tbd:0x0000 TBD/M8_27/gobjects.tbd:0x2B68
 msgid ""
 "LAND OF WIND AND GHOSTS\n"
 "A large snow covered field with numerous ridges, plateaus, lava pits and a sky littered with asteroids.\n"
@@ -2320,8 +2221,7 @@ msgstr ""
 "뉴로파 헤도스 기술 대부분이 연구 개발된, 얼음 위성 네이 III의 외딴 뉴로파 천문대."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_28); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_28)
-#: TBD/M8_28/MissionInfo.tbd:0x0000 TBD/M8_28/MultiInfo.tbd:0x0000
-#: TBD/M8_28/gobjects.tbd:0x2EEC
+#: TBD/M8_28/MissionInfo.tbd:0x0000 TBD/M8_28/MultiInfo.tbd:0x0000 TBD/M8_28/gobjects.tbd:0x2EEC
 msgid ""
 "FIELDS OF SOLITUDE\n"
 "Large, grassy battlefield with a Hedoth Structure located in the center guarded by alien tanks.\n"
@@ -2334,8 +2234,7 @@ msgstr ""
 "뉴로파의 탕기 경은 이 지역에 불시착한 전우를 찾는 수색대를 이끌다 이 헤도스 구조물을 발견했다.  수색대는 발견에 너무 들떠서 정작 자신들이 그곳에 온 진짜 이유를 거의 잊을 뻔했다.  그들은 1킬로미터나 이어진 추락 지점을 알아채기 전까지 쓰러진 전우 옆을 여섯 번이나 지나쳤다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_29); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_29)
-#: TBD/M8_29/MissionInfo.tbd:0x0000 TBD/M8_29/MultiInfo.tbd:0x0000
-#: TBD/M8_29/gobjects.tbd:0x2BFC
+#: TBD/M8_29/MissionInfo.tbd:0x0000 TBD/M8_29/MultiInfo.tbd:0x0000 TBD/M8_29/gobjects.tbd:0x2BFC
 msgid ""
 "VOICE OF THE ANCIENTS\n"
 "Large desert region centered around a large, half-buried, ancient alien city.  resources are very abundant above and below the surface.\n"
@@ -2348,8 +2247,7 @@ msgstr ""
 "이오니아 5의 사막 위성에서 발견된 수수께끼의 외계 도시로, 발견 직후 이곳에서 대규모 전투가 벌어졌다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (M8_30); 멀티플레이 맵 브리핑(자동 줄바꿈) (M8_30)
-#: TBD/M8_30/MissionInfo.tbd:0x0000 TBD/M8_30/MultiInfo.tbd:0x0000
-#: TBD/M8_30/gobjects.tbd:0x27C8
+#: TBD/M8_30/MissionInfo.tbd:0x0000 TBD/M8_30/MultiInfo.tbd:0x0000 TBD/M8_30/gobjects.tbd:0x27C8
 msgid ""
 "ACRES OF PEACE\n"
 "Large battlefield with dragon's teeth surrounding a huge, alien pyramid structure.  Lava and asteroids are very abundant.\n"
@@ -2440,23 +2338,13 @@ msgid "Two combots built - MISSION COMPLETE"
 msgstr "컴봇 2대 생산 - 임무 완료"
 
 #. 미션 성공/실패 결과 메시지 (여러 미션/파일)
-#: TBD/X_01/MissionInfo.tbd:0x0940 TBD/X_01/gobjects.tbd:0x27D0
-#: TBD/X_02/MissionInfo.tbd:0x0B0E TBD/X_02/gobjects.tbd:0x34A6
-#: TBD/X_03/MissionInfo.tbd:0x0CEA TBD/X_03/gobjects.tbd:0x3FB6
-#: TBD/X_04/MissionInfo.tbd:0x0B78 TBD/X_04/gobjects.tbd:0x99D8
-#: TBD/X_05/MissionInfo.tbd:0x0C7E TBD/X_05/gobjects.tbd:0x37DE
-#: TBD/X_06/MissionInfo.tbd:0x0CB0 TBD/X_06/gobjects.tbd:0x664C
-#: TBD/X_07/MissionInfo.tbd:0x098A TBD/X_07/gobjects.tbd:0x5C42
-#: TBD/X_08/MissionInfo.tbd:0x076A TBD/X_08/gobjects.tbd:0x6216
-#: TBD/X_09/MissionInfo.tbd:0x0814 TBD/X_09/gobjects.tbd:0x6824
-#: TBD/X_10/MissionInfo.tbd:0x0786 TBD/X_10/gobjects.tbd:0x7E56
+#: TBD/X_01/MissionInfo.tbd:0x0940 TBD/X_01/gobjects.tbd:0x27D0 TBD/X_02/MissionInfo.tbd:0x0B0E TBD/X_02/gobjects.tbd:0x34A6 TBD/X_03/MissionInfo.tbd:0x0CEA TBD/X_03/gobjects.tbd:0x3FB6 TBD/X_04/MissionInfo.tbd:0x0B78 TBD/X_04/gobjects.tbd:0x99D8 TBD/X_05/MissionInfo.tbd:0x0C7E TBD/X_05/gobjects.tbd:0x37DE TBD/X_06/MissionInfo.tbd:0x0CB0 TBD/X_06/gobjects.tbd:0x664C TBD/X_07/MissionInfo.tbd:0x098A TBD/X_07/gobjects.tbd:0x5C42 TBD/X_08/MissionInfo.tbd:0x076A TBD/X_08/gobjects.tbd:0x6216 TBD/X_09/MissionInfo.tbd:0x0814 TBD/X_09/gobjects.tbd:0x6824 TBD/X_10/MissionInfo.tbd:0x0786 TBD/X_10/gobjects.tbd:0x7E56
 msgid "Diego has died - MISSION FAILED"
 msgstr "디에고 사망 - 임무 실패"
 
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
 #: TBD/X_01/MissionInfo.tbd:0x0960 TBD/X_01/gobjects.tbd:0x27F0
-msgid ""
-"Build a Parts Factory for Combot parts and defend the base from enemies"
+msgid "Build a Parts Factory for Combot parts and defend the base from enemies"
 msgstr "컴봇 부품용 부품 공장을 건설하고 기지를 적으로부터 방어하십시오."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
@@ -2475,21 +2363,13 @@ msgid "Build two combots"
 msgstr "컴봇 2대를 생산하십시오."
 
 #. 미션 목표/힌트 문구 (여러 미션/파일)
-#: TBD/X_01/MissionInfo.tbd:0x0A2C TBD/X_01/gobjects.tbd:0x28BC
-#: TBD/X_02/MissionInfo.tbd:0x0B92 TBD/X_02/gobjects.tbd:0x352A
-#: TBD/X_03/MissionInfo.tbd:0x0D60 TBD/X_03/gobjects.tbd:0x402C
-#: TBD/X_05/MissionInfo.tbd:0x0CF8 TBD/X_05/gobjects.tbd:0x3858
-#: TBD/X_07/MissionInfo.tbd:0x0A58 TBD/X_07/gobjects.tbd:0x5D10
-#: TBD/X_08/MissionInfo.tbd:0x07E4 TBD/X_08/gobjects.tbd:0x6290
-#: TBD/X_09/MissionInfo.tbd:0x0834 TBD/X_09/gobjects.tbd:0x6844
-#: TBD/X_10/MissionInfo.tbd:0x07D2 TBD/X_10/gobjects.tbd:0x7EA2
+#: TBD/X_01/MissionInfo.tbd:0x0A2C TBD/X_01/gobjects.tbd:0x28BC TBD/X_02/MissionInfo.tbd:0x0B92 TBD/X_02/gobjects.tbd:0x352A TBD/X_03/MissionInfo.tbd:0x0D60 TBD/X_03/gobjects.tbd:0x402C TBD/X_05/MissionInfo.tbd:0x0CF8 TBD/X_05/gobjects.tbd:0x3858 TBD/X_07/MissionInfo.tbd:0x0A58 TBD/X_07/gobjects.tbd:0x5D10 TBD/X_08/MissionInfo.tbd:0x07E4 TBD/X_08/gobjects.tbd:0x6290 TBD/X_09/MissionInfo.tbd:0x0834 TBD/X_09/gobjects.tbd:0x6844 TBD/X_10/MissionInfo.tbd:0x07D2 TBD/X_10/gobjects.tbd:0x7EA2
 msgid "Diego must survive"
 msgstr "디에고 생존"
 
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
 #: TBD/X_01/MissionInfo.tbd:0x0A40 TBD/X_01/gobjects.tbd:0x28D0
-msgid ""
-"Select the Parts Factory and queue 2 Basic Torsos, 2 Basic Legs, and 4 Arms"
+msgid "Select the Parts Factory and queue 2 Basic Torsos, 2 Basic Legs, and 4 Arms"
 msgstr "부품 공장을 선택하고 기본 몸체 2개, 기본 다리 2개, 팔 4개를 대기열에 넣으십시오."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
@@ -2499,8 +2379,7 @@ msgstr "컴봇 부품은 조립실에서 조립 및 배치하십시오."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
 #: TBD/X_01/MissionInfo.tbd:0x0AC8 TBD/X_01/gobjects.tbd:0x2958
-msgid ""
-"Find Diego south of the Matter Converter and send him into Assembly Bay"
+msgid "Find Diego south of the Matter Converter and send him into Assembly Bay"
 msgstr "물질 변환기 남쪽에서 디에고를 찾아 조립실로 보내십시오."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_01)
@@ -2520,18 +2399,7 @@ msgstr "다른 호버트럭을 이용해 기지 바로 오른쪽의 용암 웅�
 
 #. 미션 등장 인물/크루 이름 (여러 미션/파일); 미션 목표/힌트 문구 (한 줄) (Z_10); 스커미시 크루/팀/함선 이름 (게임
 #. 폰트, 고정 슬롯, 한 줄)
-#: MFatigue.exe:0xE0F00 TBD/X_01/MissionInfo.tbd:0x0BDC
-#: TBD/X_01/gobjects.tbd:0x2A6C TBD/X_02/MissionInfo.tbd:0x0C78
-#: TBD/X_02/gobjects.tbd:0x3610 TBD/X_03/MissionInfo.tbd:0x0DF2
-#: TBD/X_03/gobjects.tbd:0x40BE TBD/X_04/MissionInfo.tbd:0x0D4C
-#: TBD/X_04/gobjects.tbd:0x9BAC TBD/X_05/MissionInfo.tbd:0x0D36
-#: TBD/X_05/gobjects.tbd:0x3896 TBD/X_06/MissionInfo.tbd:0x0E06
-#: TBD/X_06/gobjects.tbd:0x67A2 TBD/X_07/MissionInfo.tbd:0x0AAC
-#: TBD/X_07/gobjects.tbd:0x5D64 TBD/X_08/MissionInfo.tbd:0x0852
-#: TBD/X_08/gobjects.tbd:0x62FE TBD/X_09/MissionInfo.tbd:0x0870
-#: TBD/X_09/gobjects.tbd:0x6880 TBD/X_10/MissionInfo.tbd:0x0818
-#: TBD/X_10/gobjects.tbd:0x7EE8 TBD/Z_10/MissionInfo.tbd:0x09CE
-#: TBD/Z_10/gobjects.tbd:0xBBB6
+#: MFatigue.exe:0xE0F00 TBD/X_01/MissionInfo.tbd:0x0BDC TBD/X_01/gobjects.tbd:0x2A6C TBD/X_02/MissionInfo.tbd:0x0C78 TBD/X_02/gobjects.tbd:0x3610 TBD/X_03/MissionInfo.tbd:0x0DF2 TBD/X_03/gobjects.tbd:0x40BE TBD/X_04/MissionInfo.tbd:0x0D4C TBD/X_04/gobjects.tbd:0x9BAC TBD/X_05/MissionInfo.tbd:0x0D36 TBD/X_05/gobjects.tbd:0x3896 TBD/X_06/MissionInfo.tbd:0x0E06 TBD/X_06/gobjects.tbd:0x67A2 TBD/X_07/MissionInfo.tbd:0x0AAC TBD/X_07/gobjects.tbd:0x5D64 TBD/X_08/MissionInfo.tbd:0x0852 TBD/X_08/gobjects.tbd:0x62FE TBD/X_09/MissionInfo.tbd:0x0870 TBD/X_09/gobjects.tbd:0x6880 TBD/X_10/MissionInfo.tbd:0x0818 TBD/X_10/gobjects.tbd:0x7EE8 TBD/Z_10/MissionInfo.tbd:0x09CE TBD/Z_10/gobjects.tbd:0xBBB6
 msgid "Diego"
 msgstr "디에고"
 
@@ -2647,10 +2515,7 @@ msgstr "적 격파 - 보너스 지급 예정!"
 
 #. 미션 성공/실패 결과 메시지 (한 줄) (X_02); 미션 성공/실패 결과 메시지 (한 줄) (X_03); 미션 성공/실패 결과 메시지
 #. (한 줄) (X_04); 미션 성공/실패 결과 메시지 (한 줄) (X_06)
-#: TBD/X_02/MissionInfo.tbd:0x0B2E TBD/X_02/gobjects.tbd:0x34C6
-#: TBD/X_03/MissionInfo.tbd:0x0D0A TBD/X_03/gobjects.tbd:0x3FD6
-#: TBD/X_04/MissionInfo.tbd:0x0B98 TBD/X_04/gobjects.tbd:0x99F8
-#: TBD/X_06/MissionInfo.tbd:0x0CD0 TBD/X_06/gobjects.tbd:0x666C
+#: TBD/X_02/MissionInfo.tbd:0x0B2E TBD/X_02/gobjects.tbd:0x34C6 TBD/X_03/MissionInfo.tbd:0x0D0A TBD/X_03/gobjects.tbd:0x3FD6 TBD/X_04/MissionInfo.tbd:0x0B98 TBD/X_04/gobjects.tbd:0x99F8 TBD/X_06/MissionInfo.tbd:0x0CD0 TBD/X_06/gobjects.tbd:0x666C
 msgid "Issadora has died - MISSION FAILED"
 msgstr "이사도라 사망 - 임무 실패"
 
@@ -2670,8 +2535,7 @@ msgid "ISSADORA: An elevator is northeast of our base"
 msgstr "이사도라: 기지 북동쪽에 승강기가 있습니다."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_02); 미션 목표/힌트 문구 (한 줄) (X_03)
-#: TBD/X_02/MissionInfo.tbd:0x0BD6 TBD/X_02/gobjects.tbd:0x356E
-#: TBD/X_03/MissionInfo.tbd:0x0D74 TBD/X_03/gobjects.tbd:0x4040
+#: TBD/X_02/MissionInfo.tbd:0x0BD6 TBD/X_02/gobjects.tbd:0x356E TBD/X_03/MissionInfo.tbd:0x0D74 TBD/X_03/gobjects.tbd:0x4040
 msgid "Issadora must survive"
 msgstr "이사도라 생존"
 
@@ -2686,24 +2550,7 @@ msgid "I suggest we extend the grid from the underground"
 msgstr "지하에서 방어망을 확장하는 것을 권합니다."
 
 #. 미션 목표/힌트 문구 (여러 미션/파일)
-#: TBD/X_02/MissionInfo.tbd:0x0C56 TBD/X_02/gobjects.tbd:0x35EE
-#: TBD/X_05/MissionInfo.tbd:0x0D14 TBD/X_05/gobjects.tbd:0x3874
-#: TBD/X_06/MissionInfo.tbd:0x0DE4 TBD/X_06/gobjects.tbd:0x6780
-#: TBD/X_07/MissionInfo.tbd:0x0A8A TBD/X_07/gobjects.tbd:0x5D42
-#: TBD/X_08/MissionInfo.tbd:0x0830 TBD/X_08/gobjects.tbd:0x62DC
-#: TBD/X_09/MissionInfo.tbd:0x084E TBD/X_09/gobjects.tbd:0x685E
-#: TBD/X_10/MissionInfo.tbd:0x07EE TBD/X_10/gobjects.tbd:0x7EBE
-#: TBD/Y_01/MissionInfo.tbd:0x0B50 TBD/Y_01/gobjects.tbd:0x1B6C
-#: TBD/Z_01/MissionInfo.tbd:0x0956 TBD/Z_01/gobjects.tbd:0x3132
-#: TBD/Z_02/MissionInfo.tbd:0x0E64 TBD/Z_02/gobjects.tbd:0x4898
-#: TBD/Z_03/MissionInfo.tbd:0x0BF0 TBD/Z_03/gobjects.tbd:0x4750
-#: TBD/Z_04/MissionInfo.tbd:0x08D2 TBD/Z_04/gobjects.tbd:0x956A
-#: TBD/Z_05/MissionInfo.tbd:0x07BA TBD/Z_05/gobjects.tbd:0x6D86
-#: TBD/Z_06/MissionInfo.tbd:0x0E6E TBD/Z_06/gobjects.tbd:0x4DCE
-#: TBD/Z_07/MissionInfo.tbd:0x08CE TBD/Z_07/gobjects.tbd:0x6FA2
-#: TBD/Z_08/MissionInfo.tbd:0x0AB0 TBD/Z_08/gobjects.tbd:0x8CAC
-#: TBD/Z_09/MissionInfo.tbd:0x0934 TBD/Z_09/gobjects.tbd:0x882C
-#: TBD/Z_10/MissionInfo.tbd:0x0996 TBD/Z_10/gobjects.tbd:0xBB7E
+#: TBD/X_02/MissionInfo.tbd:0x0C56 TBD/X_02/gobjects.tbd:0x35EE TBD/X_05/MissionInfo.tbd:0x0D14 TBD/X_05/gobjects.tbd:0x3874 TBD/X_06/MissionInfo.tbd:0x0DE4 TBD/X_06/gobjects.tbd:0x6780 TBD/X_07/MissionInfo.tbd:0x0A8A TBD/X_07/gobjects.tbd:0x5D42 TBD/X_08/MissionInfo.tbd:0x0830 TBD/X_08/gobjects.tbd:0x62DC TBD/X_09/MissionInfo.tbd:0x084E TBD/X_09/gobjects.tbd:0x685E TBD/X_10/MissionInfo.tbd:0x07EE TBD/X_10/gobjects.tbd:0x7EBE TBD/Y_01/MissionInfo.tbd:0x0B50 TBD/Y_01/gobjects.tbd:0x1B6C TBD/Z_01/MissionInfo.tbd:0x0956 TBD/Z_01/gobjects.tbd:0x3132 TBD/Z_02/MissionInfo.tbd:0x0E64 TBD/Z_02/gobjects.tbd:0x4898 TBD/Z_03/MissionInfo.tbd:0x0BF0 TBD/Z_03/gobjects.tbd:0x4750 TBD/Z_04/MissionInfo.tbd:0x08D2 TBD/Z_04/gobjects.tbd:0x956A TBD/Z_05/MissionInfo.tbd:0x07BA TBD/Z_05/gobjects.tbd:0x6D86 TBD/Z_06/MissionInfo.tbd:0x0E6E TBD/Z_06/gobjects.tbd:0x4DCE TBD/Z_07/MissionInfo.tbd:0x08CE TBD/Z_07/gobjects.tbd:0x6FA2 TBD/Z_08/MissionInfo.tbd:0x0AB0 TBD/Z_08/gobjects.tbd:0x8CAC TBD/Z_09/MissionInfo.tbd:0x0934 TBD/Z_09/gobjects.tbd:0x882C TBD/Z_10/MissionInfo.tbd:0x0996 TBD/Z_10/gobjects.tbd:0xBB7E
 msgid "You were eliminated"
 msgstr "전멸했습니다"
 
@@ -2781,7 +2628,7 @@ msgstr ""
 "\n"
 "기술 발전\n"
 "* 장갑 주먹\n"
-"* 정찰 다리\n"
+"* 탐지 다리\n"
 "* 불규칙 미사일 몸체\n"
 "* 이동식 포병\n"
 "* 이동식 벽 기관포 포탑\n"
@@ -2831,8 +2678,7 @@ msgid "Research Neuropa combot parts"
 msgstr "뉴로파 컴봇 부품을 연구하십시오."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_03); 미션 목표/힌트 문구 (한 줄) (X_06)
-#: TBD/X_03/MissionInfo.tbd:0x0D4E TBD/X_03/gobjects.tbd:0x401A
-#: TBD/X_06/MissionInfo.tbd:0x0DD2 TBD/X_06/gobjects.tbd:0x676E
+#: TBD/X_03/MissionInfo.tbd:0x0D4E TBD/X_03/gobjects.tbd:0x401A TBD/X_06/MissionInfo.tbd:0x0DD2 TBD/X_06/gobjects.tbd:0x676E
 msgid "Defeat the enemy"
 msgstr "적 격파"
 
@@ -2881,16 +2727,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_04)
 #: TBD/X_04/MissionInfo.tbd:0x038C TBD/X_04/gobjects.tbd:0x91EC
-msgid ""
-"At the conclusion his mission, Diego's squad captured numerous Mil-Agros and"
-" Neuropans, including Diego's defector brother: Jonus.  The confrontation "
-"between the brothers was brief, as Diego was stunned by Jonus' news that "
-"Stefan was now with Mil-Agro.  Each blamed the other for this turn of "
-"events.  They would not speak again for the duration of the war."
-msgstr ""
-"임무를 마칠 무렵, 디에고의 부대는 수많은 밀애그로와 뉴로파인을 사로잡았는데, 그중에는 밀애그로로 탈주한 디에고의 형제 조너스도 있었다."
-"  형제의 대면은 짧았다. 디에고는 스테판이 이제 밀애그로에 있다는 조너스의 말에 충격을 받았다.  둘은 이 모든 일의 책임을 서로에게 "
-"돌렸다.  그들은 전쟁이 끝날 때까지 다시 말을 섞지 않았다."
+msgid "At the conclusion his mission, Diego's squad captured numerous Mil-Agros and Neuropans, including Diego's defector brother: Jonus.  The confrontation between the brothers was brief, as Diego was stunned by Jonus' news that Stefan was now with Mil-Agro.  Each blamed the other for this turn of events.  They would not speak again for the duration of the war."
+msgstr "임무를 마칠 무렵, 디에고의 부대는 수많은 밀애그로와 뉴로파인을 사로잡았는데, 그중에는 밀애그로로 탈주한 디에고의 형제 조너스도 있었다.  형제의 대면은 짧았다. 디에고는 스테판이 이제 밀애그로에 있다는 조너스의 말에 충격을 받았다.  둘은 이 모든 일의 책임을 서로에게 돌렸다.  그들은 전쟁이 끝날 때까지 다시 말을 섞지 않았다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (X_04)
 #: TBD/X_04/MissionInfo.tbd:0x04F2 TBD/X_04/gobjects.tbd:0x9352
@@ -2979,8 +2817,7 @@ msgstr "이사도라와 디에고 생존"
 
 #. 미션 목표/힌트 문구 (한 줄) (X_04)
 #: TBD/X_04/MissionInfo.tbd:0x0C8E TBD/X_04/gobjects.tbd:0x9AEE
-msgid ""
-"Data retrieved! Protect the base while the scientists complete research!"
+msgid "Data retrieved! Protect the base while the scientists complete research!"
 msgstr "데이터 확보! 과학자들이 연구를 마칠 때까지 기지를 방어하십시오!"
 
 #. 미션 성공/실패 결과 메시지 (한 줄) (X_04)
@@ -3034,19 +2871,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_05)
 #: TBD/X_05/MissionInfo.tbd:0x02C8 TBD/X_05/gobjects.tbd:0x2E28
-msgid ""
-"Upon his return to Basecomm, Diego received a long-awaited promotion to "
-"Senior Tactical Officer.  However, Diego's moment of glory was short-lived, "
-"as he learned that Jonus and another prisoner had escaped from a Rimtech "
-"prison camp in the aftermath of a Neuropa raid.  The escape was both an "
-"embarrassment to Rimtech, and demoralizing to its troops.  Even more "
-"appalling were reports that Mil-Agro had led a massacre at the New "
-"Providence training facility, slaughtering scores of defenseless combot "
-"crews."
-msgstr ""
-"기지사령부로 돌아온 디에고는 그토록 기다리던 선임 전술 장교로 승진했다.  그러나 그의 영광은 오래가지 못했다. 뉴로파의 습격 이후 림텍"
-" 수용소에서 조너스와 또 다른 죄수가 탈출했다는 소식을 들었기 때문이다.  이 탈출은 림텍에 망신이었고 병사들의 사기를 꺾었다.  더욱 "
-"충격적인 것은 밀애그로가 뉴프로비던스 훈련 시설에서 학살을 벌여 무방비의 컴봇 승무원 수십 명을 죽였다는 보고였다."
+msgid "Upon his return to Basecomm, Diego received a long-awaited promotion to Senior Tactical Officer.  However, Diego's moment of glory was short-lived, as he learned that Jonus and another prisoner had escaped from a Rimtech prison camp in the aftermath of a Neuropa raid.  The escape was both an embarrassment to Rimtech, and demoralizing to its troops.  Even more appalling were reports that Mil-Agro had led a massacre at the New Providence training facility, slaughtering scores of defenseless combot crews."
+msgstr "기지사령부로 돌아온 디에고는 그토록 기다리던 선임 전술 장교로 승진했다.  그러나 그의 영광은 오래가지 못했다. 뉴로파의 습격 이후 림텍 수용소에서 조너스와 또 다른 죄수가 탈출했다는 소식을 들었기 때문이다.  이 탈출은 림텍에 망신이었고 병사들의 사기를 꺾었다.  더욱 충격적인 것은 밀애그로가 뉴프로비던스 훈련 시설에서 학살을 벌여 무방비의 컴봇 승무원 수십 명을 죽였다는 보고였다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (X_05)
 #: TBD/X_05/MissionInfo.tbd:0x04C4 TBD/X_05/gobjects.tbd:0x3024
@@ -3145,16 +2971,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_06)
 #: TBD/X_06/MissionInfo.tbd:0x0304 TBD/X_06/gobjects.tbd:0x5CA0
-msgid ""
-"Although the Enhancer had been captured, during the ensuing evacuation "
-"Diego's squad had been viciously attacked by newly arrived Mil-Agro forces."
-"  Issadora's combot was one of those that did not return from Ty's Gulch.  "
-"CTO Hansen listed her as a casualty, but Diego clung desperately to the hope"
-" that she was alive."
-msgstr ""
-"강화 장치는 확보했지만, 이어진 철수 과정에서 디에고의 부대는 새로 도착한 밀애그로군의 맹렬한 공격을 받았다.  타이 협곡에서 돌아오지 "
-"못한 컴봇 중 하나가 이사도라의 컴봇이었다.  한센 CTO는 그녀를 사상자로 기록했지만, 디에고는 그녀가 살아 있다는 희망에 필사적으로 "
-"매달렸다."
+msgid "Although the Enhancer had been captured, during the ensuing evacuation Diego's squad had been viciously attacked by newly arrived Mil-Agro forces.  Issadora's combot was one of those that did not return from Ty's Gulch.  CTO Hansen listed her as a casualty, but Diego clung desperately to the hope that she was alive."
+msgstr "강화 장치는 확보했지만, 이어진 철수 과정에서 디에고의 부대는 새로 도착한 밀애그로군의 맹렬한 공격을 받았다.  타이 협곡에서 돌아오지 못한 컴봇 중 하나가 이사도라의 컴봇이었다.  한센 CTO는 그녀를 사상자로 기록했지만, 디에고는 그녀가 살아 있다는 희망에 필사적으로 매달렸다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (X_06)
 #: TBD/X_06/MissionInfo.tbd:0x0442 TBD/X_06/gobjects.tbd:0x5DDE
@@ -3219,8 +3037,7 @@ msgstr ""
 "다섯 시간 안에 출전해야 하는데 잠을 못 이루겠다. 머릿속이 너무 복잡하다. 임무를 생각해야 하는데 이사도라 생각만 난다. 우리는 너무 가까워졌다. 그 누구보다도 가까워졌다. 그녀도 같은 마음일 것 같지만, 그 얘기를 꺼낼 수가 없다. CTO 한센이 알게 되는 위험은 감수할 수 없다. 그가 알면 그녀를 순식간에 내 지휘에서 빼 버릴 것이다. 전쟁에서 감정적인 애착이란 자리가 없다. 뭐, 모든 게 끝나면 또 모를 일이지만."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_06); 미션 목표/힌트 문구 (한 줄) (Y_07)
-#: TBD/X_06/MissionInfo.tbd:0x0C8C TBD/X_06/gobjects.tbd:0x6628
-#: TBD/Y_07/MissionInfo.tbd:0x096E TBD/Y_07/gobjects.tbd:0x45FA
+#: TBD/X_06/MissionInfo.tbd:0x0C8C TBD/X_06/gobjects.tbd:0x6628 TBD/Y_07/MissionInfo.tbd:0x096E TBD/Y_07/gobjects.tbd:0x45FA
 msgid "OVERSEER: Attack Enhancer Captured!"
 msgstr "오버시어: 공격 강화 장치 점령!"
 
@@ -3240,8 +3057,7 @@ msgid "Enemy has been defeated"
 msgstr "적이 격파되었다"
 
 #. 미션 목표/힌트 문구 (한 줄) (X_06); 미션 목표/힌트 문구 (한 줄) (Y_07)
-#: TBD/X_06/MissionInfo.tbd:0x0D62 TBD/X_06/gobjects.tbd:0x66FE
-#: TBD/Y_07/MissionInfo.tbd:0x09F8 TBD/Y_07/gobjects.tbd:0x4684
+#: TBD/X_06/MissionInfo.tbd:0x0D62 TBD/X_06/gobjects.tbd:0x66FE TBD/Y_07/MissionInfo.tbd:0x09F8 TBD/Y_07/gobjects.tbd:0x4684
 msgid "Capture Attack Enhancer"
 msgstr "공격 강화 장치 점령"
 
@@ -3261,8 +3077,7 @@ msgid "Blast Off with Diego Crew"
 msgstr "디에고 승무원과 발진하십시오."
 
 #. 미션 목표/힌트 문구 (한 줄) (X_06); 미션 목표/힌트 문구 (한 줄) (X_08)
-#: TBD/X_06/MissionInfo.tbd:0x0DC0 TBD/X_06/gobjects.tbd:0x675C
-#: TBD/X_08/MissionInfo.tbd:0x07F8 TBD/X_08/gobjects.tbd:0x62A4
+#: TBD/X_06/MissionInfo.tbd:0x0DC0 TBD/X_06/gobjects.tbd:0x675C TBD/X_08/MissionInfo.tbd:0x07F8 TBD/X_08/gobjects.tbd:0x62A4
 msgid "Enhancer captured"
 msgstr "강화 장치 점령"
 
@@ -3301,16 +3116,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_07)
 #: TBD/X_07/MissionInfo.tbd:0x0344 TBD/X_07/gobjects.tbd:0x55FC
-msgid ""
-"Although successful in his objectives, it was a hollow victory for Diego. "
-"The Rimtech prisoners he rescued included members of Issadora's crew. They "
-"reported that they had been attacked by a Mil-Agro combot codenamed "
-"\"Akiri's Hitmen\" and left for dead. They also confirmed what Diego had "
-"refused to accept: Issadora was dead."
-msgstr ""
-"목표는 달성했지만, 디에고에게는 허무한 승리였다. 그가 구한 림텍 포로 중에는 이사도라의 승무원도 있었다. 그들은 \"아키리의 "
-"살수단\"이라는 밀애그로 컴봇에게 습격을 받고 죽은 채 버려졌다고 말했다. 그들은 디에고가 받아들이기를 거부했던 사실, 즉 이사도라가 "
-"죽었다는 것도 확인해 주었다."
+msgid "Although successful in his objectives, it was a hollow victory for Diego. The Rimtech prisoners he rescued included members of Issadora's crew. They reported that they had been attacked by a Mil-Agro combot codenamed \"Akiri's Hitmen\" and left for dead. They also confirmed what Diego had refused to accept: Issadora was dead."
+msgstr "목표는 달성했지만, 디에고에게는 허무한 승리였다. 그가 구한 림텍 포로 중에는 이사도라의 승무원도 있었다. 그들은 \"아키리의 살수단\"이라는 밀애그로 컴봇에게 습격을 받고 죽은 채 버려졌다고 말했다. 그들은 디에고가 받아들이기를 거부했던 사실, 즉 이사도라가 죽었다는 것도 확인해 주었다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (X_07)
 #: TBD/X_07/MissionInfo.tbd:0x048A TBD/X_07/gobjects.tbd:0x5742
@@ -3336,8 +3143,8 @@ msgstr ""
 "* EMP 몸체\n"
 "* 장갑 몸체\n"
 "* 포인트 방어 체계\n"
-"* 레일건 위상 차지 포탑\n"
-"* 레일건 정찰 기둥 일제사격"
+"* 레일건 위상 충전 포탑\n"
+"* 레일건 탐지봉 일제사격"
 
 #. 미션 개인 일지(로그, 여러 줄) (X_07)
 #: TBD/X_07/MissionInfo.tbd:0x059A TBD/X_07/gobjects.tbd:0x5852
@@ -3449,15 +3256,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_08)
 #: TBD/X_08/MissionInfo.tbd:0x0282 TBD/X_08/gobjects.tbd:0x5D2E
-msgid ""
-"Although he succeeded in routing the Mil-Agro forces, Diego did not find "
-"Akiri's Assassins.  He believed he had lost his chance to avenge Issadora "
-"and his world was collapsing.  He had disobeyed direct orders, lied to his "
-"superiors, and fully expected he would never be allowed to pilot a combot "
-"again."
-msgstr ""
-"밀애그로군을 격파하는 데는 성공했지만, 디에고는 아키리의 암살단을 찾지 못했다.  이사도라의 복수를 할 기회를 잃었다고 생각한 그는 "
-"무너지고 있었다.  그는 직접 명령을 어겼고, 상관에게 거짓을 고했으며, 다시는 컴봇을 조종하지 못할 것이라 굳게 믿었다."
+msgid "Although he succeeded in routing the Mil-Agro forces, Diego did not find Akiri's Assassins.  He believed he had lost his chance to avenge Issadora and his world was collapsing.  He had disobeyed direct orders, lied to his superiors, and fully expected he would never be allowed to pilot a combot again."
+msgstr "밀애그로군을 격파하는 데는 성공했지만, 디에고는 아키리의 암살단을 찾지 못했다.  이사도라의 복수를 할 기회를 잃었다고 생각한 그는 무너지고 있었다.  그는 직접 명령을 어겼고, 상관에게 거짓을 고했으며, 다시는 컴봇을 조종하지 못할 것이라 굳게 믿었다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (X_08)
 #: TBD/X_08/MissionInfo.tbd:0x03B2 TBD/X_08/gobjects.tbd:0x5E5E
@@ -3468,7 +3268,7 @@ msgid ""
 msgstr ""
 "\n"
 "배경\n"
-"* 정찰 기둥 일제사격은 재충전이 빠르며 지형을 드러내는 영상 기둥 다섯 개를 지표 어디로든 발사한다."
+"* 탐지봉 일제사격은 재충전이 빠르며 지형을 드러내는 영상 기둥 다섯 개를 지표 어디로든 발사한다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_08)
 #: TBD/X_08/MissionInfo.tbd:0x0434 TBD/X_08/gobjects.tbd:0x5EE0
@@ -3556,16 +3356,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_09)
 #: TBD/X_09/MissionInfo.tbd:0x0200 TBD/X_09/gobjects.tbd:0x6210
-msgid ""
-"Unaware that Diego had disobeyed Hansen's original orders to defend "
-"BaseComm, the surviving Rimtech Board members promoted him to CTO of "
-"Rimtech.  Presiding over Rimtech's combat forces had long been Diego's "
-"dream.  Ironically, having attained it, all it meant to him was having the "
-"resources and authority to avenge Issadora's death."
-msgstr ""
-"디에고가 기지사령부 방어라는 한센의 본래 명령을 어겼다는 사실을 모른 채, 살아남은 림텍 이사회는 그를 림텍 CTO로 승진시켰다.  림텍"
-" 전투 부대를 지휘하는 것은 오래도록 디에고의 꿈이었다.  아이러니하게도 그것을 얻은 뒤 그에게 남은 의미라곤 이사도라의 죽음을 복수할 "
-"자원과 권한뿐이었다."
+msgid "Unaware that Diego had disobeyed Hansen's original orders to defend BaseComm, the surviving Rimtech Board members promoted him to CTO of Rimtech.  Presiding over Rimtech's combat forces had long been Diego's dream.  Ironically, having attained it, all it meant to him was having the resources and authority to avenge Issadora's death."
+msgstr "디에고가 기지사령부 방어라는 한센의 본래 명령을 어겼다는 사실을 모른 채, 살아남은 림텍 이사회는 그를 림텍 CTO로 승진시켰다.  림텍 전투 부대를 지휘하는 것은 오래도록 디에고의 꿈이었다.  아이러니하게도 그것을 얻은 뒤 그에게 남은 의미라곤 이사도라의 죽음을 복수할 자원과 권한뿐이었다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (X_09)
 #: TBD/X_09/MissionInfo.tbd:0x0350 TBD/X_09/gobjects.tbd:0x6360
@@ -3635,20 +3427,8 @@ msgstr "C.S. 콥"
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (X_10)
 #: TBD/X_10/MissionInfo.tbd:0x0000 TBD/X_10/gobjects.tbd:0x76D0
-msgid ""
-"In contrast to its unsuccessful operations on other Hedoth planets, Rimtech "
-"had almost completely conquered Hedoth Prime.  Only one sector of that world"
-" remained under Mil-Agro control, and Rimtech wanted exclusive control.  In "
-"a move perceived by the Board as an act of supreme bravery, but actually "
-"motivated by intelligence reports that Akiri's Assassins were in that "
-"region, Diego personally assumed command of the Rimtech forces there.  "
-"Undisputed mastery of Hedoth Prime was strategically sound, but eliminating "
-"Akiri's Assassins was all that mattered to Diego."
-msgstr ""
-"다른 헤도스 행성에서의 실패와 달리, 림텍은 헤도스 프라임을 거의 완전히 정복했다. 그 행성에서 밀애그로 통제 아래 남은 구역은 단 한 "
-"곳뿐이었고, 림텍은 그곳의 독점적 장악을 원했다. 이사회는 이를 최고의 용맹으로 여겼지만, 실제 동기는 그 지역에 아키리의 암살단이 "
-"있다는 첩보였다. 디에고는 직접 그곳의 림텍 부대 지휘를 맡았다. 헤도스 프라임의 확고한 장악은 전략적으로 옳았지만, 디에고에게 중요한 "
-"것은 아키리의 암살단을 없애는 일뿐이었다."
+msgid "In contrast to its unsuccessful operations on other Hedoth planets, Rimtech had almost completely conquered Hedoth Prime.  Only one sector of that world remained under Mil-Agro control, and Rimtech wanted exclusive control.  In a move perceived by the Board as an act of supreme bravery, but actually motivated by intelligence reports that Akiri's Assassins were in that region, Diego personally assumed command of the Rimtech forces there.  Undisputed mastery of Hedoth Prime was strategically sound, but eliminating Akiri's Assassins was all that mattered to Diego."
+msgstr "다른 헤도스 행성에서의 실패와 달리, 림텍은 헤도스 프라임을 거의 완전히 정복했다. 그 행성에서 밀애그로 통제 아래 남은 구역은 단 한 곳뿐이었고, 림텍은 그곳의 독점적 장악을 원했다. 이사회는 이를 최고의 용맹으로 여겼지만, 실제 동기는 그 지역에 아키리의 암살단이 있다는 첩보였다. 디에고는 직접 그곳의 림텍 부대 지휘를 맡았다. 헤도스 프라임의 확고한 장악은 전략적으로 옳았지만, 디에고에게 중요한 것은 아키리의 암살단을 없애는 일뿐이었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (X_10)
 #: TBD/X_10/MissionInfo.tbd:0x0238 TBD/X_10/gobjects.tbd:0x7908
@@ -3667,9 +3447,7 @@ msgstr ""
 
 #. 미션 목표/힌트 문구 (한 줄) (X_10); 미션 목표/힌트 문구 (한 줄) (Y_10); 미션 목표/힌트 문구 (한 줄)
 #. (Z_10)
-#: TBD/X_10/MissionInfo.tbd:0x0280 TBD/X_10/gobjects.tbd:0x7950
-#: TBD/Y_10/MissionInfo.tbd:0x0422 TBD/Y_10/gobjects.tbd:0x5DEE
-#: TBD/Z_10/MissionInfo.tbd:0x04D0 TBD/Z_10/gobjects.tbd:0xB6B8
+#: TBD/X_10/MissionInfo.tbd:0x0280 TBD/X_10/gobjects.tbd:0x7950 TBD/Y_10/MissionInfo.tbd:0x0422 TBD/Y_10/gobjects.tbd:0x5DEE TBD/Z_10/MissionInfo.tbd:0x04D0 TBD/Z_10/gobjects.tbd:0xB6B8
 msgid "Campaign Completed!"
 msgstr "캠페인 완료!"
 
@@ -3726,8 +3504,7 @@ msgid "Destroy Mil-Agro presence"
 msgstr "밀애그로 세력 소멸"
 
 #. 미션 등장 인물/크루 이름 (한 줄) (X_10); 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
-#: MFatigue.exe:0xE0EDC TBD/X_10/MissionInfo.tbd:0x081E
-#: TBD/X_10/gobjects.tbd:0x7EEE
+#: MFatigue.exe:0xE0EDC TBD/X_10/MissionInfo.tbd:0x081E TBD/X_10/gobjects.tbd:0x7EEE
 msgid "Akiri"
 msgstr "아키리"
 
@@ -3761,17 +3538,11 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_01)
 #: TBD/Y_01/MissionInfo.tbd:0x03D0 TBD/Y_01/gobjects.tbd:0x13EC
-msgid ""
-"Upon successful completion of his mission, Stefan was assigned to the "
-"command of Brik Cob, a senior Taskmaster.  Stefan's relation to the Angelus "
-"family made him a target of disdain."
-msgstr ""
-"임무를 성공적으로 마친 스테판은 선임 감독관인 브릭 콥의 지휘 아래 배치되었다.  앤젤러스 가문과의 혈연 탓에 스테판은 멸시의 대상이 "
-"되었다."
+msgid "Upon successful completion of his mission, Stefan was assigned to the command of Brik Cob, a senior Taskmaster.  Stefan's relation to the Angelus family made him a target of disdain."
+msgstr "임무를 성공적으로 마친 스테판은 선임 감독관인 브릭 콥의 지휘 아래 배치되었다.  앤젤러스 가문과의 혈연 탓에 스테판은 멸시의 대상이 되었다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Y_01); 미션 BACKGROUND 배경 설명 (여러 줄) (Z_01)
-#: TBD/Y_01/MissionInfo.tbd:0x0488 TBD/Y_01/gobjects.tbd:0x14A4
-#: TBD/Z_01/MissionInfo.tbd:0x04F0 TBD/Z_01/gobjects.tbd:0x2CCC
+#: TBD/Y_01/MissionInfo.tbd:0x0488 TBD/Y_01/gobjects.tbd:0x14A4 TBD/Z_01/MissionInfo.tbd:0x04F0 TBD/Z_01/gobjects.tbd:0x2CCC
 msgid ""
 "\n"
 "BACKGROUND\n"
@@ -3806,25 +3577,12 @@ msgstr ""
 
 #. 미션 성공/실패 결과 메시지 (한 줄) (Y_01); 미션 성공/실패 결과 메시지 (한 줄) (Y_02); 미션 성공/실패 결과 메시지
 #. (한 줄) (Y_04); 미션 성공/실패 결과 메시지 (한 줄) (Y_07); 미션 성공/실패 결과 메시지 (한 줄) (Y_08)
-#: TBD/Y_01/MissionInfo.tbd:0x0ACA TBD/Y_01/gobjects.tbd:0x1AE6
-#: TBD/Y_02/MissionInfo.tbd:0x0D52 TBD/Y_02/gobjects.tbd:0x33FA
-#: TBD/Y_04/MissionInfo.tbd:0x078C TBD/Y_04/gobjects.tbd:0x4D90
-#: TBD/Y_07/MissionInfo.tbd:0x091E TBD/Y_07/gobjects.tbd:0x45AA
-#: TBD/Y_08/MissionInfo.tbd:0x063C TBD/Y_08/gobjects.tbd:0x5024
+#: TBD/Y_01/MissionInfo.tbd:0x0ACA TBD/Y_01/gobjects.tbd:0x1AE6 TBD/Y_02/MissionInfo.tbd:0x0D52 TBD/Y_02/gobjects.tbd:0x33FA TBD/Y_04/MissionInfo.tbd:0x078C TBD/Y_04/gobjects.tbd:0x4D90 TBD/Y_07/MissionInfo.tbd:0x091E TBD/Y_07/gobjects.tbd:0x45AA TBD/Y_08/MissionInfo.tbd:0x063C TBD/Y_08/gobjects.tbd:0x5024
 msgid "Enemy has been eliminated! - MISSION COMPLETE"
 msgstr "적 섬멸! - 임무 완료"
 
 #. 미션 성공/실패 결과 메시지 (여러 미션/파일)
-#: TBD/Y_01/MissionInfo.tbd:0x0AF8 TBD/Y_01/gobjects.tbd:0x1B14
-#: TBD/Y_02/MissionInfo.tbd:0x0D80 TBD/Y_02/gobjects.tbd:0x3428
-#: TBD/Y_03/MissionInfo.tbd:0x0AE8 TBD/Y_03/gobjects.tbd:0x3F1C
-#: TBD/Y_04/MissionInfo.tbd:0x07BA TBD/Y_04/gobjects.tbd:0x4DBE
-#: TBD/Y_05/MissionInfo.tbd:0x0724 TBD/Y_05/gobjects.tbd:0x4BFC
-#: TBD/Y_06/MissionInfo.tbd:0x076C TBD/Y_06/gobjects.tbd:0xAB04
-#: TBD/Y_07/MissionInfo.tbd:0x094C TBD/Y_07/gobjects.tbd:0x45D8
-#: TBD/Y_08/MissionInfo.tbd:0x066A TBD/Y_08/gobjects.tbd:0x5052
-#: TBD/Y_09/MissionInfo.tbd:0x0C0A TBD/Y_09/gobjects.tbd:0x7F7A
-#: TBD/Y_10/MissionInfo.tbd:0x070C TBD/Y_10/gobjects.tbd:0x60D8
+#: TBD/Y_01/MissionInfo.tbd:0x0AF8 TBD/Y_01/gobjects.tbd:0x1B14 TBD/Y_02/MissionInfo.tbd:0x0D80 TBD/Y_02/gobjects.tbd:0x3428 TBD/Y_03/MissionInfo.tbd:0x0AE8 TBD/Y_03/gobjects.tbd:0x3F1C TBD/Y_04/MissionInfo.tbd:0x07BA TBD/Y_04/gobjects.tbd:0x4DBE TBD/Y_05/MissionInfo.tbd:0x0724 TBD/Y_05/gobjects.tbd:0x4BFC TBD/Y_06/MissionInfo.tbd:0x076C TBD/Y_06/gobjects.tbd:0xAB04 TBD/Y_07/MissionInfo.tbd:0x094C TBD/Y_07/gobjects.tbd:0x45D8 TBD/Y_08/MissionInfo.tbd:0x066A TBD/Y_08/gobjects.tbd:0x5052 TBD/Y_09/MissionInfo.tbd:0x0C0A TBD/Y_09/gobjects.tbd:0x7F7A TBD/Y_10/MissionInfo.tbd:0x070C TBD/Y_10/gobjects.tbd:0x60D8
 msgid "Stefan has died - MISSION FAILED"
 msgstr "스테판 사망 - 임무 실패"
 
@@ -3834,32 +3592,13 @@ msgid "Destroy our Foes"
 msgstr "적 전멸"
 
 #. 미션 목표/힌트 문구 (여러 미션/파일)
-#: TBD/Y_01/MissionInfo.tbd:0x0B32 TBD/Y_01/gobjects.tbd:0x1B4E
-#: TBD/Y_02/MissionInfo.tbd:0x0DDA TBD/Y_02/gobjects.tbd:0x3482
-#: TBD/Y_03/MissionInfo.tbd:0x0B78 TBD/Y_03/gobjects.tbd:0x3FAC
-#: TBD/Y_04/MissionInfo.tbd:0x0854 TBD/Y_04/gobjects.tbd:0x4E58
-#: TBD/Y_05/MissionInfo.tbd:0x07AE TBD/Y_05/gobjects.tbd:0x4C86
-#: TBD/Y_06/MissionInfo.tbd:0x087E TBD/Y_06/gobjects.tbd:0xAC16
-#: TBD/Y_07/MissionInfo.tbd:0x09E4 TBD/Y_07/gobjects.tbd:0x4670
-#: TBD/Y_08/MissionInfo.tbd:0x06CE TBD/Y_08/gobjects.tbd:0x50B6
-#: TBD/Y_09/MissionInfo.tbd:0x0CEE TBD/Y_09/gobjects.tbd:0x805E
+#: TBD/Y_01/MissionInfo.tbd:0x0B32 TBD/Y_01/gobjects.tbd:0x1B4E TBD/Y_02/MissionInfo.tbd:0x0DDA TBD/Y_02/gobjects.tbd:0x3482 TBD/Y_03/MissionInfo.tbd:0x0B78 TBD/Y_03/gobjects.tbd:0x3FAC TBD/Y_04/MissionInfo.tbd:0x0854 TBD/Y_04/gobjects.tbd:0x4E58 TBD/Y_05/MissionInfo.tbd:0x07AE TBD/Y_05/gobjects.tbd:0x4C86 TBD/Y_06/MissionInfo.tbd:0x087E TBD/Y_06/gobjects.tbd:0xAC16 TBD/Y_07/MissionInfo.tbd:0x09E4 TBD/Y_07/gobjects.tbd:0x4670 TBD/Y_08/MissionInfo.tbd:0x06CE TBD/Y_08/gobjects.tbd:0x50B6 TBD/Y_09/MissionInfo.tbd:0x0CEE TBD/Y_09/gobjects.tbd:0x805E
 msgid "Stefan must survive"
 msgstr "스테판 생존"
 
 #. 미션 등장 인물/크루 이름 (여러 미션/파일); 미션 목표/힌트 문구 (한 줄) (Z_10); 스커미시 크루/팀/함선 이름 (게임
 #. 폰트, 고정 슬롯, 한 줄)
-#: MFatigue.exe:0xE0EF8 TBD/Y_01/MissionInfo.tbd:0x0B72
-#: TBD/Y_01/gobjects.tbd:0x1B8E TBD/Y_02/MissionInfo.tbd:0x0E2E
-#: TBD/Y_02/gobjects.tbd:0x34D6 TBD/Y_03/MissionInfo.tbd:0x0BCC
-#: TBD/Y_03/gobjects.tbd:0x4000 TBD/Y_04/MissionInfo.tbd:0x08BE
-#: TBD/Y_04/gobjects.tbd:0x4EC2 TBD/Y_05/MissionInfo.tbd:0x0802
-#: TBD/Y_05/gobjects.tbd:0x4CDA TBD/Y_06/MissionInfo.tbd:0x0984
-#: TBD/Y_06/gobjects.tbd:0xAD1C TBD/Y_07/MissionInfo.tbd:0x0A52
-#: TBD/Y_07/gobjects.tbd:0x46DE TBD/Y_08/MissionInfo.tbd:0x0736
-#: TBD/Y_08/gobjects.tbd:0x511E TBD/Y_09/MissionInfo.tbd:0x0D66
-#: TBD/Y_09/gobjects.tbd:0x80D6 TBD/Y_10/MissionInfo.tbd:0x0864
-#: TBD/Y_10/gobjects.tbd:0x6230 TBD/Z_10/MissionInfo.tbd:0x09C6
-#: TBD/Z_10/gobjects.tbd:0xBBAE
+#: MFatigue.exe:0xE0EF8 TBD/Y_01/MissionInfo.tbd:0x0B72 TBD/Y_01/gobjects.tbd:0x1B8E TBD/Y_02/MissionInfo.tbd:0x0E2E TBD/Y_02/gobjects.tbd:0x34D6 TBD/Y_03/MissionInfo.tbd:0x0BCC TBD/Y_03/gobjects.tbd:0x4000 TBD/Y_04/MissionInfo.tbd:0x08BE TBD/Y_04/gobjects.tbd:0x4EC2 TBD/Y_05/MissionInfo.tbd:0x0802 TBD/Y_05/gobjects.tbd:0x4CDA TBD/Y_06/MissionInfo.tbd:0x0984 TBD/Y_06/gobjects.tbd:0xAD1C TBD/Y_07/MissionInfo.tbd:0x0A52 TBD/Y_07/gobjects.tbd:0x46DE TBD/Y_08/MissionInfo.tbd:0x0736 TBD/Y_08/gobjects.tbd:0x511E TBD/Y_09/MissionInfo.tbd:0x0D66 TBD/Y_09/gobjects.tbd:0x80D6 TBD/Y_10/MissionInfo.tbd:0x0864 TBD/Y_10/gobjects.tbd:0x6230 TBD/Z_10/MissionInfo.tbd:0x09C6 TBD/Z_10/gobjects.tbd:0xBBAE
 msgid "Stefan"
 msgstr "스테판"
 
@@ -3894,13 +3633,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_02)
 #: TBD/Y_02/MissionInfo.tbd:0x0244 TBD/Y_02/gobjects.tbd:0x28EC
-msgid ""
-"Although successful, the mission had been punishing.  Stefan was surprised "
-"by the efforts of his staff, and particularly Akiri, whose loyalty and "
-"effort far exceeded what he had expected from forced conscripts."
-msgstr ""
-"성공했지만 이번 임무는 혹독했다.  스테판은 부하들의 노력에 놀랐고, 특히 아키리의 충성과 노력은 강제 징집병에게 기대할 수 있는 수준을"
-" 훨씬 뛰어넘었다."
+msgid "Although successful, the mission had been punishing.  Stefan was surprised by the efforts of his staff, and particularly Akiri, whose loyalty and effort far exceeded what he had expected from forced conscripts."
+msgstr "성공했지만 이번 임무는 혹독했다.  스테판은 부하들의 노력에 놀랐고, 특히 아키리의 충성과 노력은 강제 징집병에게 기대할 수 있는 수준을 훨씬 뛰어넘었다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Y_02)
 #: TBD/Y_02/MissionInfo.tbd:0x0318 TBD/Y_02/gobjects.tbd:0x29C0
@@ -3934,14 +3668,14 @@ msgstr ""
 "* 교전지로 이동하는 동안 사령관은 위성 지도에서 유닛을 사전 건설할 수 있다.  물질 변환기가 착륙하면 이 유닛들이 즉시 타이트빔으로 지정 위치에 투입된다.\n"
 "* 일부 구조물은 보전 역장을 방출해 다른 구조물에 방패를 제공한다.  이로써 방어 고리가 생긴다.  방어 중계기는 방어 고리가 교차하면 그 범위를 넓힌다.\n"
 "* 드릴 트럭은 지하 굴착에 쓰인다.\n"
-"* 정찰 기둥은 지표와 지하의 지형을 동시에 드러낸다.\n"
+"* 탐지봉은 지표와 지하의 지형을 동시에 드러낸다.\n"
 "\n"
 "기술 발전\n"
 "* 파워 건 다리\n"
 "* 드릴 트럭\n"
 "* 승강기\n"
 "* 데이터 중계기\n"
-"* 정찰 기둥"
+"* 탐지봉"
 
 #. 미션 개인 일지(로그, 여러 줄) (Y_02)
 #: TBD/Y_02/MissionInfo.tbd:0x072C TBD/Y_02/gobjects.tbd:0x2DD4
@@ -3982,11 +3716,7 @@ msgstr ""
 
 #. 미션 성공/실패 결과 메시지 (한 줄) (Y_02); 미션 성공/실패 결과 메시지 (한 줄) (Y_03); 미션 성공/실패 결과 메시지
 #. (한 줄) (Y_04); 미션 성공/실패 결과 메시지 (한 줄) (Y_08); 미션 성공/실패 결과 메시지 (한 줄) (Y_10)
-#: TBD/Y_02/MissionInfo.tbd:0x0DA2 TBD/Y_02/gobjects.tbd:0x344A
-#: TBD/Y_03/MissionInfo.tbd:0x0B0A TBD/Y_03/gobjects.tbd:0x3F3E
-#: TBD/Y_04/MissionInfo.tbd:0x07DC TBD/Y_04/gobjects.tbd:0x4DE0
-#: TBD/Y_08/MissionInfo.tbd:0x068C TBD/Y_08/gobjects.tbd:0x5074
-#: TBD/Y_10/MissionInfo.tbd:0x072E TBD/Y_10/gobjects.tbd:0x60FA
+#: TBD/Y_02/MissionInfo.tbd:0x0DA2 TBD/Y_02/gobjects.tbd:0x344A TBD/Y_03/MissionInfo.tbd:0x0B0A TBD/Y_03/gobjects.tbd:0x3F3E TBD/Y_04/MissionInfo.tbd:0x07DC TBD/Y_04/gobjects.tbd:0x4DE0 TBD/Y_08/MissionInfo.tbd:0x068C TBD/Y_08/gobjects.tbd:0x5074 TBD/Y_10/MissionInfo.tbd:0x072E TBD/Y_10/gobjects.tbd:0x60FA
 msgid "Akiri has died - MISSION FAILED"
 msgstr "아키리 사망 - 임무 실패"
 
@@ -3997,24 +3727,12 @@ msgstr "적 전멸"
 
 #. 미션 목표/힌트 문구 (한 줄) (Y_02); 미션 목표/힌트 문구 (한 줄) (Y_03); 미션 목표/힌트 문구 (한 줄)
 #. (Y_04); 미션 목표/힌트 문구 (한 줄) (Y_08); 미션 목표/힌트 문구 (한 줄) (Y_10)
-#: TBD/Y_02/MissionInfo.tbd:0x0DEE TBD/Y_02/gobjects.tbd:0x3496
-#: TBD/Y_03/MissionInfo.tbd:0x0B8C TBD/Y_03/gobjects.tbd:0x3FC0
-#: TBD/Y_04/MissionInfo.tbd:0x0868 TBD/Y_04/gobjects.tbd:0x4E6C
-#: TBD/Y_08/MissionInfo.tbd:0x06E2 TBD/Y_08/gobjects.tbd:0x50CA
-#: TBD/Y_10/MissionInfo.tbd:0x07E0 TBD/Y_10/gobjects.tbd:0x61AC
+#: TBD/Y_02/MissionInfo.tbd:0x0DEE TBD/Y_02/gobjects.tbd:0x3496 TBD/Y_03/MissionInfo.tbd:0x0B8C TBD/Y_03/gobjects.tbd:0x3FC0 TBD/Y_04/MissionInfo.tbd:0x0868 TBD/Y_04/gobjects.tbd:0x4E6C TBD/Y_08/MissionInfo.tbd:0x06E2 TBD/Y_08/gobjects.tbd:0x50CA TBD/Y_10/MissionInfo.tbd:0x07E0 TBD/Y_10/gobjects.tbd:0x61AC
 msgid "Akiri must survive"
 msgstr "아키리 생존"
 
 #. 미션 목표/힌트 문구 (여러 미션/파일)
-#: TBD/Y_02/MissionInfo.tbd:0x0E0A TBD/Y_02/gobjects.tbd:0x34B2
-#: TBD/Y_03/MissionInfo.tbd:0x0BA8 TBD/Y_03/gobjects.tbd:0x3FDC
-#: TBD/Y_04/MissionInfo.tbd:0x089A TBD/Y_04/gobjects.tbd:0x4E9E
-#: TBD/Y_05/MissionInfo.tbd:0x07DE TBD/Y_05/gobjects.tbd:0x4CB6
-#: TBD/Y_06/MissionInfo.tbd:0x0868 TBD/Y_06/gobjects.tbd:0xAC00
-#: TBD/Y_07/MissionInfo.tbd:0x0A2E TBD/Y_07/gobjects.tbd:0x46BA
-#: TBD/Y_08/MissionInfo.tbd:0x0712 TBD/Y_08/gobjects.tbd:0x50FA
-#: TBD/Y_09/MissionInfo.tbd:0x0D42 TBD/Y_09/gobjects.tbd:0x80B2
-#: TBD/Y_10/MissionInfo.tbd:0x0838 TBD/Y_10/gobjects.tbd:0x6204
+#: TBD/Y_02/MissionInfo.tbd:0x0E0A TBD/Y_02/gobjects.tbd:0x34B2 TBD/Y_03/MissionInfo.tbd:0x0BA8 TBD/Y_03/gobjects.tbd:0x3FDC TBD/Y_04/MissionInfo.tbd:0x089A TBD/Y_04/gobjects.tbd:0x4E9E TBD/Y_05/MissionInfo.tbd:0x07DE TBD/Y_05/gobjects.tbd:0x4CB6 TBD/Y_06/MissionInfo.tbd:0x0868 TBD/Y_06/gobjects.tbd:0xAC00 TBD/Y_07/MissionInfo.tbd:0x0A2E TBD/Y_07/gobjects.tbd:0x46BA TBD/Y_08/MissionInfo.tbd:0x0712 TBD/Y_08/gobjects.tbd:0x50FA TBD/Y_09/MissionInfo.tbd:0x0D42 TBD/Y_09/gobjects.tbd:0x80B2 TBD/Y_10/MissionInfo.tbd:0x0838 TBD/Y_10/gobjects.tbd:0x6204
 msgid "You were eliminated."
 msgstr "전멸했습니다."
 
@@ -4051,14 +3769,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_03)
 #: TBD/Y_03/MissionInfo.tbd:0x03B6 TBD/Y_03/gobjects.tbd:0x37EA
-msgid ""
-"The success of Stefan and Akiri challenged the strategic theories of Brik "
-"Cob, who expected few if any of the new recruits to survive the mission.  "
-"Afterwards, Brik would give Stefan the toughest assignments, curious to see "
-"which one would break him."
-msgstr ""
-"스테판과 아키리의 성공은 브릭 콥의 전략 이론을 뒤흔들었다.  브릭은 신병들이 임무에서 살아남는 이가 거의 없으리라 생각했었다.  그 후"
-" 브릭은 스테판에게 가장 힘든 임무들을 맡겼고, 어느 임무에서 그가 무너지는지 궁금해했다."
+msgid "The success of Stefan and Akiri challenged the strategic theories of Brik Cob, who expected few if any of the new recruits to survive the mission.  Afterwards, Brik would give Stefan the toughest assignments, curious to see which one would break him."
+msgstr "스테판과 아키리의 성공은 브릭 콥의 전략 이론을 뒤흔들었다.  브릭은 신병들이 임무에서 살아남는 이가 거의 없으리라 생각했었다.  그 후 브릭은 스테판에게 가장 힘든 임무들을 맡겼고, 어느 임무에서 그가 무너지는지 궁금해했다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Y_03)
 #: TBD/Y_03/MissionInfo.tbd:0x04B2 TBD/Y_03/gobjects.tbd:0x38E6
@@ -4087,7 +3799,7 @@ msgstr ""
 "기술 발전\n"
 "* 개틀링 팔\n"
 "* 파워 실드 다리\n"
-"* 정찰 몸체\n"
+"* 탐지 몸체\n"
 "* 이동식 포병\n"
 "* 이동식 벽 기관포 포탑\n"
 "* 이동식 벽 레이저 포탑\n"
@@ -4164,16 +3876,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_04)
 #: TBD/Y_04/MissionInfo.tbd:0x02F4 TBD/Y_04/gobjects.tbd:0x48F8
-msgid ""
-"With each mission more difficult and dangerous than the last, Stefan grew to"
-" depend on his staff, and notably Akiri, both in and out of combat.  This "
-"fellowship was emotional support he desperately needed.  With more combat "
-"units than either of its rivals, Mil-Agro treated its soldiers as cannon "
-"fodder.  High mortality rates were irrelevant to the Cob family."
-msgstr ""
-"임무가 하나씩 거듭될수록 더 어렵고 위험해졌기에, 스테판은 전투 안팎에서 자신의 참모들, 그중에서도 특히 아키리에게 점점 더 의지하게 "
-"되었다. 이 우정은 그가 절실히 필요로 하던 정서적 지지였다. 경쟁국 양쪽보다 많은 전투 병력을 보유한 밀애그로는 병사들을 소모품처럼 "
-"다루었다. 콥 가문은 높은 사망률 따위에는 신경 쓰지 않았다."
+msgid "With each mission more difficult and dangerous than the last, Stefan grew to depend on his staff, and notably Akiri, both in and out of combat.  This fellowship was emotional support he desperately needed.  With more combat units than either of its rivals, Mil-Agro treated its soldiers as cannon fodder.  High mortality rates were irrelevant to the Cob family."
+msgstr "임무가 하나씩 거듭될수록 더 어렵고 위험해졌기에, 스테판은 전투 안팎에서 자신의 참모들, 그중에서도 특히 아키리에게 점점 더 의지하게 되었다. 이 우정은 그가 절실히 필요로 하던 정서적 지지였다. 경쟁국 양쪽보다 많은 전투 병력을 보유한 밀애그로는 병사들을 소모품처럼 다루었다. 콥 가문은 높은 사망률 따위에는 신경 쓰지 않았다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Y_04)
 #: TBD/Y_04/MissionInfo.tbd:0x045E TBD/Y_04/gobjects.tbd:0x4A62
@@ -4276,14 +3980,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_05)
 #: TBD/Y_05/MissionInfo.tbd:0x029E TBD/Y_05/gobjects.tbd:0x4776
-msgid ""
-"The losses in Cor'nanda Canyon had staggered Mil-Agro.  Stefan's success in "
-"rescuing Brik Cob was a notable highlight.  Brik returned a humbled man, "
-"realizing that it was Stefan's individual skill and experience that had "
-"saved him when all of Mil-Agro's massed might had failed."
-msgstr ""
-"코난다 협곡의 손실은 밀애그로를 크게 흔들었다.  스테판이 브릭 콥을 구출한 성과는 두드러진 이정표였다.  브릭은 겸허해진 채 돌아왔고,"
-" 밀애그로의 모든 집중된 힘이 실패했을 때 자신을 구한 것은 스테판 개인의 기량과 경험이었음을 깨달았다."
+msgid "The losses in Cor'nanda Canyon had staggered Mil-Agro.  Stefan's success in rescuing Brik Cob was a notable highlight.  Brik returned a humbled man, realizing that it was Stefan's individual skill and experience that had saved him when all of Mil-Agro's massed might had failed."
+msgstr "코난다 협곡의 손실은 밀애그로를 크게 흔들었다.  스테판이 브릭 콥을 구출한 성과는 두드러진 이정표였다.  브릭은 겸허해진 채 돌아왔고, 밀애그로의 모든 집중된 힘이 실패했을 때 자신을 구한 것은 스테판 개인의 기량과 경험이었음을 깨달았다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Y_05)
 #: TBD/Y_05/MissionInfo.tbd:0x03B6 TBD/Y_05/gobjects.tbd:0x488E
@@ -4352,14 +4050,8 @@ msgstr "린지 중위"
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_06)
 #: TBD/Y_06/MissionInfo.tbd:0x0000 TBD/Y_06/gobjects.tbd:0xA398
-msgid ""
-"Against the objections and advice of Brik Cob and senior Mil-Agro advisors, "
-"patriarch Zekiel Cob ordered a series of commando raids to demoralize the "
-"opposition. While Akiri was sent to defend Ty's Gulch, Stefan was "
-"tightbeamed to a Rimtech combot crew training area at New Providence."
-msgstr ""
-"브릭 콥과 밀애그로 고위 참모들의 반대와 조언을 무시한 채, 가장 지키엘 콥은 적의 사기를 꺾기 위해 일련의 특공대 습격을 명령했다. "
-"아키리는 타이 협곡을 방어하도록 파견되었고, 스테판은 타이트빔으로 뉴프로비던스의 림텍 컴봇 승무원 훈련 구역에 전송되었다."
+msgid "Against the objections and advice of Brik Cob and senior Mil-Agro advisors, patriarch Zekiel Cob ordered a series of commando raids to demoralize the opposition. While Akiri was sent to defend Ty's Gulch, Stefan was tightbeamed to a Rimtech combot crew training area at New Providence."
+msgstr "브릭 콥과 밀애그로 고위 참모들의 반대와 조언을 무시한 채, 가장 지키엘 콥은 적의 사기를 꺾기 위해 일련의 특공대 습격을 명령했다. 아키리는 타이 협곡을 방어하도록 파견되었고, 스테판은 타이트빔으로 뉴프로비던스의 림텍 컴봇 승무원 훈련 구역에 전송되었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_06)
 #: TBD/Y_06/MissionInfo.tbd:0x011E TBD/Y_06/gobjects.tbd:0xA4B6
@@ -4376,15 +4068,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_06)
 #: TBD/Y_06/MissionInfo.tbd:0x0194 TBD/Y_06/gobjects.tbd:0xA52C
-msgid ""
-"Unable to resist the controlling force of the implants, Stefan succeeded in "
-"his mission, slaughtering scores of his former Rimtech comrades.  The New "
-"Providence massacre would prove to be the beginning of the Cob family's "
-"downfall, galvanizing their enemies and seeding dissension within the family"
-" itself."
-msgstr ""
-"임플란트의 제어력에 저항하지 못한 스테판은 임무를 성공시켜 옛 림텍 동료 수십 명을 학살했다.  뉴프로비던스 학살은 콥 가문 몰락의 "
-"시작이었다. 이 사건은 적들을 결집시켰고, 가문 내부에 분열의 씨앗을 뿌렸다."
+msgid "Unable to resist the controlling force of the implants, Stefan succeeded in his mission, slaughtering scores of his former Rimtech comrades.  The New Providence massacre would prove to be the beginning of the Cob family's downfall, galvanizing their enemies and seeding dissension within the family itself."
+msgstr "임플란트의 제어력에 저항하지 못한 스테판은 임무를 성공시켜 옛 림텍 동료 수십 명을 학살했다.  뉴프로비던스 학살은 콥 가문 몰락의 시작이었다. 이 사건은 적들을 결집시켰고, 가문 내부에 분열의 씨앗을 뿌렸다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Y_06)
 #: TBD/Y_06/MissionInfo.tbd:0x02C8 TBD/Y_06/gobjects.tbd:0xA660
@@ -4405,11 +4090,11 @@ msgstr ""
 "\n"
 "배경\n"
 "* 제트팩 몸체는 지형을 넘어 날아 지표층과 궤도층 사이를 오갈 수 있는 컴봇을 만든다.\n"
-"* 안정 다리는 전투 중 적 부품을 절단해낼 확률을 높인다.\n"
+"* 안정화 다리는 전투 중 적 부품을 절단해낼 확률을 높인다.\n"
 "\n"
 "기술 발전\n"
 "* 제트팩 몸체\n"
-"* 안정 다리\n"
+"* 안정화 다리\n"
 "* 융단 폭격 팔\n"
 "* 네메시스\n"
 "* 호버 폭격기\n"
@@ -4447,8 +4132,7 @@ msgstr "림텍 승무원 훈련 시설 파괴 - 임무 완료"
 
 #. 미션 목표/힌트 문구 (한 줄) (Y_06)
 #: TBD/Y_06/MissionInfo.tbd:0x07CA TBD/Y_06/gobjects.tbd:0xAB62
-msgid ""
-"ZEKE COB: Find and destroy the training facility! You've got 15 minutes."
+msgid "ZEKE COB: Find and destroy the training facility! You've got 15 minutes."
 msgstr "지크 콥: 훈련소를 찾아 파괴하십시오! 남은 시간은 15분입니다."
 
 #. 미션 목표/힌트 문구 (한 줄) (Y_06)
@@ -4493,18 +4177,8 @@ msgstr "티미 대위"
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_07)
 #: TBD/Y_07/MissionInfo.tbd:0x0000 TBD/Y_07/gobjects.tbd:0x3C8C
-msgid ""
-"A captured Rimtech data bank provided Mil-Agro with the location of a "
-"massive collection of Hedoth Technology.  Fearing Rimtech might gain a "
-"technological lead as great or greater than Neuropa had at the war's outset,"
-" Mil-Agro acted immediately.  Stefan was ordered to capture the Hedoth "
-"structures and to eliminate the Rimtech presence.  Akiri was reassigned to "
-"Stefan's command, unaware that he had become the target of Diego Angelus' "
-"wrath."
-msgstr ""
-"노획한 림텍 데이터 뱅크를 통해 밀애그로는 막대한 양의 헤도스 기술이 모인 장소를 알게 되었다.  림텍이 전쟁 초 뉴로파가 가졌던 것과 "
-"같거나 그보다 큰 기술적 우위를 차지할까 두려워한 밀애그로는 즉시 움직였다.  스테판은 헤도스 구조물을 점령하고 림텍 세력을 제거하라는 "
-"명령을 받았다.  아키리는 디에고 앤젤러스의 분노의 표적이 되었다는 사실을 모른 채 스테판의 지휘 아래로 재배치되었다."
+msgid "A captured Rimtech data bank provided Mil-Agro with the location of a massive collection of Hedoth Technology.  Fearing Rimtech might gain a technological lead as great or greater than Neuropa had at the war's outset, Mil-Agro acted immediately.  Stefan was ordered to capture the Hedoth structures and to eliminate the Rimtech presence.  Akiri was reassigned to Stefan's command, unaware that he had become the target of Diego Angelus' wrath."
+msgstr "노획한 림텍 데이터 뱅크를 통해 밀애그로는 막대한 양의 헤도스 기술이 모인 장소를 알게 되었다.  림텍이 전쟁 초 뉴로파가 가졌던 것과 같거나 그보다 큰 기술적 우위를 차지할까 두려워한 밀애그로는 즉시 움직였다.  스테판은 헤도스 구조물을 점령하고 림텍 세력을 제거하라는 명령을 받았다.  아키리는 디에고 앤젤러스의 분노의 표적이 되었다는 사실을 모른 채 스테판의 지휘 아래로 재배치되었다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_07)
 #: TBD/Y_07/MissionInfo.tbd:0x01BC TBD/Y_07/gobjects.tbd:0x3E48
@@ -4523,15 +4197,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_07)
 #: TBD/Y_07/MissionInfo.tbd:0x021C TBD/Y_07/gobjects.tbd:0x3EA8
-msgid ""
-"With their enemies redoubling their efforts against Mil-Agro in the wake of "
-"the New  Providence massacre, Brik and several other younger members of the "
-"Cob demanded a family council meeting to discuss Mil-Agro's dwindling "
-"resources. However,  Zekiel Cob would hear no dissension and tolerate no "
-"defiance."
-msgstr ""
-"뉴프로비던스 학살 이후 적들이 밀애그로에 대한 공세를 배로 늘리자, 브릭과 콥 가문의 젊은 구성원 몇 명이 밀애그로의 줄어드는 자원을 "
-"논의하기 위해 가족회의 개최를 요구했다. 그러나 지키엘 콥은 어떤 이견도 듣지 않고 반항도 용납하지 않으려 했다."
+msgid "With their enemies redoubling their efforts against Mil-Agro in the wake of the New  Providence massacre, Brik and several other younger members of the Cob demanded a family council meeting to discuss Mil-Agro's dwindling resources. However,  Zekiel Cob would hear no dissension and tolerate no defiance."
+msgstr "뉴프로비던스 학살 이후 적들이 밀애그로에 대한 공세를 배로 늘리자, 브릭과 콥 가문의 젊은 구성원 몇 명이 밀애그로의 줄어드는 자원을 논의하기 위해 가족회의 개최를 요구했다. 그러나 지키엘 콥은 어떤 이견도 듣지 않고 반항도 용납하지 않으려 했다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Y_07)
 #: TBD/Y_07/MissionInfo.tbd:0x034E TBD/Y_07/gobjects.tbd:0x3FDA
@@ -4554,13 +4221,13 @@ msgstr ""
 "* 네메시스 차량은 전장에서 적 컴봇을 일시적으로 무력화하는 데 쓰인다.\n"
 "* AI 시설은 구조물 지휘에 필요한 총 인력을 줄인다.\n"
 "* 레일건은 먼 거리로 발사체를 쏜다.\n"
-"* 정찰 기둥 일제사격은 재충전이 빠르며 지형을 드러내는 영상 기둥 다섯 개를 지표 어디로든 발사한다.\n"
+"* 탐지봉 일제사격은 재충전이 빠르며 지형을 드러내는 영상 기둥 다섯 개를 지표 어디로든 발사한다.\n"
 "* 포인트 방어 체계는 방어체로 레일건 공격을 막아낸다.\n"
 "\n"
 "기술 발전\n"
 "* 포인트 방어 체계\n"
-"* 레일건 위상 차지 포탑\n"
-"* 레일건 정찰 기둥 일제사격"
+"* 레일건 위상 충전 포탑\n"
+"* 레일건 탐지봉 일제사격"
 
 #. 미션 개인 일지(로그, 여러 줄) (Y_07)
 #: TBD/Y_07/MissionInfo.tbd:0x055C TBD/Y_07/gobjects.tbd:0x41E8
@@ -4618,16 +4285,8 @@ msgstr "네이스미스"
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_08)
 #: TBD/Y_08/MissionInfo.tbd:0x0000 TBD/Y_08/gobjects.tbd:0x49E8
-msgid ""
-"Mil-Agro's enemies had counter-attacked at Ice Sanctuary, and Stefan was "
-"ordered to retake the sector.  In addition to vanquishing the enemy forces, "
-"Stefan was ordered to field-test orbital weapons technology provided by a "
-"Neuropan spy.  With Mil-Agro's once considerable resources depleted, a large"
-" bonus was offered for any captured enemy combot parts."
-msgstr ""
-"밀애그로의 적들은 아이스 생추어리에서 반격을 가했고, 스테판은 그 구역을 탈환하라는 명령을 받았다. 적군 섬멸과 더불어 스테판은 뉴로파인"
-" 첩보원이 제공한 궤도 무기 기술을 실전 시험하라는 명령도 받았다. 밀애그로의 한때 막대했던 자원이 바닥난 상황이라, 노획한 적 컴봇 "
-"부품에 대해 큰 보상금이 걸렸다."
+msgid "Mil-Agro's enemies had counter-attacked at Ice Sanctuary, and Stefan was ordered to retake the sector.  In addition to vanquishing the enemy forces, Stefan was ordered to field-test orbital weapons technology provided by a Neuropan spy.  With Mil-Agro's once considerable resources depleted, a large bonus was offered for any captured enemy combot parts."
+msgstr "밀애그로의 적들은 아이스 생추어리에서 반격을 가했고, 스테판은 그 구역을 탈환하라는 명령을 받았다. 적군 섬멸과 더불어 스테판은 뉴로파인 첩보원이 제공한 궤도 무기 기술을 실전 시험하라는 명령도 받았다. 밀애그로의 한때 막대했던 자원이 바닥난 상황이라, 노획한 적 컴봇 부품에 대해 큰 보상금이 걸렸다."
 
 #. 미션 GOALS 목표 목록 (여러 줄) (Y_08)
 #: TBD/Y_08/MissionInfo.tbd:0x0164 TBD/Y_08/gobjects.tbd:0x4B4C
@@ -4646,16 +4305,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Y_08)
 #: TBD/Y_08/MissionInfo.tbd:0x01C6 TBD/Y_08/gobjects.tbd:0x4BAE
-msgid ""
-"At the conclusion of the mission to Ice Sanctuary, Stefan overheard senior "
-"Mil-Agro Taskmaster's discussing the growing dissention in the Cob family.  "
-"Brik Cob and his staff had rebelled against Zekiel Cob, revealing the "
-"identities of all Mil-Agro agents to their enemies.  Brik was arrested for "
-"treason and condemned to death."
-msgstr ""
-"아이스 생추어리 임무를 마칠 무렵, 스테판은 밀애그로 고위 감독관들이 콥 가문의 분열이 커지고 있다며 이야기하는 것을 우연히 들었다.  "
-"브릭 콥과 그의 측근은 지키엘 콥에게 반기를 들었고, 그 과정에서 밀애그로의 모든 요원 신원을 적에게 넘겼다.  브릭은 반역죄로 체포되어"
-" 사형을 선고받았다."
+msgid "At the conclusion of the mission to Ice Sanctuary, Stefan overheard senior Mil-Agro Taskmaster's discussing the growing dissention in the Cob family.  Brik Cob and his staff had rebelled against Zekiel Cob, revealing the identities of all Mil-Agro agents to their enemies.  Brik was arrested for treason and condemned to death."
+msgstr "아이스 생추어리 임무를 마칠 무렵, 스테판은 밀애그로 고위 감독관들이 콥 가문의 분열이 커지고 있다며 이야기하는 것을 우연히 들었다.  브릭 콥과 그의 측근은 지키엘 콥에게 반기를 들었고, 그 과정에서 밀애그로의 모든 요원 신원을 적에게 넘겼다.  브릭은 반역죄로 체포되어 사형을 선고받았다."
 
 #. 미션 개인 일지(로그, 여러 줄) (Y_08)
 #: TBD/Y_08/MissionInfo.tbd:0x0310 TBD/Y_08/gobjects.tbd:0x4CF8
@@ -4801,8 +4452,7 @@ msgid "BRIK COB: I'm free! Help me get to base!"
 msgstr "브릭 콥: 자유다! 기지까지 가게 도와줘!"
 
 #. 미션 성공/실패 결과 메시지 (한 줄) (Y_09); 미션 성공/실패 결과 메시지 (한 줄) (Y_10)
-#: TBD/Y_09/MissionInfo.tbd:0x0C2C TBD/Y_09/gobjects.tbd:0x7F9C
-#: TBD/Y_10/MissionInfo.tbd:0x078C TBD/Y_10/gobjects.tbd:0x6158
+#: TBD/Y_09/MissionInfo.tbd:0x0C2C TBD/Y_09/gobjects.tbd:0x7F9C TBD/Y_10/MissionInfo.tbd:0x078C TBD/Y_10/gobjects.tbd:0x6158
 msgid "Brik has died - MISSION FAILED"
 msgstr "브릭 사망 - 임무 실패"
 
@@ -4976,14 +4626,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_01)
 #: TBD/Z_01/MissionInfo.tbd:0x03E4 TBD/Z_01/gobjects.tbd:0x2BC0
-msgid ""
-"Jonus's engaging enemy forces in combat infuriated the Neuropa Theocracy, "
-"which was obsessed with secrecy and clandestine action.  As penance, Jonus "
-"was instructed to study the Hedoth and meditate on obedience while the "
-"Theocracy considered how best to enlighten him."
-msgstr ""
-"조너스가 적군과 교전한 일은 은밀함과 비밀 행동에 집착하는 뉴로파 신정정부를 분노하게 했다.  속죄의 뜻으로 조너스는 헤도스 구조물을 "
-"연구하고 복종에 대해 명상하라는 지시를 받았으며, 그동안 신정정부는 그를 어떻게 깨달음으로 이끌지 고민했다."
+msgid "Jonus's engaging enemy forces in combat infuriated the Neuropa Theocracy, which was obsessed with secrecy and clandestine action.  As penance, Jonus was instructed to study the Hedoth and meditate on obedience while the Theocracy considered how best to enlighten him."
+msgstr "조너스가 적군과 교전한 일은 은밀함과 비밀 행동에 집착하는 뉴로파 신정정부를 분노하게 했다.  속죄의 뜻으로 조너스는 헤도스 구조물을 연구하고 복종에 대해 명상하라는 지시를 받았으며, 그동안 신정정부는 그를 어떻게 깨달음으로 이끌지 고민했다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_01)
 #: TBD/Z_01/MissionInfo.tbd:0x05D0 TBD/Z_01/gobjects.tbd:0x2DAC
@@ -5003,16 +4647,7 @@ msgstr ""
 "외계인의 팔을 가져다주면 고위 관리직에 오를 줄 알았다. 실제로 그들은 나를 선임 컴봇 지휘관으로 임명했고, 이제 내 계급이 디에고보다 높다! 뭐, 나를 따라오지 않은 건 디에고 손해다. 디에고는 아버지처럼 림텍에 맹목적으로 충성한다. 조심하지 않으면 그도 림텍의 근시안 때문에 또 하나의 희생자가 될 것이다."
 
 #. 미션 성공/실패 결과 메시지 (여러 미션/파일)
-#: TBD/Z_01/MissionInfo.tbd:0x08CA TBD/Z_01/gobjects.tbd:0x30A6
-#: TBD/Z_02/MissionInfo.tbd:0x0DA0 TBD/Z_02/gobjects.tbd:0x47D4
-#: TBD/Z_03/MissionInfo.tbd:0x0A84 TBD/Z_03/gobjects.tbd:0x45E4
-#: TBD/Z_04/MissionInfo.tbd:0x0794 TBD/Z_04/gobjects.tbd:0x942C
-#: TBD/Z_05/MissionInfo.tbd:0x064A TBD/Z_05/gobjects.tbd:0x6C16
-#: TBD/Z_06/MissionInfo.tbd:0x0D3A TBD/Z_06/gobjects.tbd:0x4C9A
-#: TBD/Z_07/MissionInfo.tbd:0x084A TBD/Z_07/gobjects.tbd:0x6F1E
-#: TBD/Z_08/MissionInfo.tbd:0x0916 TBD/Z_08/gobjects.tbd:0x8B12
-#: TBD/Z_09/MissionInfo.tbd:0x0836 TBD/Z_09/gobjects.tbd:0x872E
-#: TBD/Z_10/MissionInfo.tbd:0x0808 TBD/Z_10/gobjects.tbd:0xB9F0
+#: TBD/Z_01/MissionInfo.tbd:0x08CA TBD/Z_01/gobjects.tbd:0x30A6 TBD/Z_02/MissionInfo.tbd:0x0DA0 TBD/Z_02/gobjects.tbd:0x47D4 TBD/Z_03/MissionInfo.tbd:0x0A84 TBD/Z_03/gobjects.tbd:0x45E4 TBD/Z_04/MissionInfo.tbd:0x0794 TBD/Z_04/gobjects.tbd:0x942C TBD/Z_05/MissionInfo.tbd:0x064A TBD/Z_05/gobjects.tbd:0x6C16 TBD/Z_06/MissionInfo.tbd:0x0D3A TBD/Z_06/gobjects.tbd:0x4C9A TBD/Z_07/MissionInfo.tbd:0x084A TBD/Z_07/gobjects.tbd:0x6F1E TBD/Z_08/MissionInfo.tbd:0x0916 TBD/Z_08/gobjects.tbd:0x8B12 TBD/Z_09/MissionInfo.tbd:0x0836 TBD/Z_09/gobjects.tbd:0x872E TBD/Z_10/MissionInfo.tbd:0x0808 TBD/Z_10/gobjects.tbd:0xB9F0
 msgid "Jonus has died - MISSION FAILED"
 msgstr "조너스 사망 - 임무 실패"
 
@@ -5022,16 +4657,7 @@ msgid "OVERSEER: Alien Enhancer has been inspected"
 msgstr "오버시어: 외계 강화 장치 조사 완료"
 
 #. 미션 목표/힌트 문구 (여러 미션/파일)
-#: TBD/Z_01/MissionInfo.tbd:0x091E TBD/Z_01/gobjects.tbd:0x30FA
-#: TBD/Z_02/MissionInfo.tbd:0x0E16 TBD/Z_02/gobjects.tbd:0x484A
-#: TBD/Z_03/MissionInfo.tbd:0x0B52 TBD/Z_03/gobjects.tbd:0x46B2
-#: TBD/Z_04/MissionInfo.tbd:0x082A TBD/Z_04/gobjects.tbd:0x94C2
-#: TBD/Z_05/MissionInfo.tbd:0x0760 TBD/Z_05/gobjects.tbd:0x6D2C
-#: TBD/Z_06/MissionInfo.tbd:0x0DF0 TBD/Z_06/gobjects.tbd:0x4D50
-#: TBD/Z_07/MissionInfo.tbd:0x089E TBD/Z_07/gobjects.tbd:0x6F72
-#: TBD/Z_08/MissionInfo.tbd:0x0A10 TBD/Z_08/gobjects.tbd:0x8C0C
-#: TBD/Z_09/MissionInfo.tbd:0x08F6 TBD/Z_09/gobjects.tbd:0x87EE
-#: TBD/Z_10/MissionInfo.tbd:0x0940 TBD/Z_10/gobjects.tbd:0xBB28
+#: TBD/Z_01/MissionInfo.tbd:0x091E TBD/Z_01/gobjects.tbd:0x30FA TBD/Z_02/MissionInfo.tbd:0x0E16 TBD/Z_02/gobjects.tbd:0x484A TBD/Z_03/MissionInfo.tbd:0x0B52 TBD/Z_03/gobjects.tbd:0x46B2 TBD/Z_04/MissionInfo.tbd:0x082A TBD/Z_04/gobjects.tbd:0x94C2 TBD/Z_05/MissionInfo.tbd:0x0760 TBD/Z_05/gobjects.tbd:0x6D2C TBD/Z_06/MissionInfo.tbd:0x0DF0 TBD/Z_06/gobjects.tbd:0x4D50 TBD/Z_07/MissionInfo.tbd:0x089E TBD/Z_07/gobjects.tbd:0x6F72 TBD/Z_08/MissionInfo.tbd:0x0A10 TBD/Z_08/gobjects.tbd:0x8C0C TBD/Z_09/MissionInfo.tbd:0x08F6 TBD/Z_09/gobjects.tbd:0x87EE TBD/Z_10/MissionInfo.tbd:0x0940 TBD/Z_10/gobjects.tbd:0xBB28
 msgid "Jonus must survive"
 msgstr "조너스 생존"
 
@@ -5042,17 +4668,7 @@ msgstr "조너스는 강화 장치 조사"
 
 #. 미션 등장 인물/크루 이름 (여러 미션/파일); 미션 목표/힌트 문구 (한 줄) (Z_10); 스커미시 크루/팀/함선 이름 (게임
 #. 폰트, 고정 슬롯, 한 줄)
-#: MFatigue.exe:0xE0EF0 TBD/Z_01/MissionInfo.tbd:0x0978
-#: TBD/Z_01/gobjects.tbd:0x3154 TBD/Z_02/MissionInfo.tbd:0x0E86
-#: TBD/Z_02/gobjects.tbd:0x48BA TBD/Z_03/MissionInfo.tbd:0x0C12
-#: TBD/Z_03/gobjects.tbd:0x4772 TBD/Z_04/MissionInfo.tbd:0x08F4
-#: TBD/Z_04/gobjects.tbd:0x958C TBD/Z_05/MissionInfo.tbd:0x07DC
-#: TBD/Z_05/gobjects.tbd:0x6DA8 TBD/Z_06/MissionInfo.tbd:0x0E90
-#: TBD/Z_06/gobjects.tbd:0x4DF0 TBD/Z_07/MissionInfo.tbd:0x08F0
-#: TBD/Z_07/gobjects.tbd:0x6FC4 TBD/Z_08/MissionInfo.tbd:0x0AD2
-#: TBD/Z_08/gobjects.tbd:0x8CCE TBD/Z_09/MissionInfo.tbd:0x0956
-#: TBD/Z_09/gobjects.tbd:0x884E TBD/Z_10/MissionInfo.tbd:0x09C0
-#: TBD/Z_10/gobjects.tbd:0xBBA8
+#: MFatigue.exe:0xE0EF0 TBD/Z_01/MissionInfo.tbd:0x0978 TBD/Z_01/gobjects.tbd:0x3154 TBD/Z_02/MissionInfo.tbd:0x0E86 TBD/Z_02/gobjects.tbd:0x48BA TBD/Z_03/MissionInfo.tbd:0x0C12 TBD/Z_03/gobjects.tbd:0x4772 TBD/Z_04/MissionInfo.tbd:0x08F4 TBD/Z_04/gobjects.tbd:0x958C TBD/Z_05/MissionInfo.tbd:0x07DC TBD/Z_05/gobjects.tbd:0x6DA8 TBD/Z_06/MissionInfo.tbd:0x0E90 TBD/Z_06/gobjects.tbd:0x4DF0 TBD/Z_07/MissionInfo.tbd:0x08F0 TBD/Z_07/gobjects.tbd:0x6FC4 TBD/Z_08/MissionInfo.tbd:0x0AD2 TBD/Z_08/gobjects.tbd:0x8CCE TBD/Z_09/MissionInfo.tbd:0x0956 TBD/Z_09/gobjects.tbd:0x884E TBD/Z_10/MissionInfo.tbd:0x09C0 TBD/Z_10/gobjects.tbd:0xBBA8
 msgid "Jonus"
 msgstr "조너스"
 
@@ -5089,18 +4705,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_02)
 #: TBD/Z_02/MissionInfo.tbd:0x02F0 TBD/Z_02/gobjects.tbd:0x3D24
-msgid ""
-"Following his success, Jonus was surprised that, instead of being praised, "
-"he was assigned to be a disciple to Komrov.  A celebrated Neuropa "
-"philosopher and warrior, Komrov had fought with distinction in earlier "
-"conflicts and even escaped internment from a Mil-Agro prison camp during the"
-" Munich 15040 Uprising.  While Komrov was not to interfere with Jonus's "
-"command, his task was to ensure Jonus actions conformed to the Neuropan "
-"faith."
-msgstr ""
-"그 성공 이후, 조너스는 칭찬 대신 콤로프의 제자로 임명되었다는 사실에 놀랐다.  저명한 뉴로파 철학자이자 전사인 콤로프는 과거 분쟁에서"
-" 뛰어난 공을 세웠고, 뮌헨 15040 봉기 때는 밀애그로 포로수용소의 구금에서까지 탈출한 인물이었다.  콤로프는 조너스의 지휘에 "
-"간섭하지 않았지만, 조너스가 하는 일이 뉴로파 신앙에 부합하도록 감시하는 것이 그의 임무였다."
+msgid "Following his success, Jonus was surprised that, instead of being praised, he was assigned to be a disciple to Komrov.  A celebrated Neuropa philosopher and warrior, Komrov had fought with distinction in earlier conflicts and even escaped internment from a Mil-Agro prison camp during the Munich 15040 Uprising.  While Komrov was not to interfere with Jonus's command, his task was to ensure Jonus actions conformed to the Neuropan faith."
+msgstr "그 성공 이후, 조너스는 칭찬 대신 콤로프의 제자로 임명되었다는 사실에 놀랐다.  저명한 뉴로파 철학자이자 전사인 콤로프는 과거 분쟁에서 뛰어난 공을 세웠고, 뮌헨 15040 봉기 때는 밀애그로 포로수용소의 구금에서까지 탈출한 인물이었다.  콤로프는 조너스의 지휘에 간섭하지 않았지만, 조너스가 하는 일이 뉴로파 신앙에 부합하도록 감시하는 것이 그의 임무였다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Z_02)
 #: TBD/Z_02/MissionInfo.tbd:0x04A8 TBD/Z_02/gobjects.tbd:0x3EDC
@@ -5168,25 +4774,18 @@ msgstr ""
 
 #. 미션 성공/실패 결과 메시지 (한 줄) (Z_02); 미션 성공/실패 결과 메시지 (한 줄) (Z_05); 미션 성공/실패 결과 메시지
 #. (한 줄) (Z_07); 미션 성공/실패 결과 메시지 (한 줄) (Z_10)
-#: TBD/Z_02/MissionInfo.tbd:0x0DC0 TBD/Z_02/gobjects.tbd:0x47F4
-#: TBD/Z_05/MissionInfo.tbd:0x06C2 TBD/Z_05/gobjects.tbd:0x6C8E
-#: TBD/Z_07/MissionInfo.tbd:0x086A TBD/Z_07/gobjects.tbd:0x6F3E
-#: TBD/Z_10/MissionInfo.tbd:0x0828 TBD/Z_10/gobjects.tbd:0xBA10
+#: TBD/Z_02/MissionInfo.tbd:0x0DC0 TBD/Z_02/gobjects.tbd:0x47F4 TBD/Z_05/MissionInfo.tbd:0x06C2 TBD/Z_05/gobjects.tbd:0x6C8E TBD/Z_07/MissionInfo.tbd:0x086A TBD/Z_07/gobjects.tbd:0x6F3E TBD/Z_10/MissionInfo.tbd:0x0828 TBD/Z_10/gobjects.tbd:0xBA10
 msgid "Enemy has been defeated! - MISSION COMPLETE"
 msgstr "적 격파! - 임무 완료"
 
 #. 미션 목표/힌트 문구 (한 줄) (Z_02); 미션 목표/힌트 문구 (한 줄) (Z_08)
-#: TBD/Z_02/MissionInfo.tbd:0x0DEC TBD/Z_02/gobjects.tbd:0x4820
-#: TBD/Z_08/MissionInfo.tbd:0x0986 TBD/Z_08/gobjects.tbd:0x8B82
+#: TBD/Z_02/MissionInfo.tbd:0x0DEC TBD/Z_02/gobjects.tbd:0x4820 TBD/Z_08/MissionInfo.tbd:0x0986 TBD/Z_08/gobjects.tbd:0x8B82
 msgid "OVERSEER: Alien Enhancer captured!"
 msgstr "오버시어: 외계 강화 장치 점령!"
 
 #. 미션 목표/힌트 문구 (한 줄) (Z_02); 미션 목표/힌트 문구 (한 줄) (Z_05); 미션 목표/힌트 문구 (한 줄)
 #. (Z_07); 미션 목표/힌트 문구 (한 줄) (Z_10)
-#: TBD/Z_02/MissionInfo.tbd:0x0E2A TBD/Z_02/gobjects.tbd:0x485E
-#: TBD/Z_05/MissionInfo.tbd:0x07A2 TBD/Z_05/gobjects.tbd:0x6D6E
-#: TBD/Z_07/MissionInfo.tbd:0x08B2 TBD/Z_07/gobjects.tbd:0x6F86
-#: TBD/Z_10/MissionInfo.tbd:0x0954 TBD/Z_10/gobjects.tbd:0xBB3C
+#: TBD/Z_02/MissionInfo.tbd:0x0E2A TBD/Z_02/gobjects.tbd:0x485E TBD/Z_05/MissionInfo.tbd:0x07A2 TBD/Z_05/gobjects.tbd:0x6D6E TBD/Z_07/MissionInfo.tbd:0x08B2 TBD/Z_07/gobjects.tbd:0x6F86 TBD/Z_10/MissionInfo.tbd:0x0954 TBD/Z_10/gobjects.tbd:0xBB3C
 msgid "Defeat enemy forces"
 msgstr "적군 격파"
 
@@ -5234,16 +4833,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_03)
 #: TBD/Z_03/MissionInfo.tbd:0x0382 TBD/Z_03/gobjects.tbd:0x3EE2
-msgid ""
-"To Jonus' surprise, Komrov had proved an asset in the mission.  Although his"
-" reflexes weren't those of a young man, his keen tactical insight more than "
-"compensated.  Furthermore, Komrov's post-mission report to the Theocracy was"
-" highly favorable. As a result, Jonus and his crew received commendations "
-"and commensurate upgrade approvals."
-msgstr ""
-"조너스가 놀랍게도, 콤로프는 그 임무에서 큰 자산임을 입증했다.  반사신경은 젊은이만 못했지만, 예리한 전술적 통찰이 그것을 충분히 "
-"보상했다.  게다가 임무를 마친 뒤 콤로프가 신정정부에 올린 보고는 대단히 호의적이었다.  그 덕에 조너스와 그의 승무원들은 표창과 그에"
-" 걸맞은 업그레이드 승인을 받았다."
+msgid "To Jonus' surprise, Komrov had proved an asset in the mission.  Although his reflexes weren't those of a young man, his keen tactical insight more than compensated.  Furthermore, Komrov's post-mission report to the Theocracy was highly favorable. As a result, Jonus and his crew received commendations and commensurate upgrade approvals."
+msgstr "조너스가 놀랍게도, 콤로프는 그 임무에서 큰 자산임을 입증했다.  반사신경은 젊은이만 못했지만, 예리한 전술적 통찰이 그것을 충분히 보상했다.  게다가 임무를 마친 뒤 콤로프가 신정정부에 올린 보고는 대단히 호의적이었다.  그 덕에 조너스와 그의 승무원들은 표창과 그에 걸맞은 업그레이드 승인을 받았다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Z_03)
 #: TBD/Z_03/MissionInfo.tbd:0x04D4 TBD/Z_03/gobjects.tbd:0x4034
@@ -5269,12 +4860,12 @@ msgstr ""
 "배경\n"
 "* 전초기지는 타이트빔 전송 지점으로, 특히 궤도와 지표 사이를 오갈 때 유용하다.  그러나 헤도스 지각의 독특한 광물 구성은 인간의 이해를 넘어서므로 지하로는 전송할 수 없다.  반대편 층에 짝이 되는 전송기가 없으면 전초기지가 유닛을 궤도나 지표로 \"발진\"시킬 수 있다.\n"
 "* 조립실에 반입한 노획 부품은 연구 시설에서 연구할 수 있다.\n"
-"* 위장 몸체는 주변 유닛을 은폐한다.  적의 정찰 기술 근처에서는 위장 효과가 꺼진다.\n"
+"* 위장 몸체는 주변 유닛을 은폐한다.  적의 탐지 기술 근처에서는 위장 효과가 꺼진다.\n"
 "\n"
 "기술 발전\n"
 "* 장갑 다리\n"
 "* 위장 몸체\n"
-"* 정찰 몸체\n"
+"* 탐지 몸체\n"
 "* 이동식 포병\n"
 "* 이동식 벽 기관포 포탑\n"
 "* 이동식 벽 레이저 포탑\n"
@@ -5297,19 +4888,13 @@ msgstr ""
 
 #. 미션 성공/실패 결과 메시지 (한 줄) (Z_03); 미션 성공/실패 결과 메시지 (한 줄) (Z_04); 미션 성공/실패 결과 메시지
 #. (한 줄) (Z_05); 미션 성공/실패 결과 메시지 (한 줄) (Z_06); 미션 성공/실패 결과 메시지 (한 줄) (Z_08)
-#: TBD/Z_03/MissionInfo.tbd:0x0AA4 TBD/Z_03/gobjects.tbd:0x4604
-#: TBD/Z_04/MissionInfo.tbd:0x07B4 TBD/Z_04/gobjects.tbd:0x944C
-#: TBD/Z_05/MissionInfo.tbd:0x066A TBD/Z_05/gobjects.tbd:0x6C36
-#: TBD/Z_06/MissionInfo.tbd:0x0D5A TBD/Z_06/gobjects.tbd:0x4CBA
-#: TBD/Z_08/MissionInfo.tbd:0x0936 TBD/Z_08/gobjects.tbd:0x8B32
+#: TBD/Z_03/MissionInfo.tbd:0x0AA4 TBD/Z_03/gobjects.tbd:0x4604 TBD/Z_04/MissionInfo.tbd:0x07B4 TBD/Z_04/gobjects.tbd:0x944C TBD/Z_05/MissionInfo.tbd:0x066A TBD/Z_05/gobjects.tbd:0x6C36 TBD/Z_06/MissionInfo.tbd:0x0D5A TBD/Z_06/gobjects.tbd:0x4CBA TBD/Z_08/MissionInfo.tbd:0x0936 TBD/Z_08/gobjects.tbd:0x8B32
 msgid "Komrov has died - MISSION FAILED"
 msgstr "콤로프 사망 - 임무 실패"
 
 #. 미션 목표/힌트 문구 (한 줄) (Z_03); 미션 목표/힌트 문구 (한 줄) (Z_04); 미션 목표/힌트 문구 (한 줄)
 #. (Z_06)
-#: TBD/Z_03/MissionInfo.tbd:0x0AC6 TBD/Z_03/gobjects.tbd:0x4626
-#: TBD/Z_04/MissionInfo.tbd:0x0814 TBD/Z_04/gobjects.tbd:0x94AC
-#: TBD/Z_06/MissionInfo.tbd:0x0DB8 TBD/Z_06/gobjects.tbd:0x4D18
+#: TBD/Z_03/MissionInfo.tbd:0x0AC6 TBD/Z_03/gobjects.tbd:0x4626 TBD/Z_04/MissionInfo.tbd:0x0814 TBD/Z_04/gobjects.tbd:0x94AC TBD/Z_06/MissionInfo.tbd:0x0DB8 TBD/Z_06/gobjects.tbd:0x4D18
 msgid "Successful launch"
 msgstr "발진 성공"
 
@@ -5330,17 +4915,12 @@ msgstr "오버시어: 연구 시설 파괴 완료"
 
 #. 미션 목표/힌트 문구 (한 줄) (Z_03); 미션 목표/힌트 문구 (한 줄) (Z_04); 미션 목표/힌트 문구 (한 줄)
 #. (Z_05); 미션 목표/힌트 문구 (한 줄) (Z_06); 미션 목표/힌트 문구 (한 줄) (Z_08)
-#: TBD/Z_03/MissionInfo.tbd:0x0B66 TBD/Z_03/gobjects.tbd:0x46C6
-#: TBD/Z_04/MissionInfo.tbd:0x08BC TBD/Z_04/gobjects.tbd:0x9554
-#: TBD/Z_05/MissionInfo.tbd:0x0774 TBD/Z_05/gobjects.tbd:0x6D40
-#: TBD/Z_06/MissionInfo.tbd:0x0E04 TBD/Z_06/gobjects.tbd:0x4D64
-#: TBD/Z_08/MissionInfo.tbd:0x0A24 TBD/Z_08/gobjects.tbd:0x8C20
+#: TBD/Z_03/MissionInfo.tbd:0x0B66 TBD/Z_03/gobjects.tbd:0x46C6 TBD/Z_04/MissionInfo.tbd:0x08BC TBD/Z_04/gobjects.tbd:0x9554 TBD/Z_05/MissionInfo.tbd:0x0774 TBD/Z_05/gobjects.tbd:0x6D40 TBD/Z_06/MissionInfo.tbd:0x0E04 TBD/Z_06/gobjects.tbd:0x4D64 TBD/Z_08/MissionInfo.tbd:0x0A24 TBD/Z_08/gobjects.tbd:0x8C20
 msgid "Komrov must survive"
 msgstr "콤로프 생존"
 
 #. 미션 목표/힌트 문구 (한 줄) (Z_03); 미션 목표/힌트 문구 (한 줄) (Z_06)
-#: TBD/Z_03/MissionInfo.tbd:0x0B7A TBD/Z_03/gobjects.tbd:0x46DA
-#: TBD/Z_06/MissionInfo.tbd:0x0E36 TBD/Z_06/gobjects.tbd:0x4D96
+#: TBD/Z_03/MissionInfo.tbd:0x0B7A TBD/Z_03/gobjects.tbd:0x46DA TBD/Z_06/MissionInfo.tbd:0x0E36 TBD/Z_06/gobjects.tbd:0x4D96
 msgid "Launch Matter Converter"
 msgstr "물질 변환기 발사"
 
@@ -5392,16 +4972,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_04)
 #: TBD/Z_04/MissionInfo.tbd:0x0316 TBD/Z_04/gobjects.tbd:0x8FAE
-msgid ""
-"Although successful in the primary mission objective, after the Matter "
-"Converter departed Jonus' forces were overrun by Rimtech.  Jonus and Komrov "
-"were taken prisoner, ironically their captor was Diego Angelus.  Diego "
-"confronted Jonus, but their conversation was short and bitter.  They did not"
-" speak again for the duration of the war."
-msgstr ""
-"주요 임무 목표는 달성했지만, 물질 변환기가 떠난 뒤 조너스의 군대는 림텍에 의해 궤멸되었다.  조너스와 콤로프는 포로가 되었고, "
-"아이러니하게도 그들을 사로잡은 이는 디에고 앤젤러스였다.  디에고는 조너스를 대면했지만 두 사람의 대화는 짧고 씁쓸했다.  그들은 전쟁이"
-" 끝날 때까지 다시 말을 주고받지 않았다."
+msgid "Although successful in the primary mission objective, after the Matter Converter departed Jonus' forces were overrun by Rimtech.  Jonus and Komrov were taken prisoner, ironically their captor was Diego Angelus.  Diego confronted Jonus, but their conversation was short and bitter.  They did not speak again for the duration of the war."
+msgstr "주요 임무 목표는 달성했지만, 물질 변환기가 떠난 뒤 조너스의 군대는 림텍에 의해 궤멸되었다.  조너스와 콤로프는 포로가 되었고, 아이러니하게도 그들을 사로잡은 이는 디에고 앤젤러스였다.  디에고는 조너스를 대면했지만 두 사람의 대화는 짧고 씁쓸했다.  그들은 전쟁이 끝날 때까지 다시 말을 주고받지 않았다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Z_04)
 #: TBD/Z_04/MissionInfo.tbd:0x0466 TBD/Z_04/gobjects.tbd:0x90FE
@@ -5599,16 +5171,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_06)
 #: TBD/Z_06/MissionInfo.tbd:0x02C6 TBD/Z_06/gobjects.tbd:0x4226
-msgid ""
-"In spite of himself, Jonus grew fond of Komrov.  The Magister would regale "
-"him with tales from his youth, but he would avoid questions about his "
-"experiences after joining Neuropa.  He insisted the topic was too dangerous "
-"to discuss.  Mysteriously, he cautioned Jonus to not publicly defy the "
-"Theocracy, or they would arrange for him to serve them in death as a martyr."
-msgstr ""
-"저도 모르게 조너스는 콤로프에게 정이 들었다. 마기스터는 젊은 시절의 이야기를 들려주다가도, 뉴로파에 들어온 뒤의 경험에 관한 질문은 "
-"피했다. 그 주제는 이야기하기에 너무 위험하다고 그는 강조했다. 수수께끼처럼 그는 조너스에게 공개적으로 신정정부에 맞서지 말라고 "
-"경고했다. 그리하지 않으면 죽어서 순교자로 그들을 섬기게 될 것이라고 했다."
+msgid "In spite of himself, Jonus grew fond of Komrov.  The Magister would regale him with tales from his youth, but he would avoid questions about his experiences after joining Neuropa.  He insisted the topic was too dangerous to discuss.  Mysteriously, he cautioned Jonus to not publicly defy the Theocracy, or they would arrange for him to serve them in death as a martyr."
+msgstr "저도 모르게 조너스는 콤로프에게 정이 들었다. 마기스터는 젊은 시절의 이야기를 들려주다가도, 뉴로파에 들어온 뒤의 경험에 관한 질문은 피했다. 그 주제는 이야기하기에 너무 위험하다고 그는 강조했다. 수수께끼처럼 그는 조너스에게 공개적으로 신정정부에 맞서지 말라고 경고했다. 그리하지 않으면 죽어서 순교자로 그들을 섬기게 될 것이라고 했다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Z_06)
 #: TBD/Z_06/MissionInfo.tbd:0x0438 TBD/Z_06/gobjects.tbd:0x4398
@@ -5628,14 +5192,14 @@ msgstr ""
 "\n"
 "배경\n"
 "* 레일건은 먼 거리로 발사체를 쏜다.\n"
-"* 정찰 기둥 일제사격은 재충전이 빠르며 지형을 드러내는 영상 기둥 다섯 개를 지표 어디로든 발사한다.\n"
+"* 탐지봉 일제사격은 재충전이 빠르며 지형을 드러내는 영상 기둥 다섯 개를 지표 어디로든 발사한다.\n"
 "* 포인트 방어 체계는 방어체로 레일건 공격을 막아낸다.\n"
 "\n"
 "기술 발전\n"
 "* 자가 수리 몸체\n"
 "* 포인트 방어 체계\n"
-"* 레일건 위상 차지 포탑\n"
-"* 레일건 정찰 기둥 일제사격"
+"* 레일건 위상 충전 포탑\n"
+"* 레일건 탐지봉 일제사격"
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_06)
 #: TBD/Z_06/MissionInfo.tbd:0x05B6 TBD/Z_06/gobjects.tbd:0x4516
@@ -5687,7 +5251,7 @@ msgstr "오버시어: 헤도스 구조물 점령"
 #. 미션 목표/힌트 문구 (한 줄) (Z_06)
 #: TBD/Z_06/MissionInfo.tbd:0x0E18 TBD/Z_06/gobjects.tbd:0x4D78
 msgid "Capture Hedoth Recon Enhancer"
-msgstr "헤도스 정찰 강화 장치 점령"
+msgstr "헤도스 탐지 강화 장치 점령"
 
 #. 미션 목표/힌트 문구 (한 줄) (Z_06)
 #: TBD/Z_06/MissionInfo.tbd:0x0E4E TBD/Z_06/gobjects.tbd:0x4DAE
@@ -5727,17 +5291,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_07)
 #: TBD/Z_07/MissionInfo.tbd:0x02B4 TBD/Z_07/gobjects.tbd:0x6988
-msgid ""
-"The technology advantage Neuropa had enjoyed at the start of the war had not"
-" been enough.  As the conflict escalated, all of the combatants merely "
-"exchanged grounds.  Furthermore, the growing sermons on spies led to a "
-"fanatical escalation of the Grand Inquisition and diverted attention from "
-"Neuropa's dwindling resources. The purge continued all around Jonus, and "
-"tensions in Neuropa remained high."
-msgstr ""
-"전쟁 초반 뉴로파가 누렸던 기술 우위는 충분하지 않았다.  분쟁이 격화되면서 모든 교전 세력은 서로 땅을 바꾸는 것에 그쳤다.  게다가 "
-"첩자에 관한 설교가 늘어나면서 대심문회가 광신적으로 격화되고, 줄어드는 뉴로파의 자원에서 시선이 돌려졌다.  조너스 주위로 숙청이 "
-"이어졌고, 뉴로파의 긴장은 여전히 높았다."
+msgid "The technology advantage Neuropa had enjoyed at the start of the war had not been enough.  As the conflict escalated, all of the combatants merely exchanged grounds.  Furthermore, the growing sermons on spies led to a fanatical escalation of the Grand Inquisition and diverted attention from Neuropa's dwindling resources. The purge continued all around Jonus, and tensions in Neuropa remained high."
+msgstr "전쟁 초반 뉴로파가 누렸던 기술 우위는 충분하지 않았다.  분쟁이 격화되면서 모든 교전 세력은 서로 땅을 바꾸는 것에 그쳤다.  게다가 첩자에 관한 설교가 늘어나면서 대심문회가 광신적으로 격화되고, 줄어드는 뉴로파의 자원에서 시선이 돌려졌다.  조너스 주위로 숙청이 이어졌고, 뉴로파의 긴장은 여전히 높았다."
 
 #. 미션 BACKGROUND 배경 설명 (여러 줄) (Z_07)
 #: TBD/Z_07/MissionInfo.tbd:0x0444 TBD/Z_07/gobjects.tbd:0x6B18
@@ -5812,15 +5367,8 @@ msgstr ""
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_08)
 #: TBD/Z_08/MissionInfo.tbd:0x0352 TBD/Z_08/gobjects.tbd:0x854E
-msgid ""
-"Jonus achieved the decisive victory he sought at Ice Sanctuary.  As hoped "
-"for, he was indeed proclaimed again to be a hero to the masses and promoted "
-"the rank of Vice Commander.  But, just as Jonus began to plan his escape "
-"from Neuropa, he also was summoned before the Grand Inquisition and the "
-"Theocracy itself."
-msgstr ""
-"조너스는 아이스 생추어리에서 바라던 결정적 승리를 거두었다. 바라던 대로 그는 다시 대중의 영웅으로 선포되었고 부사령관으로 승진했다. "
-"그러나 뉴로파에서 탈출할 계획을 세우기 시작하던 바로 그때, 그는 대심문회와 신정정부 앞으로 소환되기도 했다."
+msgid "Jonus achieved the decisive victory he sought at Ice Sanctuary.  As hoped for, he was indeed proclaimed again to be a hero to the masses and promoted the rank of Vice Commander.  But, just as Jonus began to plan his escape from Neuropa, he also was summoned before the Grand Inquisition and the Theocracy itself."
+msgstr "조너스는 아이스 생추어리에서 바라던 결정적 승리를 거두었다. 바라던 대로 그는 다시 대중의 영웅으로 선포되었고 부사령관으로 승진했다. 그러나 뉴로파에서 탈출할 계획을 세우기 시작하던 바로 그때, 그는 대심문회와 신정정부 앞으로 소환되기도 했다."
 
 #. 미션 브리핑(제목+설명, 자동 줄바꿈) (Z_08)
 #: TBD/Z_08/MissionInfo.tbd:0x048E TBD/Z_08/gobjects.tbd:0x868A
@@ -5991,8 +5539,7 @@ msgid "Jake Cob"
 msgstr "제이크 콥"
 
 #. 미션 목표/힌트 문구 (한 줄) (Z_09); 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
-#: MFatigue.exe:0xE0ED4 TBD/Z_09/MissionInfo.tbd:0x0966
-#: TBD/Z_09/gobjects.tbd:0x885E
+#: MFatigue.exe:0xE0ED4 TBD/Z_09/MissionInfo.tbd:0x0966 TBD/Z_09/gobjects.tbd:0x885E
 msgid "Komrov"
 msgstr "콤로프"
 
