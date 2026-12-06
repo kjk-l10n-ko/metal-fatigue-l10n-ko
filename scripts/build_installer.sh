@@ -2,9 +2,9 @@
 # Build one installer exe (Nuitka, Windows py).
 #   scripts/build.sh                                   # first: writes build/stage and build/unlock_parts
 #   scripts/build_installer.sh [ko|unlock_parts|both]  # default ko
-#     ko            installer/                dist/<name>.exe               backup kor_bak
-#     unlock_parts  installer/unlock_parts/   dist/unlock_parts/<name>.exe  backup unlock_parts_bak
-#     both          installer/both/           dist/both/<name>.exe          backup kor_unlock_bak
+#     ko            installer/                dist/<name>.exe  backup kor_bak
+#     unlock_parts  installer/unlock_parts/   dist/<name>.exe  backup unlock_parts_bak
+#     both          installer/both/           dist/<name>.exe  backup kor_unlock_bak
 # ko and unlock_parts touch disjoint files, so they can be installed together; `both` is the two in one exe.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -13,10 +13,11 @@ VARIANT="${1:-ko}"
 PRISTINE="${PRISTINE:-$ROOT/source/game}"
 WORK="$ROOT/build/installer/$VARIANT"
 FONTS=""
+DIST="$ROOT/dist"
 case "$VARIANT" in
-  ko)           CFG="$ROOT/installer/config.template.json";              PATCHED="$ROOT/build/stage";        README="$ROOT/installer/README.md";              DIST="$ROOT/dist";              FONTS="$ROOT/installer/fonts.json" ;;
-  unlock_parts) CFG="$ROOT/installer/unlock_parts/config.template.json"; PATCHED="$ROOT/build/unlock_parts"; README="$ROOT/installer/unlock_parts/README.md"; DIST="$ROOT/dist/unlock_parts" ;;
-  both)         CFG="$ROOT/installer/both/config.template.json";         PATCHED="$WORK/patched";            README="$ROOT/installer/both/README.md";         DIST="$ROOT/dist/both";         FONTS="$ROOT/installer/fonts.json" ;;
+  ko)           CFG="$ROOT/installer/config.template.json";              PATCHED="$ROOT/build/stage";        README="$ROOT/installer/README.md";              PREFIX="MetalFatigue-Korean";             FONTS="$ROOT/installer/fonts.json" ;;
+  unlock_parts) CFG="$ROOT/installer/unlock_parts/config.template.json"; PATCHED="$ROOT/build/unlock_parts"; README="$ROOT/installer/unlock_parts/README.md"; PREFIX="MetalFatigue-UnlockParts" ;;
+  both)         CFG="$ROOT/installer/both/config.template.json";         PATCHED="$WORK/patched";            README="$ROOT/installer/both/README.md";         PREFIX="MetalFatigue-Korean-UnlockParts"; FONTS="$ROOT/installer/fonts.json" ;;
   *) echo "usage: $0 [ko|unlock_parts|both]" >&2; exit 2 ;;
 esac
 for d in "$ROOT/build/stage" "$ROOT/build/unlock_parts"; do
@@ -34,7 +35,7 @@ NAME="$(python3 "$TOOLS/exe_name.py" "$CFG" "$ROOT")"   # {exe_name}_{version}_{
 case "$NAME" in *-dirty) echo "uncommitted changes (the refreshed files list?): commit, then rerun" >&2; exit 1 ;; esac
 python3 "$TOOLS/make_payload.py" --template "$CFG" --out "$WORK/payload" \
   --patched-dir "$PATCHED" --pristine-dir "$PRISTINE"
-rm -f "$DIST"/*.exe || { echo "cannot remove dist exe: close the running installer" >&2; exit 1; }
+rm -f "$DIST/${PREFIX}_"*.exe || { echo "cannot remove dist exe: close the running installer" >&2; exit 1; }
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(wslpath -w "$TOOLS/build.ps1")" \
   -Name "$NAME" -Payload "$(wslpath -w "$WORK/payload")" \
   -Config "$(wslpath -w "$WORK/payload/config.json")" -Out "$(wslpath -w "$DIST")"
