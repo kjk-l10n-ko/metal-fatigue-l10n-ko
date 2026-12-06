@@ -1,0 +1,8 @@
+# Game repo configuration for tools-l10n-ko
+slug = "metal-fatigue"
+steam_appid = 888040
+adapter = "metal_fatigue"
+track = "a"
+pipeline_repo = "/mnt/h/02_Workspace/40_WSL/kjk-l10n-ko/tools-l10n-ko"
+pipeline_ref = "main"
+source = "source/game"

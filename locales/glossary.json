@@ -1,0 +1,1701 @@
+[
+ {
+  "term": "Diego",
+  "ko": "디에고",
+  "kind": "name"
+ },
+ {
+  "term": "Diego Angelus",
+  "ko": "디에고 앤젤러스",
+  "kind": "name"
+ },
+ {
+  "term": "Angelus",
+  "ko": "앤젤러스",
+  "kind": "name",
+  "note": "가문 이름"
+ },
+ {
+  "term": "Stefan",
+  "ko": "스테판",
+  "kind": "name"
+ },
+ {
+  "term": "Stefan Angelus",
+  "ko": "스테판 앤젤러스",
+  "kind": "name"
+ },
+ {
+  "term": "Jonus",
+  "ko": "조너스",
+  "kind": "name"
+ },
+ {
+  "term": "Jonus Angelus",
+  "ko": "조너스 앤젤러스",
+  "kind": "name"
+ },
+ {
+  "term": "Icarus Angelus",
+  "ko": "이카루스 앤젤러스",
+  "kind": "name",
+  "note": "세 형제의 아버지"
+ },
+ {
+  "term": "Hansen",
+  "ko": "한센",
+  "kind": "name"
+ },
+ {
+  "term": "Bren Hansen",
+  "ko": "브렌 한센",
+  "kind": "name"
+ },
+ {
+  "term": "CTO Hansen",
+  "ko": "CTO 한센",
+  "kind": "name",
+  "note": "직함+이름 순서 유지"
+ },
+ {
+  "term": "Issadora",
+  "ko": "이사도라",
+  "kind": "name"
+ },
+ {
+  "term": "Issadora Toltec",
+  "ko": "이사도라 톨텍",
+  "kind": "name"
+ },
+ {
+  "term": "Brik",
+  "ko": "브릭",
+  "kind": "name"
+ },
+ {
+  "term": "Brik Cob",
+  "ko": "브릭 콥",
+  "kind": "name"
+ },
+ {
+  "term": "Zeke Cob",
+  "ko": "지크 콥",
+  "kind": "name",
+  "note": "Zekiel Cob의 약칭"
+ },
+ {
+  "term": "Zekiel Cob",
+  "ko": "지키엘 콥",
+  "kind": "name"
+ },
+ {
+  "term": "Leo Cob",
+  "ko": "레오 콥",
+  "kind": "name"
+ },
+ {
+  "term": "Jake Cob",
+  "ko": "제이크 콥",
+  "kind": "name"
+ },
+ {
+  "term": "Vassa Cob",
+  "ko": "바사 콥",
+  "kind": "name"
+ },
+ {
+  "term": "Burl Cob",
+  "ko": "벌 콥",
+  "kind": "name"
+ },
+ {
+  "term": "Ace Cob",
+  "ko": "에이스 콥",
+  "kind": "name"
+ },
+ {
+  "term": "Dougals Cob",
+  "ko": "더글러스 콥",
+  "kind": "name",
+  "note": "원문 오타, Douglas로 간주"
+ },
+ {
+  "term": "Snake Cob",
+  "ko": "스네이크 콥",
+  "kind": "name"
+ },
+ {
+  "term": "T.J. Cob",
+  "ko": "티제이 콥",
+  "kind": "name"
+ },
+ {
+  "term": "Wiek Cob",
+  "ko": "위크 콥",
+  "kind": "name"
+ },
+ {
+  "term": "Komrov",
+  "ko": "콤로프",
+  "kind": "name"
+ },
+ {
+  "term": "Magister Komrov",
+  "ko": "마기스터 콤로프",
+  "kind": "name"
+ },
+ {
+  "term": "Akiri",
+  "ko": "아키리",
+  "kind": "name"
+ },
+ {
+  "term": "Akiri Sasahara",
+  "ko": "아키리 사사하라",
+  "kind": "name"
+ },
+ {
+  "term": "Akiri's Hitmen",
+  "ko": "아키리의 살수단",
+  "kind": "name",
+  "note": "밀애그로 컴봇 부대 별칭"
+ },
+ {
+  "term": "Akiri's Assassins",
+  "ko": "아키리의 암살단",
+  "kind": "name",
+  "note": "같은 부대의 다른 표기"
+ },
+ {
+  "term": "Corporal Reardon",
+  "ko": "리어든 상병",
+  "kind": "name"
+ },
+ {
+  "term": "General Aidan",
+  "ko": "에이던 장군",
+  "kind": "name"
+ },
+ {
+  "term": "Aum Frausto",
+  "ko": "아움 프라우스토",
+  "kind": "name"
+ },
+ {
+  "term": "Major Duhamel",
+  "ko": "뒤아멜 소령",
+  "kind": "name"
+ },
+ {
+  "term": "Commander Chin",
+  "ko": "친 사령관",
+  "kind": "name"
+ },
+ {
+  "term": "Commander Nolan",
+  "ko": "놀런 사령관",
+  "kind": "name"
+ },
+ {
+  "term": "General Rahm",
+  "ko": "람 장군",
+  "kind": "name"
+ },
+ {
+  "term": "General Wynkoop",
+  "ko": "윈쿱 장군",
+  "kind": "name"
+ },
+ {
+  "term": "Colonel Volk",
+  "ko": "볼크 대령",
+  "kind": "name"
+ },
+ {
+  "term": "General Conrad",
+  "ko": "콘래드 장군",
+  "kind": "name"
+ },
+ {
+  "term": "Lord Tanguy",
+  "ko": "탕기 경",
+  "kind": "name"
+ },
+ {
+  "term": "Lord Zyan",
+  "ko": "지얀 경",
+  "kind": "name"
+ },
+ {
+  "term": "Lord Cherzog",
+  "ko": "체르조그 경",
+  "kind": "name"
+ },
+ {
+  "term": "Lord Ghem",
+  "ko": "겜 경",
+  "kind": "name"
+ },
+ {
+  "term": "Lord Haut",
+  "ko": "오트 경",
+  "kind": "name"
+ },
+ {
+  "term": "Lord Vorg",
+  "ko": "보르그 경",
+  "kind": "name"
+ },
+ {
+  "term": "Zoral Ro",
+  "ko": "조랄 로",
+  "kind": "name"
+ },
+ {
+  "term": "General Fang",
+  "ko": "팡 장군",
+  "kind": "name"
+ },
+ {
+  "term": "Bishop Rau",
+  "ko": "라우 주교",
+  "kind": "name"
+ },
+ {
+  "term": "Brother Roland",
+  "ko": "롤란드 형제",
+  "kind": "name"
+ },
+ {
+  "term": "Brother Niko",
+  "ko": "니코 형제",
+  "kind": "name"
+ },
+ {
+  "term": "Brother Jobe",
+  "ko": "조브 형제",
+  "kind": "name"
+ },
+ {
+  "term": "Brother M",
+  "ko": "M 형제",
+  "kind": "name"
+ },
+ {
+  "term": "Capt. Timmy",
+  "ko": "티미 대위",
+  "kind": "name"
+ },
+ {
+  "term": "Capt. Onkel",
+  "ko": "온켈 대위",
+  "kind": "name"
+ },
+ {
+  "term": "Lt. Hogarth",
+  "ko": "호가스 중위",
+  "kind": "name"
+ },
+ {
+  "term": "Lt. Lindsey",
+  "ko": "린지 중위",
+  "kind": "name"
+ },
+ {
+  "term": "Crpl. Dan",
+  "ko": "댄 상병",
+  "kind": "name"
+ },
+ {
+  "term": "Sgt. Thomas",
+  "ko": "토머스 상사",
+  "kind": "name"
+ },
+ {
+  "term": "Naismith",
+  "ko": "네이스미스",
+  "kind": "name"
+ },
+ {
+  "term": "Xotichil",
+  "ko": "소티칠",
+  "kind": "name"
+ },
+ {
+  "term": "General Vor",
+  "ko": "보르 장군",
+  "kind": "name"
+ },
+ {
+  "term": "VP Vogelsang",
+  "ko": "포겔장 부사장",
+  "kind": "name"
+ },
+ {
+  "term": "V.P. Colin",
+  "ko": "콜린 부사장",
+  "kind": "name"
+ },
+ {
+  "term": "V.P. Gillen",
+  "ko": "길런 부사장",
+  "kind": "name"
+ },
+ {
+  "term": "CCO Mercer",
+  "ko": "머서 CCO",
+  "kind": "name"
+ },
+ {
+  "term": "GFC Patel",
+  "ko": "파텔 GFC",
+  "kind": "name"
+ },
+ {
+  "term": "Prophet Jerodyn",
+  "ko": "예언자 제로딘",
+  "kind": "name"
+ },
+ {
+  "term": "OVERSEER",
+  "ko": "오버시어",
+  "kind": "name",
+  "note": "시스템 AI 이름"
+ },
+ {
+  "term": "Rimtech",
+  "ko": "림텍",
+  "kind": "faction"
+ },
+ {
+  "term": "Mil-Agro",
+  "ko": "밀애그로",
+  "kind": "faction"
+ },
+ {
+  "term": "Neuropa",
+  "ko": "뉴로파",
+  "kind": "faction"
+ },
+ {
+  "term": "Neuropan",
+  "ko": "뉴로파인",
+  "kind": "faction",
+  "note": "형용사/구성원"
+ },
+ {
+  "term": "CorpoNation",
+  "ko": "코포네이션",
+  "kind": "faction"
+ },
+ {
+  "term": "CorpoNations",
+  "ko": "코포네이션",
+  "kind": "faction"
+ },
+ {
+  "term": "CorpoNation Alliance",
+  "ko": "코포네이션 동맹",
+  "kind": "faction"
+ },
+ {
+  "term": "Cob family",
+  "ko": "콥 가문",
+  "kind": "faction"
+ },
+ {
+  "term": "Cobs",
+  "ko": "콥 가문",
+  "kind": "faction"
+ },
+ {
+  "term": "The Divine Order",
+  "ko": "신성 교단",
+  "kind": "org"
+ },
+ {
+  "term": "The Divine Order of Neuropa",
+  "ko": "뉴로파 신성 교단",
+  "kind": "org"
+ },
+ {
+  "term": "Theocracy",
+  "ko": "신정정부",
+  "kind": "org"
+ },
+ {
+  "term": "Neuropa Theocracy",
+  "ko": "뉴로파 신정정부",
+  "kind": "org"
+ },
+ {
+  "term": "Grand Inquisition",
+  "ko": "대심문회",
+  "kind": "org"
+ },
+ {
+  "term": "Inquisitors",
+  "ko": "심문관",
+  "kind": "org"
+ },
+ {
+  "term": "Skyhawks",
+  "ko": "스카이호크",
+  "kind": "org"
+ },
+ {
+  "term": "Katana Division",
+  "ko": "카타나 사단",
+  "kind": "org"
+ },
+ {
+  "term": "Eastern Sun",
+  "ko": "이스턴 선",
+  "kind": "org"
+ },
+ {
+  "term": "Eastern Sun Alliance",
+  "ko": "이스턴 선 동맹",
+  "kind": "org"
+ },
+ {
+  "term": "Socialist Army",
+  "ko": "사회주의군",
+  "kind": "org"
+ },
+ {
+  "term": "MolecTech",
+  "ko": "몰렉텍",
+  "kind": "org"
+ },
+ {
+  "term": "Rimtech Board",
+  "ko": "림텍 이사회",
+  "kind": "org"
+ },
+ {
+  "term": "Basecomm",
+  "ko": "기지사령부",
+  "kind": "org"
+ },
+ {
+  "term": "IntelDiv",
+  "ko": "정보부",
+  "kind": "org"
+ },
+ {
+  "term": "CommDiv",
+  "ko": "통신부",
+  "kind": "org"
+ },
+ {
+  "term": "Hedoth",
+  "ko": "헤도스",
+  "kind": "place"
+ },
+ {
+  "term": "Hedoth Prime",
+  "ko": "헤도스 프라임",
+  "kind": "place"
+ },
+ {
+  "term": "Hedoth II",
+  "ko": "헤도스 II",
+  "kind": "place"
+ },
+ {
+  "term": "Hedoth III",
+  "ko": "헤도스 III",
+  "kind": "place"
+ },
+ {
+  "term": "Gamma Sector",
+  "ko": "감마 구역",
+  "kind": "place"
+ },
+ {
+  "term": "Relus Hesidu",
+  "ko": "렐루스 헤시두",
+  "kind": "place"
+ },
+ {
+  "term": "Ty's Gulch",
+  "ko": "타이 협곡",
+  "kind": "place"
+ },
+ {
+  "term": "Cor'nanda Canyon",
+  "ko": "코난다 협곡",
+  "kind": "place"
+ },
+ {
+  "term": "Ice Sanctuary",
+  "ko": "아이스 생추어리",
+  "kind": "place"
+ },
+ {
+  "term": "Sperry Ridge",
+  "ko": "스페리 능선",
+  "kind": "place"
+ },
+ {
+  "term": "Cinzee Mesa",
+  "ko": "신지 메사",
+  "kind": "place"
+ },
+ {
+  "term": "New Providence",
+  "ko": "뉴프로비던스",
+  "kind": "place"
+ },
+ {
+  "term": "Aadham's Refuge",
+  "ko": "아드함의 피난처",
+  "kind": "place"
+ },
+ {
+  "term": "Taylor's Valley",
+  "ko": "테일러 계곡",
+  "kind": "place"
+ },
+ {
+  "term": "ShuttleHub Delta",
+  "ko": "셔틀허브 델타",
+  "kind": "place"
+ },
+ {
+  "term": "Earth",
+  "ko": "지구",
+  "kind": "place"
+ },
+ {
+  "term": "Munich",
+  "ko": "뮌헨",
+  "kind": "place"
+ },
+ {
+  "term": "CTO",
+  "ko": "CTO",
+  "kind": "rank",
+  "note": "최고 전술 책임자(Chief Tactical Officer)"
+ },
+ {
+  "term": "CTL",
+  "ko": "CTL",
+  "kind": "rank",
+  "note": "군번 접미사, 그대로 둠"
+ },
+ {
+  "term": "STO",
+  "ko": "STO",
+  "kind": "rank",
+  "note": "선임 전술 장교"
+ },
+ {
+  "term": "Chief Tactical Officer",
+  "ko": "최고 전술 책임자",
+  "kind": "rank"
+ },
+ {
+  "term": "Senior Tactical Officer",
+  "ko": "선임 전술 장교",
+  "kind": "rank"
+ },
+ {
+  "term": "Vice Commander",
+  "ko": "부사령관",
+  "kind": "rank"
+ },
+ {
+  "term": "Sgt.",
+  "ko": "상사",
+  "kind": "rank"
+ },
+ {
+  "term": "Col.",
+  "ko": "대령",
+  "kind": "rank"
+ },
+ {
+  "term": "Cmd.",
+  "ko": "사령관",
+  "kind": "rank"
+ },
+ {
+  "term": "Capt.",
+  "ko": "대위",
+  "kind": "rank"
+ },
+ {
+  "term": "Lt.",
+  "ko": "중위",
+  "kind": "rank"
+ },
+ {
+  "term": "Crpl.",
+  "ko": "상병",
+  "kind": "rank"
+ },
+ {
+  "term": "Corporal",
+  "ko": "상병",
+  "kind": "rank"
+ },
+ {
+  "term": "Major",
+  "ko": "소령",
+  "kind": "rank"
+ },
+ {
+  "term": "General",
+  "ko": "장군",
+  "kind": "rank"
+ },
+ {
+  "term": "Admiral",
+  "ko": "제독",
+  "kind": "rank"
+ },
+ {
+  "term": "Colonel",
+  "ko": "대령",
+  "kind": "rank"
+ },
+ {
+  "term": "Commander",
+  "ko": "사령관",
+  "kind": "rank"
+ },
+ {
+  "term": "Captain",
+  "ko": "대위",
+  "kind": "rank"
+ },
+ {
+  "term": "Lieutenant",
+  "ko": "중위",
+  "kind": "rank"
+ },
+ {
+  "term": "Bishop",
+  "ko": "주교",
+  "kind": "rank"
+ },
+ {
+  "term": "Brother",
+  "ko": "형제",
+  "kind": "rank"
+ },
+ {
+  "term": "Lord",
+  "ko": "경",
+  "kind": "rank"
+ },
+ {
+  "term": "Magister",
+  "ko": "마기스터",
+  "kind": "rank"
+ },
+ {
+  "term": "Taskmaster",
+  "ko": "감독관",
+  "kind": "rank"
+ },
+ {
+  "term": "Senior Taskmaster",
+  "ko": "선임 감독관",
+  "kind": "rank"
+ },
+ {
+  "term": "V.P.",
+  "ko": "부사장",
+  "kind": "rank"
+ },
+ {
+  "term": "VP",
+  "ko": "부사장",
+  "kind": "rank"
+ },
+ {
+  "term": "Combot",
+  "ko": "컴봇",
+  "kind": "unit"
+ },
+ {
+  "term": "Combot Crew",
+  "ko": "컴봇 승무원",
+  "kind": "unit"
+ },
+ {
+  "term": "Combotcrews",
+  "ko": "컴봇 승무원",
+  "kind": "unit"
+ },
+ {
+  "term": "Crew",
+  "ko": "승무원",
+  "kind": "unit"
+ },
+ {
+  "term": "Hovertruck",
+  "ko": "호버트럭",
+  "kind": "unit"
+ },
+ {
+  "term": "Tank",
+  "ko": "탱크",
+  "kind": "unit"
+ },
+ {
+  "term": "Alien",
+  "ko": "외계",
+  "kind": "unit"
+ },
+ {
+  "term": "Alien Tank",
+  "ko": "외계 탱크",
+  "kind": "unit"
+ },
+ {
+  "term": "Hover Bomber",
+  "ko": "호버 폭격기",
+  "kind": "unit"
+ },
+ {
+  "term": "Bomber",
+  "ko": "호버 폭격기",
+  "kind": "unit"
+ },
+ {
+  "term": "Hover Jet",
+  "ko": "호버 제트",
+  "kind": "unit"
+ },
+ {
+  "term": "Jet",
+  "ko": "호버 제트",
+  "kind": "unit"
+ },
+ {
+  "term": "HoverVeh",
+  "ko": "호버 차량",
+  "kind": "unit"
+ },
+ {
+  "term": "Nemesis",
+  "ko": "네메시스",
+  "kind": "unit"
+ },
+ {
+  "term": "Artillery",
+  "ko": "이동식 포병",
+  "kind": "unit"
+ },
+ {
+  "term": "Mobile Artillery",
+  "ko": "이동식 포병",
+  "kind": "unit"
+ },
+ {
+  "term": "MissileCar",
+  "ko": "미사일 차량",
+  "kind": "unit"
+ },
+ {
+  "term": "Missile Car",
+  "ko": "미사일 차량",
+  "kind": "unit"
+ },
+ {
+  "term": "DrillTruck",
+  "ko": "시추 트럭",
+  "kind": "unit"
+ },
+ {
+  "term": "Drill Truck",
+  "ko": "시추 트럭",
+  "kind": "unit"
+ },
+ {
+  "term": "Parts Factory",
+  "ko": "부품 공장",
+  "kind": "structure"
+ },
+ {
+  "term": "Assembly",
+  "ko": "조립실",
+  "kind": "structure"
+ },
+ {
+  "term": "Assembly Bay",
+  "ko": "조립실",
+  "kind": "structure"
+ },
+ {
+  "term": "CryoFarm",
+  "ko": "냉동 배양소",
+  "kind": "structure"
+ },
+ {
+  "term": "Cryofarm",
+  "ko": "냉동 배양소",
+  "kind": "structure"
+ },
+ {
+  "term": "Mconverter",
+  "ko": "물질 변환기",
+  "kind": "structure"
+ },
+ {
+  "term": "Matter Converter",
+  "ko": "물질 변환기",
+  "kind": "structure"
+ },
+ {
+  "term": "DefRelay",
+  "ko": "방어 중계기",
+  "kind": "structure"
+ },
+ {
+  "term": "Defense Relay",
+  "ko": "방어 중계기",
+  "kind": "structure"
+ },
+ {
+  "term": "Archeology",
+  "ko": "고고학 연구소",
+  "kind": "structure"
+ },
+ {
+  "term": "Archeology Station",
+  "ko": "고고학 연구소",
+  "kind": "structure"
+ },
+ {
+  "term": "Research",
+  "ko": "연구 시설",
+  "kind": "structure"
+ },
+ {
+  "term": "Research Facility",
+  "ko": "연구 시설",
+  "kind": "structure"
+ },
+ {
+  "term": "AI Facility",
+  "ko": "AI 시설",
+  "kind": "structure"
+ },
+ {
+  "term": "Hanger",
+  "ko": "격납고",
+  "kind": "structure"
+ },
+ {
+  "term": "Hangar",
+  "ko": "격납고",
+  "kind": "structure"
+ },
+ {
+  "term": "Aircraft Hangar",
+  "ko": "격납고",
+  "kind": "structure",
+  "note": "원문 오타 Hanger 포함"
+ },
+ {
+  "term": "Outpost",
+  "ko": "전초기지",
+  "kind": "structure"
+ },
+ {
+  "term": "Prison",
+  "ko": "교도소",
+  "kind": "structure"
+ },
+ {
+  "term": "Platform",
+  "ko": "플랫폼",
+  "kind": "structure"
+ },
+ {
+  "term": "Elevator",
+  "ko": "승강기",
+  "kind": "structure"
+ },
+ {
+  "term": "Surface Elevator",
+  "ko": "지표 승강기",
+  "kind": "structure"
+ },
+ {
+  "term": "SolarPanel",
+  "ko": "태양광 패널",
+  "kind": "structure"
+ },
+ {
+  "term": "Solar Panel",
+  "ko": "태양광 패널",
+  "kind": "structure"
+ },
+ {
+  "term": "VehFactory",
+  "ko": "차량 공장",
+  "kind": "structure"
+ },
+ {
+  "term": "Vehicle Factory",
+  "ko": "차량 공장",
+  "kind": "structure"
+ },
+ {
+  "term": "Wall",
+  "ko": "벽",
+  "kind": "structure"
+ },
+ {
+  "term": "Construct",
+  "ko": "건설",
+  "kind": "structure"
+ },
+ {
+  "term": "Training",
+  "ko": "훈련소",
+  "kind": "structure"
+ },
+ {
+  "term": "Crew Training Facility",
+  "ko": "승무원 훈련 시설",
+  "kind": "structure"
+ },
+ {
+  "term": "BotParts",
+  "ko": "컴봇 부품",
+  "kind": "structure"
+ },
+ {
+  "term": "Mobile Wall Gun Turret",
+  "ko": "이동식 벽 기관포 포탑",
+  "kind": "structure"
+ },
+ {
+  "term": "Mobile Wall Laser Turret",
+  "ko": "이동식 벽 레이저 포탑",
+  "kind": "structure"
+ },
+ {
+  "term": "Mobile Wall Anti-Air Missile Turret",
+  "ko": "이동식 벽 대공 미사일 포탑",
+  "kind": "structure"
+ },
+ {
+  "term": "BasicArm",
+  "ko": "기본 팔",
+  "kind": "part"
+ },
+ {
+  "term": "Basic Arm",
+  "ko": "기본 팔",
+  "kind": "part"
+ },
+ {
+  "term": "BasicLegs",
+  "ko": "기본 다리",
+  "kind": "part"
+ },
+ {
+  "term": "Basic Legs",
+  "ko": "기본 다리",
+  "kind": "part"
+ },
+ {
+  "term": "BasicTorso",
+  "ko": "기본 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "Basic Torsos",
+  "ko": "기본 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "Armor",
+  "ko": "장갑",
+  "kind": "part",
+  "note": "objinfo 단축명"
+ },
+ {
+  "term": "Armorfist",
+  "ko": "장갑 주먹",
+  "kind": "part"
+ },
+ {
+  "term": "Armor Fist",
+  "ko": "장갑 주먹",
+  "kind": "part"
+ },
+ {
+  "term": "Armor Legs",
+  "ko": "장갑 다리",
+  "kind": "part"
+ },
+ {
+  "term": "Armor Torso",
+  "ko": "장갑 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "Hammer",
+  "ko": "망치손",
+  "kind": "part",
+  "note": "objinfo 단축명"
+ },
+ {
+  "term": "Hammer Hand",
+  "ko": "망치손",
+  "kind": "part"
+ },
+ {
+  "term": "Axe",
+  "ko": "도끼",
+  "kind": "part"
+ },
+ {
+  "term": "Katana",
+  "ko": "카타나",
+  "kind": "part",
+  "note": "무기 고유명은 음차"
+ },
+ {
+  "term": "BladeFist",
+  "ko": "칼날 주먹",
+  "kind": "part"
+ },
+ {
+  "term": "Rotary Blade Arm",
+  "ko": "회전 칼날 팔",
+  "kind": "part"
+ },
+ {
+  "term": "Electroblade",
+  "ko": "전기 칼날",
+  "kind": "part"
+ },
+ {
+  "term": "LaserSword",
+  "ko": "레이저 검",
+  "kind": "part"
+ },
+ {
+  "term": "LaserGun",
+  "ko": "레이저 총",
+  "kind": "part"
+ },
+ {
+  "term": "PlasmaGun",
+  "ko": "플라스마 총",
+  "kind": "part"
+ },
+ {
+  "term": "PowerGun",
+  "ko": "동력 총",
+  "kind": "part"
+ },
+ {
+  "term": "Powerfist",
+  "ko": "동력 주먹",
+  "kind": "part"
+ },
+ {
+  "term": "PwrShield",
+  "ko": "동력 방패",
+  "kind": "part"
+ },
+ {
+  "term": "Power Shield",
+  "ko": "동력 방패",
+  "kind": "part"
+ },
+ {
+  "term": "Powershield Legs",
+  "ko": "동력 방패 다리",
+  "kind": "part"
+ },
+ {
+  "term": "K-Shield",
+  "ko": "K 방패",
+  "kind": "part"
+ },
+ {
+  "term": "ElectroGrip",
+  "ko": "전기 집게",
+  "kind": "part"
+ },
+ {
+  "term": "EnergyBank",
+  "ko": "에너지 저장고",
+  "kind": "part"
+ },
+ {
+  "term": "EnergyGun",
+  "ko": "에너지 총",
+  "kind": "part"
+ },
+ {
+  "term": "Gattling",
+  "ko": "개틀링 팔",
+  "kind": "part",
+  "note": "원문 오타 Gatling"
+ },
+ {
+  "term": "Gattling Gun Arm",
+  "ko": "개틀링 팔",
+  "kind": "part"
+ },
+ {
+  "term": "Flak",
+  "ko": "대공포",
+  "kind": "part"
+ },
+ {
+  "term": "Flak Torso",
+  "ko": "대공포 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "AreaCloak",
+  "ko": "광역 은폐",
+  "kind": "part"
+ },
+ {
+  "term": "Camo Torso",
+  "ko": "위장 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "HTHupgrade",
+  "ko": "격투 강화 다리",
+  "kind": "part"
+ },
+ {
+  "term": "HTH Upgrade Legs",
+  "ko": "격투 강화 다리",
+  "kind": "part"
+ },
+ {
+  "term": "Speed",
+  "ko": "속도",
+  "kind": "part"
+ },
+ {
+  "term": "Strength",
+  "ko": "근력",
+  "kind": "part"
+ },
+ {
+  "term": "Homing",
+  "ko": "유도 미사일 팔",
+  "kind": "part"
+ },
+ {
+  "term": "Homing Missile Arm",
+  "ko": "유도 미사일 팔",
+  "kind": "part"
+ },
+ {
+  "term": "MissleArm",
+  "ko": "미사일 팔",
+  "kind": "part",
+  "note": "원문 오타 Missile"
+ },
+ {
+  "term": "Missile Arm",
+  "ko": "미사일 팔",
+  "kind": "part"
+ },
+ {
+  "term": "Long Missile Arm",
+  "ko": "장거리 미사일 팔",
+  "kind": "part"
+ },
+ {
+  "term": "MissileLegs",
+  "ko": "미사일 다리",
+  "kind": "part"
+ },
+ {
+  "term": "MissileTorso",
+  "ko": "미사일 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "Missile Torso",
+  "ko": "미사일 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "Drunk Missile Torso",
+  "ko": "불규칙 미사일 몸통",
+  "kind": "part",
+  "note": "의역"
+ },
+ {
+  "term": "E M P",
+  "ko": "EMP 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "EMP Torso",
+  "ko": "EMP 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "NeutronBomb",
+  "ko": "중성자 폭탄",
+  "kind": "part"
+ },
+ {
+  "term": "Neutron Bomb",
+  "ko": "중성자 폭탄",
+  "kind": "part"
+ },
+ {
+  "term": "OrbitalBomb",
+  "ko": "궤도 폭탄",
+  "kind": "part"
+ },
+ {
+  "term": "Orbital Bomb",
+  "ko": "궤도 폭탄",
+  "kind": "part"
+ },
+ {
+  "term": "PhaseCharge",
+  "ko": "위상 충전",
+  "kind": "part"
+ },
+ {
+  "term": "Phase Charge Turret",
+  "ko": "위상 충전 포탑",
+  "kind": "part"
+ },
+ {
+  "term": "Tectonic",
+  "ko": "지각 어뢰",
+  "kind": "part"
+ },
+ {
+  "term": "Tectonic Torpedo Turret",
+  "ko": "지각 어뢰 포탑",
+  "kind": "part"
+ },
+ {
+  "term": "ReconPole",
+  "ko": "정찰 기둥",
+  "kind": "part"
+ },
+ {
+  "term": "Recon Pole",
+  "ko": "정찰 기둥",
+  "kind": "part"
+ },
+ {
+  "term": "ReconSalvo",
+  "ko": "정찰 기둥 일제사격",
+  "kind": "part"
+ },
+ {
+  "term": "Recon Pole Salvo",
+  "ko": "정찰 기둥 일제사격",
+  "kind": "part"
+ },
+ {
+  "term": "JetPack",
+  "ko": "제트팩 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "Jetpack Torso",
+  "ko": "제트팩 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "Jetboots",
+  "ko": "점프제트 다리",
+  "kind": "part",
+  "note": "Jumpjet Legs의 단축명으로 간주"
+ },
+ {
+  "term": "Jumpjet Legs",
+  "ko": "점프제트 다리",
+  "kind": "part"
+ },
+ {
+  "term": "Steady",
+  "ko": "안정 다리",
+  "kind": "part",
+  "note": "objinfo 단축명"
+ },
+ {
+  "term": "Steady Legs",
+  "ko": "안정 다리",
+  "kind": "part"
+ },
+ {
+  "term": "Sonar",
+  "ko": "소나 다리",
+  "kind": "part",
+  "note": "objinfo 단축명"
+ },
+ {
+  "term": "Sonar Legs",
+  "ko": "소나 다리",
+  "kind": "part"
+ },
+ {
+  "term": "SniperBeam",
+  "ko": "저격 레이저 팔",
+  "kind": "part"
+ },
+ {
+  "term": "Sniper Laser Arm",
+  "ko": "저격 레이저 팔",
+  "kind": "part"
+ },
+ {
+  "term": "SelfRepair",
+  "ko": "자가 수리 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "Self Repair Torso",
+  "ko": "자가 수리 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "Carpetbomb",
+  "ko": "융단 폭격 팔",
+  "kind": "part"
+ },
+ {
+  "term": "CarpetBomb Arm",
+  "ko": "융단 폭격 팔",
+  "kind": "part"
+ },
+ {
+  "term": "Blastpulse",
+  "ko": "폭발 펄스",
+  "kind": "part"
+ },
+ {
+  "term": "ProtoBlast",
+  "ko": "프로토 블라스트",
+  "kind": "part"
+ },
+ {
+  "term": "TracerFire",
+  "ko": "예광탄",
+  "kind": "part"
+ },
+ {
+  "term": "MultiClaw",
+  "ko": "다중 발톱",
+  "kind": "part"
+ },
+ {
+  "term": "DefDisc",
+  "ko": "방어 원반",
+  "kind": "part"
+ },
+ {
+  "term": "Howitzer",
+  "ko": "곡사포 몸통",
+  "kind": "part",
+  "note": "objinfo 단축명"
+ },
+ {
+  "term": "Howitzer Torso",
+  "ko": "곡사포 몸통",
+  "kind": "part"
+ },
+ {
+  "term": "PwrPulse",
+  "ko": "동력 펄스 다리",
+  "kind": "part"
+ },
+ {
+  "term": "Power Pulse Legs",
+  "ko": "동력 펄스 다리",
+  "kind": "part"
+ },
+ {
+  "term": "PointDef",
+  "ko": "점 방어 체계",
+  "kind": "part"
+ },
+ {
+  "term": "Point Defense System",
+  "ko": "점 방어 체계",
+  "kind": "part"
+ },
+ {
+  "term": "LaserTurret",
+  "ko": "레이저 포탑",
+  "kind": "part"
+ },
+ {
+  "term": "Laser Turret",
+  "ko": "레이저 포탑",
+  "kind": "part"
+ },
+ {
+  "term": "Anti-Air",
+  "ko": "대공 미사일 포탑",
+  "kind": "part"
+ },
+ {
+  "term": "Recon",
+  "ko": "정찰",
+  "kind": "part",
+  "note": "objinfo 단축명"
+ },
+ {
+  "term": "Metajoules",
+  "ko": "메타줄",
+  "kind": "resource"
+ },
+ {
+  "term": "Manpower",
+  "ko": "인력",
+  "kind": "resource"
+ },
+ {
+  "term": "Enhancer",
+  "ko": "강화 장치",
+  "kind": "concept"
+ },
+ {
+  "term": "Alien Enhancer",
+  "ko": "외계 강화 장치",
+  "kind": "concept"
+ },
+ {
+  "term": "Attack Enhancer",
+  "ko": "공격 강화 장치",
+  "kind": "concept"
+ },
+ {
+  "term": "Defense Enhancer",
+  "ko": "방어 강화 장치",
+  "kind": "concept"
+ },
+ {
+  "term": "Construction Enhancer",
+  "ko": "건설 강화 장치",
+  "kind": "concept"
+ },
+ {
+  "term": "Recon Enhancer",
+  "ko": "정찰 강화 장치",
+  "kind": "concept"
+ },
+ {
+  "term": "Hedoth structure",
+  "ko": "헤도스 구조물",
+  "kind": "concept"
+ },
+ {
+  "term": "nexus subject",
+  "ko": "넥서스 대상자",
+  "kind": "concept"
+ },
+ {
+  "term": "neural implant",
+  "ko": "신경 임플란트",
+  "kind": "concept"
+ },
+ {
+  "term": "tightbeam",
+  "ko": "타이트빔",
+  "kind": "concept"
+ },
+ {
+  "term": "SatMap",
+  "ko": "위성 지도",
+  "kind": "concept"
+ },
+ {
+  "term": "defense field",
+  "ko": "방어장",
+  "kind": "concept"
+ },
+ {
+  "term": "defense grid",
+  "ko": "방어망",
+  "kind": "concept"
+ },
+ {
+  "term": "mind control",
+  "ko": "정신 제어",
+  "kind": "concept"
+ },
+ {
+  "term": "jihad",
+  "ko": "성전",
+  "kind": "concept"
+ },
+ {
+  "term": "Enlightenment",
+  "ko": "깨달음",
+  "kind": "concept"
+ },
+ {
+  "term": "prebuild",
+  "ko": "사전 건설",
+  "kind": "concept"
+ },
+ {
+  "term": "Drop Zone",
+  "ko": "강하 구역",
+  "kind": "concept"
+ },
+ {
+  "term": "lava pit",
+  "ko": "용암 웅덩이",
+  "kind": "concept"
+ },
+ {
+  "term": "Battle of Hedoth",
+  "ko": "헤도스 전투",
+  "kind": "concept"
+ },
+ {
+  "term": "War for Hedoth",
+  "ko": "헤도스 전쟁",
+  "kind": "concept"
+ },
+ {
+  "term": "Three Weeks War",
+  "ko": "3주 전쟁",
+  "kind": "concept"
+ },
+ {
+  "term": "Munich 15040 Uprising",
+  "ko": "뮌헨 15040 봉기",
+  "kind": "concept"
+ },
+ {
+  "term": "New Providence Massacre",
+  "ko": "뉴프로비던스 학살",
+  "kind": "concept"
+ },
+ {
+  "term": "Combot Parts",
+  "ko": "컴봇 부품",
+  "kind": "concept"
+ },
+ {
+  "term": "Standard Elimination",
+  "ko": "표준 소멸전",
+  "kind": "mp"
+ },
+ {
+  "term": "Structure Elimination",
+  "ko": "구조물 소멸전",
+  "kind": "mp"
+ },
+ {
+  "term": "Vanquish",
+  "ko": "섬멸",
+  "kind": "mp"
+ },
+ {
+  "term": "Capture",
+  "ko": "점령",
+  "kind": "mp"
+ },
+ {
+  "term": "Capture and hold",
+  "ko": "점령 및 유지",
+  "kind": "mp"
+ },
+ {
+  "term": "Surrender",
+  "ko": "항복",
+  "kind": "mp"
+ },
+ {
+  "term": "Force Enemy Surrender",
+  "ko": "적 항복 강요",
+  "kind": "mp"
+ },
+ {
+  "term": "Allies",
+  "ko": "동맹",
+  "kind": "mp"
+ },
+ {
+  "term": "Enemies",
+  "ko": "적군",
+  "kind": "mp"
+ },
+ {
+  "term": "Skirmish",
+  "ko": "스커미시",
+  "kind": "mp"
+ },
+ {
+  "term": "Multiplayer",
+  "ko": "멀티플레이",
+  "kind": "mp"
+ },
+ {
+  "term": "MISSION COMPLETE",
+  "ko": "임무 완료",
+  "kind": "ui"
+ },
+ {
+  "term": "MISSION FAILED",
+  "ko": "임무 실패",
+  "kind": "ui"
+ },
+ {
+  "term": "BACKGROUND",
+  "ko": "배경",
+  "kind": "ui"
+ },
+ {
+  "term": "GOALS",
+  "ko": "목표",
+  "kind": "ui"
+ },
+ {
+  "term": "Attack",
+  "ko": "공격",
+  "kind": "part"
+ },
+ {
+  "term": "Defense",
+  "ko": "방어",
+  "kind": "part"
+ },
+ {
+  "term": "Blast Off",
+  "ko": "발진",
+  "kind": "concept"
+ },
+ {
+  "term": "Lava",
+  "ko": "용암",
+  "kind": "part"
+ },
+ {
+  "term": "Cannon",
+  "ko": "대포",
+  "kind": "part"
+ },
+ {
+  "term": "ForceField",
+  "ko": "역장",
+  "kind": "part"
+ }
+]
