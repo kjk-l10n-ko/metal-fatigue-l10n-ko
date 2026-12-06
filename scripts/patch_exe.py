@@ -43,6 +43,14 @@ SITES_DLL = [
     (0xAE06, 'draw_scaled', 0x1000AE0C),
 ]
 
+# The TBD resource pool is one fixed GlobalAlloc block set up at 0x40D280
+# (push size / lea ecx,[eax+size-0xC]). The Hangul banks in font.tbd and
+# toolbar*.tbd push 8-player maps past the retail 0x1150000 bytes:
+# "Out of TBD memory!" -> exit(1). Grow it by 16 MB.
+TBD_POOL_OLD = 0x1150000
+TBD_POOL_NEW = 0x2150000
+TBD_POOL_SITES = [(0xD281, 0), (0xD293, -0xC)]   # (rva of imm32/disp32, delta from size)
+
 BASE_ESP = {'draw': 0x10, 'measure': 0x18, 'wrap': 0x14, 'center': 0x04}
 OUT_ESP = {'draw': 0x04, 'measure': 0x1C, 'wrap': 0x18, 'center': 0x18}
 ADV_ESP = {'draw': 0x00, 'measure': 0x14, 'wrap': 0x04, 'center': 0x14}
@@ -287,6 +295,11 @@ def main():
     for rva, name, insn, target in sites_exe:
         rel = (sec_va + offs['tramp_' + name]) - (IMAGE_BASE + rva + 5)
         patches.append((rva, b'\xE8' + struct.pack('<i', rel)))
+    for rva, delta in TBD_POOL_SITES:
+        off = rva_to_off(pe, rva)
+        old = struct.unpack_from('<I', raw_exe, off)[0]
+        assert old == TBD_POOL_OLD + delta, 'TBD pool site %X: %08X' % (rva, old)
+        patches.append((rva, struct.pack('<I', TBD_POOL_NEW + delta)))
     write_with_section(str(exe), str(out / 'MFatigue.exe'), blob, patches,
                        chars=0xE0000020, name=b'.kfont')
     print('exe section VA %08X, %d bytes' % (sec_va, len(blob)))

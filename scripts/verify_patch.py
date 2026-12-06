@@ -201,6 +201,10 @@ def main():
     starts = [i.address for i in md.disasm(blob, kva) if i.mnemonic in ('pushal', 'pushad')]
     if len(starts) != 4:
         bad('helper count', len(starts))
+    for rva, delta in patch_exe.TBD_POOL_SITES:
+        got = pe.get_dword_at_rva(rva)
+        if got != patch_exe.TBD_POOL_NEW + delta:
+            bad('TBD pool size at', hex(rva), hex(got))
 
     # ---- dll ----
     dll = stage / 'GlideRendEng.dll'
