@@ -1241,7 +1241,7 @@ msgstr "자가 수리"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x1D24C
 msgid "K-Shield"
-msgstr "K-실드"
+msgstr "키네틱 실드"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)

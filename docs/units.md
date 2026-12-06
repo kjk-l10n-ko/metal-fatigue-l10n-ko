@@ -33,7 +33,7 @@
 | 부품 | HTHupgrade | 근접 강화 | 19 |
 | 부품 | Jetboots | 제트부츠 | 19 |
 | 부품 | JetPack | 제트팩 | 19 |
-| 부품 | K-Shield | K-실드 | 19 |
+| 부품 | K-Shield | 키네틱 실드 | 19 |
 | 부품 | Katana | 카타나 | 19 |
 | 부품 | LaserGun | 레이저 건 | 19 |
 | 부품 | LaserSword | 레이저 검 | 19 |
