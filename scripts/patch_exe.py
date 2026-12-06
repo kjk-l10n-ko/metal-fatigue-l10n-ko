@@ -300,6 +300,12 @@ def main():
         old = struct.unpack_from('<I', raw_exe, off)[0]
         assert old == TBD_POOL_OLD + delta, 'TBD pool site %X: %08X' % (rva, old)
         patches.append((rva, struct.pack('<I', TBD_POOL_NEW + delta)))
+    # Register CAlienGenericArm button (0x00573B70) in the NULL-terminated
+    # Robot Part Factory button list at 0x512D08..0x512DD0 (0x512DD4 is 0 padding).
+    # Invisible unless techtree.tbd unlocks CAlienGenericArm (value > 0).
+    btn_off = rva_to_off(pe, 0x112DD0)
+    assert raw_exe[btn_off:btn_off + 8] == b'\x00' * 8, 'factory button tail not zero'
+    patches.append((0x112DD0, struct.pack('<I', 0x00573B70)))
     write_with_section(str(exe), str(out / 'MFatigue.exe'), blob, patches,
                        chars=0xE0000020, name=b'.kfont')
     print('exe section VA %08X, %d bytes' % (sec_va, len(blob)))
