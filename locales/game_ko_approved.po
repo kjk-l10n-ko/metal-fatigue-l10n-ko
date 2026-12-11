@@ -947,7 +947,7 @@ msgstr "EMP 몸체"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0xB2C6
 msgid "ElectroGrip"
-msgstr "충격 그립"
+msgstr "전격 그립"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)
@@ -5680,7 +5680,7 @@ msgstr "북서쪽의 버려진 기지로 이동하십시오."
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE14C8
 msgid "Alpha-2"
-msgstr ""
+msgstr "알파-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 12 (CP949 8 B)
@@ -5698,7 +5698,7 @@ msgstr "자비"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE14A8
 msgid "Bravo-4"
-msgstr ""
+msgstr "브라보4"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 10 (CP949 7 B)
@@ -5716,7 +5716,7 @@ msgstr "창세기"
 #. max_bytes: 12 (CP949 8 B)
 #: MFatigue.exe:0xE148C
 msgid "Cougar-1"
-msgstr ""
+msgstr "쿠거-1"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -5734,7 +5734,7 @@ msgstr "신성"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE1470
 msgid "Delta-1"
-msgstr ""
+msgstr "델타-1"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 7 (CP949 5 B)
@@ -5752,7 +5752,7 @@ msgstr "응징"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE1454
 msgid "Echo-7"
-msgstr ""
+msgstr "에코-7"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 6 (CP949 4 B)
@@ -5770,7 +5770,7 @@ msgstr "스피릿"
 #. max_bytes: 12 (CP949 8 B)
 #: MFatigue.exe:0xE1438
 msgid "Falcon-2"
-msgstr ""
+msgstr "팰컨-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -5788,7 +5788,7 @@ msgstr "평화"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE1420
 msgid "Ghost-1"
-msgstr ""
+msgstr "고스트1"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -5806,7 +5806,7 @@ msgstr "경계"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE1404
 msgid "Halo-3"
-msgstr ""
+msgstr "헤일로3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 7 (CP949 5 B)
@@ -5824,7 +5824,7 @@ msgstr "성흔"
 #. max_bytes: 7 (CP949 5 B)
 #: MFatigue.exe:0xE13E8
 msgid "Ice-2"
-msgstr ""
+msgstr "아이스2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 10 (CP949 7 B)
@@ -5842,7 +5842,7 @@ msgstr "선택자"
 #. max_bytes: 13 (CP949 9 B)
 #: MFatigue.exe:0xE13CC
 msgid "Jupiter-4"
-msgstr ""
+msgstr "주피터-4"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -5860,7 +5860,7 @@ msgstr "타이 산"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE13B0
 msgid "Kilo-1"
-msgstr ""
+msgstr "킬로-1"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 6 (CP949 4 B)
@@ -5878,7 +5878,7 @@ msgstr "백조"
 #. max_bytes: 7 (CP949 5 B)
 #: MFatigue.exe:0xE1398
 msgid "Leo-1"
-msgstr ""
+msgstr "레오-1"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 13 (CP949 9 B)
@@ -5896,7 +5896,7 @@ msgstr "운명"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE137C
 msgid "Manta-3"
-msgstr ""
+msgstr "만타-3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 10 (CP949 7 B)
@@ -5914,7 +5914,7 @@ msgstr "영성체"
 #. max_bytes: 15 (CP949 10 B)
 #: MFatigue.exe:0xE135C
 msgid "November-2"
-msgstr ""
+msgstr "노벰버-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 15 (CP949 10 B)
@@ -5932,7 +5932,7 @@ msgstr "질서"
 #. max_bytes: 13 (CP949 9 B)
 #: MFatigue.exe:0xE133C
 msgid "October-3"
-msgstr ""
+msgstr "옥토버-3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 13 (CP949 9 B)
@@ -5950,7 +5950,7 @@ msgstr "균형"
 #. max_bytes: 13 (CP949 9 B)
 #: MFatigue.exe:0xE131C
 msgid "Phantom-2"
-msgstr ""
+msgstr "팬텀-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 13 (CP949 9 B)
@@ -5968,7 +5968,7 @@ msgstr "유다"
 #. max_bytes: 12 (CP949 8 B)
 #: MFatigue.exe:0xE12FC
 msgid "Quebec-1"
-msgstr ""
+msgstr "퀘벡-1"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 18 (CP949 12 B)
@@ -5986,7 +5986,7 @@ msgstr "혼돈"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE12DC
 msgid "Romeo-4"
-msgstr ""
+msgstr "로미오4"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -6004,7 +6004,7 @@ msgstr "하모니"
 #. max_bytes: 12 (CP949 8 B)
 #: MFatigue.exe:0xE12C0
 msgid "Spider-2"
-msgstr ""
+msgstr "스파이더-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 13 (CP949 9 B)
@@ -6022,7 +6022,7 @@ msgstr "침묵"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE12A4
 msgid "Titan-6"
-msgstr ""
+msgstr "타이탄6"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 12 (CP949 8 B)
@@ -6040,7 +6040,7 @@ msgstr "예언"
 #. max_bytes: 13 (CP949 9 B)
 #: MFatigue.exe:0xE1280
 msgid "Uniform-1"
-msgstr ""
+msgstr "유니폼-1"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -6058,7 +6058,7 @@ msgstr "성삼위"
 #. max_bytes: 15 (CP949 10 B)
 #: MFatigue.exe:0xE1264
 msgid "Valkyrie-2"
-msgstr ""
+msgstr "발키리-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 12 (CP949 8 B)
@@ -6076,7 +6076,7 @@ msgstr "커버넌트"
 #. max_bytes: 13 (CP949 9 B)
 #: MFatigue.exe:0xE1240
 msgid "Whisper-2"
-msgstr ""
+msgstr "위스퍼-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 10 (CP949 7 B)
@@ -6094,7 +6094,7 @@ msgstr "신타오"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE1224
 msgid "Xeno-2"
-msgstr ""
+msgstr "제노-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 12 (CP949 8 B)
@@ -6112,7 +6112,7 @@ msgstr "희생"
 #. max_bytes: 12 (CP949 8 B)
 #: MFatigue.exe:0xE1200
 msgid "Yankee-1"
-msgstr ""
+msgstr "양키-1"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 15 (CP949 10 B)
@@ -6130,7 +6130,7 @@ msgstr "승천"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE11E0
 msgid "Zero-2"
-msgstr ""
+msgstr "제로-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -6148,7 +6148,7 @@ msgstr "고요"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE11C4
 msgid "Alpha-3"
-msgstr ""
+msgstr "알파-3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -6166,7 +6166,7 @@ msgstr "춘분"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE11AC
 msgid "Bravo-5"
-msgstr ""
+msgstr "브라보5"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 15 (CP949 10 B)
@@ -6184,7 +6184,7 @@ msgstr "부활"
 #. max_bytes: 12 (CP949 8 B)
 #: MFatigue.exe:0xE118C
 msgid "Cougar-2"
-msgstr ""
+msgstr "쿠거-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 6 (CP949 4 B)
@@ -6196,13 +6196,13 @@ msgstr "표범"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE117C
 msgid "CaoDai"
-msgstr ""
+msgstr "까오대"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE1174
 msgid "Delta-2"
-msgstr ""
+msgstr "델타-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 10 (CP949 7 B)
@@ -6220,7 +6220,7 @@ msgstr "구원자"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE115C
 msgid "Echo-8"
-msgstr ""
+msgstr "에코-8"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 13 (CP949 9 B)
@@ -6238,7 +6238,7 @@ msgstr "새벽"
 #. max_bytes: 13 (CP949 9 B)
 #: MFatigue.exe:0xE113C
 msgid "Foxtrot-3"
-msgstr ""
+msgstr "폭스트롯3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 16 (CP949 11 B)
@@ -6256,7 +6256,7 @@ msgstr "구원"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE111C
 msgid "Ghost-2"
-msgstr ""
+msgstr "고스트2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 12 (CP949 8 B)
@@ -6274,7 +6274,7 @@ msgstr "붉은바람"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE10FC
 msgid "Halo-4"
-msgstr ""
+msgstr "헤일로4"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -6292,7 +6292,7 @@ msgstr "달마"
 #. max_bytes: 7 (CP949 5 B)
 #: MFatigue.exe:0xE10E4
 msgid "Ice-3"
-msgstr ""
+msgstr "아이스3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -6310,7 +6310,7 @@ msgstr "젠"
 #. max_bytes: 13 (CP949 9 B)
 #: MFatigue.exe:0xE10CC
 msgid "Jupiter-5"
-msgstr ""
+msgstr "주피터-5"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 12 (CP949 8 B)
@@ -6328,7 +6328,7 @@ msgstr "세레니티"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE10AC
 msgid "Kilo-2"
-msgstr ""
+msgstr "킬로-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 15 (CP949 10 B)
@@ -6346,7 +6346,7 @@ msgstr "라"
 #. max_bytes: 7 (CP949 5 B)
 #: MFatigue.exe:0xE1094
 msgid "Leo-2"
-msgstr ""
+msgstr "레오-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 12 (CP949 8 B)
@@ -6364,7 +6364,7 @@ msgstr "사도"
 #. max_bytes: 15 (CP949 10 B)
 #: MFatigue.exe:0xE1074
 msgid "Mongoose-4"
-msgstr ""
+msgstr "몽구스-4"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -6382,7 +6382,7 @@ msgstr "카게"
 #. max_bytes: 15 (CP949 10 B)
 #: MFatigue.exe:0xE1058
 msgid "November-3"
-msgstr ""
+msgstr "노벰버-3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 12 (CP949 8 B)
@@ -6400,7 +6400,7 @@ msgstr "구원"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE1038
 msgid "Orca-4"
-msgstr ""
+msgstr "오르카4"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -6418,7 +6418,7 @@ msgstr "골렘"
 #. max_bytes: 13 (CP949 9 B)
 #: MFatigue.exe:0xE101C
 msgid "Phantom-3"
-msgstr ""
+msgstr "팬텀-3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 18 (CP949 12 B)
@@ -6436,7 +6436,7 @@ msgstr "묵주"
 #. max_bytes: 12 (CP949 8 B)
 #: MFatigue.exe:0xE0FF8
 msgid "Quebec-2"
-msgstr ""
+msgstr "퀘벡-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 10 (CP949 7 B)
@@ -6454,7 +6454,7 @@ msgstr "일식"
 #. max_bytes: 13 (CP949 9 B)
 #: MFatigue.exe:0xE0FDC
 msgid "Raccoon-1"
-msgstr ""
+msgstr "라쿤-1"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 10 (CP949 7 B)
@@ -6472,7 +6472,7 @@ msgstr "평온"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE0FC4
 msgid "Tango-3"
-msgstr ""
+msgstr "탱고-3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 15 (CP949 10 B)
@@ -6490,7 +6490,7 @@ msgstr "잔신"
 #. max_bytes: 13 (CP949 9 B)
 #: MFatigue.exe:0xE0FA4
 msgid "Uniform-2"
-msgstr ""
+msgstr "유니폼-2"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 16 (CP949 11 B)
@@ -6508,7 +6508,7 @@ msgstr "복수"
 #. max_bytes: 15 (CP949 10 B)
 #: MFatigue.exe:0xE0F80
 msgid "Valkyrie-3"
-msgstr ""
+msgstr "발키리-3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 16 (CP949 11 B)
@@ -6526,7 +6526,7 @@ msgstr "카제"
 #. max_bytes: 12 (CP949 8 B)
 #: MFatigue.exe:0xE0F60
 msgid "Wraith-3"
-msgstr ""
+msgstr "레이스-3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 12 (CP949 8 B)
@@ -6544,7 +6544,7 @@ msgstr "깨달음"
 #. max_bytes: 9 (CP949 6 B)
 #: MFatigue.exe:0xE0F40
 msgid "Xeno-3"
-msgstr ""
+msgstr "제노-3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 9 (CP949 6 B)
@@ -6562,7 +6562,7 @@ msgstr "지혜"
 #. max_bytes: 10 (CP949 7 B)
 #: MFatigue.exe:0xE0F28
 msgid "Zebra-3"
-msgstr ""
+msgstr "지브라3"
 
 #. 스커미시 크루/팀/함선 이름 (게임 폰트, 고정 슬롯, 한 줄)
 #. max_bytes: 13 (CP949 9 B)

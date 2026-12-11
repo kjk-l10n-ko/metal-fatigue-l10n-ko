@@ -21,7 +21,7 @@
 | 부품 | Defense | 방어 | 19 |
 | 부품 | E M P | EMP | 19 |
 | 부품 | Electroblade | 회전 칼날 | 19 |
-| 부품 | ElectroGrip | 충격 그립 | 19 |
+| 부품 | ElectroGrip | 전격 그립 | 19 |
 | 부품 | EnergyBank | 에너지 저장고 | 19 |
 | 부품 | EnergyGun | 에너지 건 | 19 |
 | 부품 | Flak | 대공포 몸체 | 19 |
