@@ -1086,7 +1086,7 @@ msgstr "카타나"
 #. max_bytes: 28 (CP949 19 B)
 #: TBD/objinfo.tbd:0x12704
 msgid "LaserGun"
-msgstr "레이저건 다리"
+msgstr "레이저 다리"
 
 #. 부품/유닛 이름 (원문 바이트 길이 이내 고정 필드, 한 줄)
 #. max_bytes: 28 (CP949 19 B)

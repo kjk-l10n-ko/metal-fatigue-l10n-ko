@@ -41,13 +41,13 @@ SYLLABLES = 2350
 DEFAULT_ASSETS = '/mnt/h/02_Workspace/40_WSL/font-libs/fonts/이민서/갈무리7'
 TOOLBAR_NEW_BASE = 900000
 
-THE = dict(name='TheFont', base=0, cell=16, grid=2, baseline=14, id=1,
+THE = dict(name='TheFont', base=0, cell=16, grid=2, stride=16, baseline=13, xpad=1, id=1,
            magic=0x10002, type_id=TYPE_CRENDFONT, bank_name='KThe',
-           bdf='Galmuri14.bdf', synthetic=True)
-MENU = dict(name='MenuFont', base=52024, cell=12, grid=2, baseline=12, id=2,
+           bdf='Galmuri11-Bold.bdf', synthetic=False)
+MENU = dict(name='MenuFont', base=52024, cell=12, grid=2, stride=16, baseline=12, xpad=0, id=2,
             magic=0x10000, type_id=TYPE_CRENDSCALEDFONT, bank_name='KMenu',
             bdf='Galmuri11-Bold.bdf', synthetic=False)
-TOOL = dict(name='ToolbarFont', cell=10, grid=3, baseline=9, id=3,
+TOOL = dict(name='ToolbarFont', cell=10, grid=3, stride=11, baseline=9, xpad=0, id=3,
             magic=0x10000, type_id=TYPE_CRENDFONT, bank_name='KTool',
             bdf='Galmuri9.bdf', synthetic=True)
 
@@ -101,7 +101,7 @@ def glyph_bits(g):
     return adv, xoff, yoff, w, h, bits
 
 
-def draw_glyph(grid, cell, baseline, g, synthetic):
+def draw_glyph(grid, cell, baseline, g, synthetic, xpad=0):
     adv, xoff, yoff, w, h, bits = glyph_bits(g)
     top = baseline - (yoff + h)
     for y in range(h):
@@ -109,7 +109,7 @@ def draw_glyph(grid, cell, baseline, g, synthetic):
         if not (0 <= yy < cell):
             continue
         for x in range(w):
-            xx = xoff + x
+            xx = xoff + x + xpad
             if 0 <= xx < cell and bits[y][x]:
                 grid[yy][xx] = 0xFFFF
     if synthetic:
@@ -121,7 +121,7 @@ def draw_glyph(grid, cell, baseline, g, synthetic):
     adv = adv if adv else cell
     if synthetic:
         adv = min(adv + 1, cell)
-    return adv
+    return min(adv + xpad, cell)
 
 
 def syllable_list():
@@ -141,6 +141,8 @@ def syllable_list():
 def make_bank(base, glyphs, spec, bdf):
     cell = spec['cell']
     grid = spec['grid']
+    stride = spec.get('stride', cell)
+    xpad = spec.get('xpad', 0)
     per = grid * grid
     baseline = spec['baseline']
     n = len(glyphs)
@@ -161,23 +163,25 @@ def make_bank(base, glyphs, spec, bdf):
             continue
         page_i = slot // per
         cell_i = slot % per
-        sx = (cell_i % grid) * cell
-        sy = (cell_i // grid) * cell
+        sx = (cell_i % grid) * stride
+        sy = (cell_i // grid) * stride
         gridb = [[0] * cell for _ in range(cell)]
-        adv = draw_glyph(gridb, cell, baseline, g, spec['synthetic'])
+        adv = draw_glyph(gridb, cell, baseline, g, spec['synthetic'], xpad=xpad)
         while len(pages) <= page_i:
             pages.append([[0] * 32 for _ in range(32)])
         for yy in range(cell):
             for xx in range(cell):
-                if gridb[yy][xx]:
+                if gridb[yy][xx] and sy + yy < 32 and sx + xx < 32:
                     pages[page_i][sy + yy][sx + xx] = 0xFFFF
         doff = base + desc_off + slot * 24
         table[slot] = doff
         page_off = base + pages_off + page_i * page_size
+        # Keep UVs strictly inside the padded cell to prevent bilinear bleed
+        # from adjacent glyphs in the 32x32 texture page.
         descs[slot] = struct.pack('<II4f', page_off, adv,
-                                  (sx + 0.1) / 32.0, (sy + 0.1) / 32.0,
-                                  min((sx + adv + 0.1) / 32.0, 1.0),
-                                  min((sy + cell + 0.1) / 32.0, 1.0))
+                                  (sx + 0.25) / 32.0, (sy + 0.25) / 32.0,
+                                  min((sx + adv - 0.25) / 32.0, 1.0),
+                                  min((sy + cell - 0.25) / 32.0, 1.0))
 
     out += b''.join(struct.pack('<I', v) for v in table)
     out += b''.join(descs)

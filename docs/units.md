@@ -35,7 +35,7 @@
 | 부품 | JetPack | 제트팩 몸체 | 19 |
 | 부품 | K-Shield | 키네틱 실드 | 19 |
 | 부품 | Katana | 카타나 | 19 |
-| 부품 | LaserGun | 레이저건 다리 | 19 |
+| 부품 | LaserGun | 레이저 다리 | 19 |
 | 부품 | LaserSword | 레이저 검 | 19 |
 | 부품 | LaserTurret | 레이저 포탑 | 19 |
 | 부품 | Lava | 용암 | 19 |
